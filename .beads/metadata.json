@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "discover_islam",
+  "project_id": "7a4e3b53-a66f-4d94-94cf-9ac9bbbbb551"
+}
