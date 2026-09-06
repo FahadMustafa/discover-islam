@@ -28,7 +28,7 @@ import Header from '../components/Header.astro';
 import Seo from '../components/Seo.astro';
 import { LANG_CODES, type FontStack, type LangCode, getLanguage } from '../i18n/languages.ts';
 import { useTranslations } from '../i18n/ui/index.ts';
-import type { JsonLd } from '../lib/seo.ts';
+import type { JsonLd, XDefault } from '../lib/seo.ts';
 import '../styles/global.css';
 
 interface FontChoice {
@@ -125,11 +125,21 @@ interface Props {
   readonly description?: string | undefined;
   /** Languages this page is published in. Every language unless a page says otherwise. */
   readonly availableIn?: readonly LangCode[] | undefined;
+  /** Only the language homes have a root equivalent to fall back to. */
+  readonly xDefault?: XDefault | undefined;
   readonly ogType?: 'website' | 'article' | undefined;
   readonly jsonLd?: readonly JsonLd[] | undefined;
 }
 
-const { lang, title, description, availableIn = LANG_CODES, ogType, jsonLd } = Astro.props;
+const {
+  lang,
+  title,
+  description,
+  availableIn = LANG_CODES,
+  xDefault,
+  ogType,
+  jsonLd,
+} = Astro.props;
 const language = getLanguage(lang);
 const t = useTranslations(lang);
 const fonts = FONTS[language.fontStack];
@@ -162,6 +172,7 @@ const metrics = [
       title={title}
       description={description}
       availableIn={availableIn}
+      xDefault={xDefault}
       ogType={ogType}
       jsonLd={jsonLd}
     />

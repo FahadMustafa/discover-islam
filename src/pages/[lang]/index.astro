@@ -21,7 +21,7 @@ const pages = await getIntroPagesFor(lang);
 ---
 
 <!-- No `title`: a language home is titled with the wordmark alone, not "Home · Discover Islam". -->
-<Base lang={lang} description={t.siteTagline} jsonLd={[organizationSchema()]}>
+<Base lang={lang} description={t.siteTagline} xDefault="root" jsonLd={[organizationSchema()]}>
   <Hero title={t.siteTitle} tagline={t.siteTagline} />
 
   <div class="shell">

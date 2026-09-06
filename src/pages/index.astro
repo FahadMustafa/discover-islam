@@ -5,10 +5,14 @@
  * on a slow connection can find their language and get on with it, so it stays
  * on system fonts rather than waiting on Newsreader to arrive.
  */
-import { LANGUAGES } from '../i18n/languages.ts';
+import { DEFAULT_LANG, LANGUAGES, LANG_CODES } from '../i18n/languages.ts';
 import { en } from '../i18n/ui/en.ts';
-import { SITE_URL } from '../lib/seo.ts';
+import { SITE_URL, buildAlternates, ogLocale } from '../lib/seo.ts';
 import '../styles/global.css';
+
+// The same home cluster every `/{lang}/` page emits, so the annotation is
+// reciprocal: ten language alternates, x-default pointing back here.
+const alternates = buildAlternates({ path: '', availableIn: LANG_CODES, xDefault: 'root' });
 ---
 
 <html lang="en" dir="ltr">
@@ -19,11 +23,9 @@ import '../styles/global.css';
     <title>{en.siteTitle}</title>
     <meta name="description" content={en.siteTagline} />
     <link rel="canonical" href={`${SITE_URL}/`} />
-    <!-- The chooser itself is the x-default: it is the one page that serves every reader. -->
-    <link rel="alternate" hreflang="x-default" href={`${SITE_URL}/`} />
     {
-      LANGUAGES.map((language) => (
-        <link rel="alternate" hreflang={language.locale} href={`${SITE_URL}/${language.code}/`} />
+      alternates.map((alternate) => (
+        <link rel="alternate" hreflang={alternate.hreflang} href={alternate.href} />
       ))
     }
     <meta property="og:site_name" content={en.siteTitle} />
@@ -31,6 +33,7 @@ import '../styles/global.css';
     <meta property="og:description" content={en.siteTagline} />
     <meta property="og:url" content={`${SITE_URL}/`} />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content={ogLocale(DEFAULT_LANG)} />
     <meta name="twitter:card" content="summary" />
   </head>
   <body class="page">

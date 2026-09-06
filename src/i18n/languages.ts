@@ -26,20 +26,54 @@ export interface Language {
   readonly dir: Direction;
   /** BCP 47 tag for `<html lang>`, hreflang and Intl formatting. */
   readonly locale: string;
+  /**
+   * Open Graph locale, always `xx_YY`. Facebook and friends reject a bare
+   * language tag, and the mapping from BCP 47 is not mechanical — `zh-Hans` has
+   * no region at all — so it is declared per language rather than derived.
+   */
+  readonly ogLocale: string;
   readonly fontStack: FontStack;
 }
 
 export const LANGUAGES = [
-  { code: 'en', name: 'English', dir: 'ltr', locale: 'en', fontStack: 'latin' },
-  { code: 'ar', name: 'العربية', dir: 'rtl', locale: 'ar', fontStack: 'arabic' },
-  { code: 'es', name: 'Español', dir: 'ltr', locale: 'es', fontStack: 'latin' },
-  { code: 'fr', name: 'Français', dir: 'ltr', locale: 'fr', fontStack: 'latin' },
-  { code: 'pt', name: 'Português', dir: 'ltr', locale: 'pt-BR', fontStack: 'latin' },
-  { code: 'de', name: 'Deutsch', dir: 'ltr', locale: 'de', fontStack: 'latin' },
-  { code: 'ru', name: 'Русский', dir: 'ltr', locale: 'ru', fontStack: 'cyrillic' },
-  { code: 'zh', name: '中文', dir: 'ltr', locale: 'zh-Hans', fontStack: 'cjk' },
-  { code: 'hi', name: 'हिन्दी', dir: 'ltr', locale: 'hi', fontStack: 'devanagari' },
-  { code: 'id', name: 'Bahasa Indonesia', dir: 'ltr', locale: 'id', fontStack: 'latin' },
+  { code: 'en', name: 'English', dir: 'ltr', locale: 'en', ogLocale: 'en_US', fontStack: 'latin' },
+  { code: 'ar', name: 'العربية', dir: 'rtl', locale: 'ar', ogLocale: 'ar_AR', fontStack: 'arabic' },
+  { code: 'es', name: 'Español', dir: 'ltr', locale: 'es', ogLocale: 'es_ES', fontStack: 'latin' },
+  { code: 'fr', name: 'Français', dir: 'ltr', locale: 'fr', ogLocale: 'fr_FR', fontStack: 'latin' },
+  {
+    code: 'pt',
+    name: 'Português',
+    dir: 'ltr',
+    locale: 'pt-BR',
+    ogLocale: 'pt_BR',
+    fontStack: 'latin',
+  },
+  { code: 'de', name: 'Deutsch', dir: 'ltr', locale: 'de', ogLocale: 'de_DE', fontStack: 'latin' },
+  {
+    code: 'ru',
+    name: 'Русский',
+    dir: 'ltr',
+    locale: 'ru',
+    ogLocale: 'ru_RU',
+    fontStack: 'cyrillic',
+  },
+  { code: 'zh', name: '中文', dir: 'ltr', locale: 'zh-Hans', ogLocale: 'zh_CN', fontStack: 'cjk' },
+  {
+    code: 'hi',
+    name: 'हिन्दी',
+    dir: 'ltr',
+    locale: 'hi',
+    ogLocale: 'hi_IN',
+    fontStack: 'devanagari',
+  },
+  {
+    code: 'id',
+    name: 'Bahasa Indonesia',
+    dir: 'ltr',
+    locale: 'id',
+    ogLocale: 'id_ID',
+    fontStack: 'latin',
+  },
 ] as const satisfies readonly Language[];
 
 /** Union of the ten shipped language codes, e.g. `'en' | 'ar' | …`. */

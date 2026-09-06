@@ -1,11 +1,17 @@
 import { describe, expect, it } from 'vitest';
 
-import { LANG_CODES } from '../src/i18n/languages.ts';
+import { LANGUAGES, LANG_CODES } from '../src/i18n/languages.ts';
 import { SITE_URL, buildAlternates, ogLocale, pageUrl } from '../src/lib/seo.ts';
 
 describe('buildAlternates', () => {
   it('lists only the languages an article is published in, plus x-default on English', () => {
-    expect(buildAlternates({ path: 'intro/what-is-islam', availableIn: ['en', 'ar'] })).toEqual([
+    expect(
+      buildAlternates({
+        path: 'intro/what-is-islam',
+        availableIn: ['en', 'ar'],
+        xDefault: 'en',
+      }),
+    ).toEqual([
       { hreflang: 'en', href: `${SITE_URL}/en/intro/what-is-islam/` },
       { hreflang: 'ar', href: `${SITE_URL}/ar/intro/what-is-islam/` },
       { hreflang: 'x-default', href: `${SITE_URL}/en/intro/what-is-islam/` },
@@ -13,7 +19,7 @@ describe('buildAlternates', () => {
   });
 
   it('covers all ten languages on a page that exists everywhere, in registry order', () => {
-    const alternates = buildAlternates({ path: '', availableIn: LANG_CODES });
+    const alternates = buildAlternates({ path: '', availableIn: LANG_CODES, xDefault: 'en' });
     expect(alternates.map((alternate) => alternate.hreflang)).toEqual([
       'en',
       'ar',
@@ -32,19 +38,47 @@ describe('buildAlternates', () => {
   });
 
   it('omits x-default when the page has no English version', () => {
-    const alternates = buildAlternates({ path: 'intro/zakat', availableIn: ['ar', 'id'] });
+    const alternates = buildAlternates({
+      path: 'intro/zakat',
+      availableIn: ['ar', 'id'],
+      xDefault: 'en',
+    });
     expect(alternates.map((alternate) => alternate.hreflang)).toEqual(['ar', 'id']);
   });
 
   it('normalises paths so every href ends in exactly one trailing slash', () => {
-    const bare = buildAlternates({ path: 'intro/what-is-islam', availableIn: ['en'] });
-    const slashed = buildAlternates({ path: '/intro/what-is-islam/', availableIn: ['en'] });
+    const bare = buildAlternates({
+      path: 'intro/what-is-islam',
+      availableIn: ['en'],
+      xDefault: 'en',
+    });
+    const slashed = buildAlternates({
+      path: '/intro/what-is-islam/',
+      availableIn: ['en'],
+      xDefault: 'en',
+    });
     expect(slashed).toEqual(bare);
-    expect(buildAlternates({ path: '/', availableIn: ['en'] })[0]?.href).toBe(`${SITE_URL}/en/`);
+    expect(buildAlternates({ path: '/', availableIn: ['en'], xDefault: 'en' })[0]?.href).toBe(
+      `${SITE_URL}/en/`,
+    );
   });
 
   it('ignores languages that are not in the registry order it walks', () => {
-    expect(buildAlternates({ path: '', availableIn: [] })).toEqual([]);
+    expect(buildAlternates({ path: '', availableIn: [], xDefault: 'en' })).toEqual([]);
+  });
+
+  it('points x-default at the root chooser for the home cluster', () => {
+    const alternates = buildAlternates({ path: '', availableIn: LANG_CODES, xDefault: 'root' });
+    expect(alternates).toHaveLength(LANGUAGES.length + 1);
+    expect(alternates.at(-1)).toEqual({ hreflang: 'x-default', href: `${SITE_URL}/` });
+    expect(alternates[0]).toEqual({ hreflang: 'en', href: `${SITE_URL}/en/` });
+  });
+
+  it('emits the root x-default even for a cluster with no English member', () => {
+    expect(buildAlternates({ path: '', availableIn: ['ar'], xDefault: 'root' })).toEqual([
+      { hreflang: 'ar', href: `${SITE_URL}/ar/` },
+      { hreflang: 'x-default', href: `${SITE_URL}/` },
+    ]);
   });
 });
 
@@ -56,21 +90,17 @@ describe('pageUrl', () => {
 });
 
 describe('ogLocale', () => {
-  it('leaves a bare language tag alone', () => {
-    expect(ogLocale('en')).toBe('en');
-    expect(ogLocale('ar')).toBe('ar');
+  it('is a full xx_YY locale for every language in the registry', () => {
+    for (const language of LANGUAGES) {
+      expect(ogLocale(language.code)).toMatch(/^[a-z]{2}_[A-Z]{2}$/);
+    }
   });
 
-  it('converts a region subtag to Open Graph underscore form', () => {
-    expect(ogLocale('pt-BR')).toBe('pt_BR');
-    expect(ogLocale('en-gb')).toBe('en_GB');
-  });
-
-  it('maps the Simplified Chinese script tag to the locale Open Graph knows', () => {
-    expect(ogLocale('zh-Hans')).toBe('zh_CN');
-  });
-
-  it('drops a script subtag it has no mapping for rather than emitting a bad locale', () => {
-    expect(ogLocale('sr-Cyrl')).toBe('sr');
+  it('reads the value straight off the registry entry', () => {
+    expect(ogLocale('en')).toBe('en_US');
+    expect(ogLocale('ar')).toBe('ar_AR');
+    expect(ogLocale('pt')).toBe('pt_BR');
+    expect(ogLocale('zh')).toBe('zh_CN');
+    expect(ogLocale('hi')).toBe('hi_IN');
   });
 });

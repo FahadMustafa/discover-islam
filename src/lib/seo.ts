@@ -4,7 +4,7 @@
  * collections, so it is all unit-testable and safe to import from
  * `astro.config.ts`.
  */
-import { LANGUAGES, type LangCode } from '../i18n/languages.ts';
+import { LANGUAGES, type LangCode, getLanguage } from '../i18n/languages.ts';
 
 /** Canonical origin. Also feeds `site` in `astro.config.ts`. */
 export const SITE_URL = 'https://discover-islam.com';
@@ -40,52 +40,50 @@ export function pageUrl(lang: LangCode, path: string): string {
   return `${SITE_URL}/${lang}/${normalisePath(path)}`;
 }
 
-/** Open Graph wants `xx_YY`, and only knows a handful of script-tagged locales. */
-const OG_LOCALE_OVERRIDES: Readonly<Record<string, string>> = {
-  'zh-Hans': 'zh_CN',
-  'zh-Hant': 'zh_TW',
-};
+/**
+ * Open Graph locale for a language, straight off the registry. Declared there
+ * rather than derived, so adding a language forces the author to pick one.
+ */
+export function ogLocale(lang: LangCode): string {
+  return getLanguage(lang).ogLocale;
+}
 
 /**
- * Convert a BCP 47 tag to the Open Graph locale form. A region subtag becomes
- * `pt_BR`; a script subtag has no Open Graph equivalent, so it is either mapped
- * explicitly or dropped down to the bare language rather than emitted as
- * something no consumer will parse.
+ * Where `x-default` points for this cluster.
+ *
+ * - `root`: the language chooser at `/`. Only the home cluster has one, and it
+ *   is a better answer for an unmatched reader than any single language.
+ * - `en`: the English page. Everything else, which has no root equivalent.
  */
-export function ogLocale(locale: string): string {
-  const override = OG_LOCALE_OVERRIDES[locale];
-  if (override !== undefined) return override;
-
-  const [language = locale, region] = locale.split('-');
-  if (region !== undefined && /^([A-Za-z]{2}|\d{3})$/.test(region)) {
-    return `${language}_${region.toUpperCase()}`;
-  }
-  return language;
-}
+export type XDefault = 'root' | 'en';
 
 export interface AlternatesInput {
   /** Path below the language prefix. `''` is the language home. */
   readonly path: string;
   /** Languages this exact page is published in, in any order. */
   readonly availableIn: readonly LangCode[];
+  readonly xDefault: XDefault;
 }
 
 /**
- * `<link rel="alternate">` set for one page, in registry order, with
- * `x-default` pointing at the English version.
+ * `<link rel="alternate">` set for one page, in registry order, ending in
+ * `x-default`.
  *
  * Only languages the page genuinely exists in belong here: pointing hreflang at
  * a 404 (or at a draft that production never built) is worse than omitting it.
- * A page with no English version gets no `x-default` — there is nothing honest
- * to point it at.
+ * With `xDefault: 'en'` and no English version there is nothing honest to point
+ * at, so no `x-default` is emitted; the root chooser always exists, so
+ * `xDefault: 'root'` always emits one.
  */
-export function buildAlternates({ path, availableIn }: AlternatesInput): Alternate[] {
+export function buildAlternates({ path, availableIn, xDefault }: AlternatesInput): Alternate[] {
   const published = new Set(availableIn);
   const alternates: Alternate[] = LANGUAGES.filter((language) => published.has(language.code)).map(
     (language) => ({ hreflang: language.locale, href: pageUrl(language.code, path) }),
   );
 
-  if (published.has('en')) {
+  if (xDefault === 'root') {
+    alternates.push({ hreflang: 'x-default', href: `${SITE_URL}/` });
+  } else if (published.has('en')) {
     alternates.push({ hreflang: 'x-default', href: pageUrl('en', path) });
   }
   return alternates;
