@@ -1,50 +1,49 @@
 /**
  * Indonesian UI strings.
  *
- * Every value below is still the English text. Translate them, then delete the
- * `TODO translate` marker. The `satisfies typeof en` below makes a missing or
- * misspelled key a compile error.
+ * The `satisfies typeof en` below makes a missing or misspelled key a compile
+ * error.
  */
 import type { en } from './en.ts';
 
-// TODO translate
 export const id = {
-  siteTitle: 'Discover Islam',
-  siteTagline: 'An introduction to Islam, in your language.',
+  siteTitle: 'Mengenal Islam',
+  siteTagline: 'Pengantar tentang Islam, dalam bahasa Anda.',
 
-  chooseLanguage: 'Choose your language',
-  languageChooserNote: 'This page is deliberately plain so it loads anywhere.',
+  chooseLanguage: 'Pilih bahasa Anda',
+  languageChooserNote:
+    'Pilih satu bahasa untuk memulai. Semua halaman di sini tersedia dalam semuanya.',
 
-  navHome: 'Home',
-  navIntro: 'Introduction',
-  navQuran: 'The Quran',
-  navSources: 'Sources',
+  navHome: 'Beranda',
+  navIntro: 'Pengantar',
+  navQuran: "Al-Qur'an",
+  navSources: 'Sumber',
 
-  introHeading: 'Introduction',
-  introEmpty: 'No pages have been published in this language yet.',
+  introHeading: 'Pengantar',
+  introEmpty: 'Belum ada halaman yang terbit dalam bahasa ini.',
 
-  quranHeading: 'Read the Quran',
-  quranIntro: 'Translations and recitations available in this language.',
-  quranEmpty: 'No translations have been listed for this language yet.',
+  quranHeading: "Membaca Al-Qur'an",
+  quranIntro: 'Terjemahan dan bacaan yang tersedia dalam bahasa ini.',
+  quranEmpty: 'Belum ada terjemahan yang terdaftar untuk bahasa ini.',
 
-  sourcesHeading: 'Sources and attribution',
-  sourcesIntro: 'Everything quoted on this site, with its publisher and licence.',
+  sourcesHeading: 'Sumber dan atribusi',
+  sourcesIntro:
+    'Semua yang menjadi rujukan situs ini, lengkap dengan penerbit dan ketentuan pemakaiannya.',
 
-  labelPublisher: 'Publisher',
-  labelLicense: 'Licence',
-  labelLanguages: 'Languages',
-  labelNotes: 'Notes',
-  labelSources: 'Sources',
-  labelReviewedBy: 'Reviewed by',
+  labelPublisher: 'Penerbit',
+  labelLicense: 'Lisensi',
+  labelLanguages: 'Bahasa',
+  labelNotes: 'Catatan',
+  labelSources: 'Sumber',
+  labelReviewedBy: 'Ditinjau oleh',
 
-  draftBadge: 'Draft — not yet reviewed',
-  backToIndex: 'Back to the introduction',
+  draftBadge: 'Draf, belum ditinjau',
+  backToIndex: 'Kembali ke pengantar',
 
-  // TODO translate
-  skipToContent: 'Skip to content',
-  languageLabel: 'Language',
-  readMore: 'Read more',
-  showLicense: 'Licence terms',
-  quranCalloutNote: 'Every translation we link to, with who published it.',
-  sourcesIntroHeading: 'Cited on the introduction pages',
+  skipToContent: 'Lompat ke konten',
+  languageLabel: 'Bahasa',
+  readMore: 'Selengkapnya',
+  showLicense: 'Ketentuan lisensi',
+  quranCalloutNote: 'Setiap terjemahan yang kami tautkan, dan siapa penerbitnya.',
+  sourcesIntroHeading: 'Dikutip pada halaman pengantar',
 } satisfies typeof en;
