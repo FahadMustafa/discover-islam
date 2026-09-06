@@ -1,50 +1,47 @@
 /**
  * Chinese (Simplified) UI strings.
  *
- * Every value below is still the English text. Translate them, then delete the
- * `TODO translate` marker. The `satisfies typeof en` below makes a missing or
- * misspelled key a compile error.
+ * The `satisfies typeof en` below makes a missing or misspelled key a compile
+ * error.
  */
 import type { en } from './en.ts';
 
-// TODO translate
 export const zh = {
-  siteTitle: 'Discover Islam',
-  siteTagline: 'An introduction to Islam, in your language.',
+  siteTitle: '走近伊斯兰',
+  siteTagline: '用你的语言了解伊斯兰。',
 
-  chooseLanguage: 'Choose your language',
-  languageChooserNote: 'This page is deliberately plain so it loads anywhere.',
+  chooseLanguage: '选择语言',
+  languageChooserNote: '先选一种语言。这里的每一页，每种语言都有。',
 
-  navHome: 'Home',
-  navIntro: 'Introduction',
-  navQuran: 'The Quran',
-  navSources: 'Sources',
+  navHome: '首页',
+  navIntro: '入门',
+  navQuran: '《古兰经》',
+  navSources: '资料来源',
 
-  introHeading: 'Introduction',
-  introEmpty: 'No pages have been published in this language yet.',
+  introHeading: '入门',
+  introEmpty: '这种语言还没有发布任何页面。',
 
-  quranHeading: 'Read the Quran',
-  quranIntro: 'Translations and recitations available in this language.',
-  quranEmpty: 'No translations have been listed for this language yet.',
+  quranHeading: '阅读《古兰经》',
+  quranIntro: '这种语言可用的译本和诵读。',
+  quranEmpty: '还没有为这种语言列出任何译本。',
 
-  sourcesHeading: 'Sources and attribution',
-  sourcesIntro: 'Everything quoted on this site, with its publisher and licence.',
+  sourcesHeading: '来源与出处',
+  sourcesIntro: '本站所依据的全部资料，附出版方和使用条款。',
 
-  labelPublisher: 'Publisher',
-  labelLicense: 'Licence',
-  labelLanguages: 'Languages',
-  labelNotes: 'Notes',
-  labelSources: 'Sources',
-  labelReviewedBy: 'Reviewed by',
+  labelPublisher: '出版方',
+  labelLicense: '授权条款',
+  labelLanguages: '语言',
+  labelNotes: '说明',
+  labelSources: '资料来源',
+  labelReviewedBy: '审校',
 
-  draftBadge: 'Draft — not yet reviewed',
-  backToIndex: 'Back to the introduction',
+  draftBadge: '草稿，尚未审校',
+  backToIndex: '返回入门目录',
 
-  // TODO translate
-  skipToContent: 'Skip to content',
-  languageLabel: 'Language',
-  readMore: 'Read more',
-  showLicense: 'Licence terms',
-  quranCalloutNote: 'Every translation we link to, with who published it.',
-  sourcesIntroHeading: 'Cited on the introduction pages',
+  skipToContent: '跳到正文',
+  languageLabel: '语言',
+  readMore: '阅读全文',
+  quranCalloutNote: '我们链接的每一个译本，以及它的出版方。',
+  showLicense: '授权条款',
+  sourcesIntroHeading: '入门页面引用的资料',
 } satisfies typeof en;
