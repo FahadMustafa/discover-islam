@@ -25,8 +25,10 @@ import sourceSans3File from '@fontsource-variable/source-sans-3/files/source-san
 
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
-import { type FontStack, type LangCode, getLanguage } from '../i18n/languages.ts';
+import Seo from '../components/Seo.astro';
+import { LANG_CODES, type FontStack, type LangCode, getLanguage } from '../i18n/languages.ts';
 import { useTranslations } from '../i18n/ui/index.ts';
+import type { JsonLd } from '../lib/seo.ts';
 import '../styles/global.css';
 
 interface FontChoice {
@@ -118,11 +120,16 @@ const FONTS: Record<FontStack, FontChoice> = {
 
 interface Props {
   readonly lang: LangCode;
-  readonly title: string;
+  /** Page name only. Seo.astro applies the `"{page} · Discover Islam"` template. */
+  readonly title?: string | undefined;
   readonly description?: string | undefined;
+  /** Languages this page is published in. Every language unless a page says otherwise. */
+  readonly availableIn?: readonly LangCode[] | undefined;
+  readonly ogType?: 'website' | 'article' | undefined;
+  readonly jsonLd?: readonly JsonLd[] | undefined;
 }
 
-const { lang, title, description } = Astro.props;
+const { lang, title, description, availableIn = LANG_CODES, ogType, jsonLd } = Astro.props;
 const language = getLanguage(lang);
 const t = useTranslations(lang);
 const fonts = FONTS[language.fontStack];
@@ -150,8 +157,14 @@ const metrics = [
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <title>{title}</title>
-    {description !== undefined && <meta name="description" content={description} />}
+    <Seo
+      lang={lang}
+      title={title}
+      description={description}
+      availableIn={availableIn}
+      ogType={ogType}
+      jsonLd={jsonLd}
+    />
     {
       fonts.preload.map((href) => (
         <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />

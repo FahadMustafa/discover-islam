@@ -1,0 +1,66 @@
+---
+/**
+ * Every `<head>` tag a crawler cares about. Rendered by Base.astro, so pages
+ * only supply what they know: a page name, a description, which languages the
+ * page exists in, and any JSON-LD.
+ *
+ * The path is read from `Astro.url` rather than passed in, so the canonical URL
+ * and the hreflang set can never drift from the URL the page was actually built
+ * at.
+ */
+import { type LangCode, getLanguage } from '../i18n/languages.ts';
+import { useTranslations } from '../i18n/ui/index.ts';
+import { type JsonLd, buildAlternates, ogLocale, pageUrl } from '../lib/seo.ts';
+
+interface Props {
+  readonly lang: LangCode;
+  /** Page name for the `"{page} · Discover Islam"` template. Omit on a language home. */
+  readonly title?: string | undefined;
+  readonly description?: string | undefined;
+  /** Languages this page is published in. Defaults to every language. */
+  readonly availableIn: readonly LangCode[];
+  readonly ogType?: 'website' | 'article' | undefined;
+  readonly jsonLd?: readonly JsonLd[] | undefined;
+}
+
+const { lang, title, description, availableIn, ogType = 'website', jsonLd = [] } = Astro.props;
+
+const language = getLanguage(lang);
+const t = useTranslations(lang);
+
+// The "Discover Islam" half of the title, in the reader's language. A language
+// home is the wordmark alone rather than "Home · Discover Islam".
+const fullTitle = title === undefined ? t.siteTitle : `${title} · ${t.siteTitle}`;
+
+const prefix = `/${lang}/`;
+const pathname = Astro.url.pathname;
+const path = pathname.startsWith(prefix) ? pathname.slice(prefix.length) : '';
+
+const canonical = pageUrl(lang, path);
+const alternates = buildAlternates({ path, availableIn });
+---
+
+<title>{fullTitle}</title>
+{description !== undefined && <meta name="description" content={description} />}
+<link rel="canonical" href={canonical} />
+
+{
+  alternates.map((alternate) => (
+    <link rel="alternate" hreflang={alternate.hreflang} href={alternate.href} />
+  ))
+}
+
+<meta property="og:site_name" content={t.siteTitle} />
+<meta property="og:title" content={fullTitle} />
+{description !== undefined && <meta property="og:description" content={description} />}
+<meta property="og:url" content={canonical} />
+<meta property="og:type" content={ogType} />
+<meta property="og:locale" content={ogLocale(language.locale)} />
+<meta name="twitter:card" content="summary" />
+
+{
+  // Structured data, not client JavaScript: no code runs from these blocks.
+  jsonLd.map((graph) => (
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(graph)} />
+  ))
+}

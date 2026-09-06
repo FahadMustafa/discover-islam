@@ -1,6 +1,6 @@
 import { type CollectionEntry, getCollection } from 'astro:content';
 
-import { type LangCode, isLangCode } from '../i18n/languages.ts';
+import { LANG_CODES, type LangCode, isLangCode } from '../i18n/languages.ts';
 
 export type IntroPage = CollectionEntry<'intro'>;
 export type QuranSource = CollectionEntry<'quranSources'>;
@@ -44,6 +44,24 @@ export async function getRoutableIntroPages(): Promise<IntroPage[]> {
 export async function getIntroPagesFor(lang: LangCode): Promise<IntroPage[]> {
   const pages = await getRoutableIntroPages();
   return pages.filter((page) => parseIntroId(page.id).lang === lang);
+}
+
+/**
+ * Languages in which a given intro slug has a routable page, in registry order.
+ *
+ * This is what hreflang must be built from: in production an unreviewed
+ * translation has no route, so advertising it as an alternate would point
+ * crawlers at a 404.
+ */
+export async function getLanguagesWithSlug(slug: string): Promise<LangCode[]> {
+  const pages = await getRoutableIntroPages();
+  const published = new Set(
+    pages
+      .map((page) => parseIntroId(page.id))
+      .filter((id) => id.slug === slug)
+      .map((id) => id.lang),
+  );
+  return LANG_CODES.filter((code) => published.has(code));
 }
 
 /** Every Quran source, name-sorted. Used by the attribution page. */

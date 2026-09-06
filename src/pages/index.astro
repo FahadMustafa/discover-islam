@@ -7,6 +7,7 @@
  */
 import { LANGUAGES } from '../i18n/languages.ts';
 import { en } from '../i18n/ui/en.ts';
+import { SITE_URL } from '../lib/seo.ts';
 import '../styles/global.css';
 ---
 
@@ -17,6 +18,20 @@ import '../styles/global.css';
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <title>{en.siteTitle}</title>
     <meta name="description" content={en.siteTagline} />
+    <link rel="canonical" href={`${SITE_URL}/`} />
+    <!-- The chooser itself is the x-default: it is the one page that serves every reader. -->
+    <link rel="alternate" hreflang="x-default" href={`${SITE_URL}/`} />
+    {
+      LANGUAGES.map((language) => (
+        <link rel="alternate" hreflang={language.locale} href={`${SITE_URL}/${language.code}/`} />
+      ))
+    }
+    <meta property="og:site_name" content={en.siteTitle} />
+    <meta property="og:title" content={en.siteTitle} />
+    <meta property="og:description" content={en.siteTagline} />
+    <meta property="og:url" content={`${SITE_URL}/`} />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
   </head>
   <body class="page">
     <main class="shell chooser">

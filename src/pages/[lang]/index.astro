@@ -7,20 +7,21 @@ import type { GetStaticPaths } from 'astro';
 
 import Hero from '../../components/Hero.astro';
 import Base from '../../layouts/Base.astro';
-import { LANGUAGES, getLanguage, toLangCode } from '../../i18n/languages.ts';
+import { LANGUAGES, toLangCode } from '../../i18n/languages.ts';
 import { useTranslations } from '../../i18n/ui/index.ts';
 import { SHOW_DRAFTS, getIntroPagesFor, isDraft, parseIntroId } from '../../lib/content.ts';
+import { organizationSchema } from '../../lib/seo.ts';
 
 export const getStaticPaths = (() =>
   LANGUAGES.map((language) => ({ params: { lang: language.code } }))) satisfies GetStaticPaths;
 
 const lang = toLangCode(Astro.params.lang);
-const language = getLanguage(lang);
 const t = useTranslations(lang);
 const pages = await getIntroPagesFor(lang);
 ---
 
-<Base lang={lang} title={`${t.siteTitle} — ${language.name}`} description={t.siteTagline}>
+<!-- No `title`: a language home is titled with the wordmark alone, not "Home · Discover Islam". -->
+<Base lang={lang} description={t.siteTagline} jsonLd={[organizationSchema()]}>
   <Hero title={t.siteTitle} tagline={t.siteTagline} />
 
   <div class="shell">
