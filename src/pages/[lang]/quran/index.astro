@@ -10,7 +10,6 @@ import Base from '../../../layouts/Base.astro';
 import { LANGUAGES, toLangCode } from '../../../i18n/languages.ts';
 import { useTranslations } from '../../../i18n/ui/index.ts';
 import { getQuranSourcesFor } from '../../../lib/content.ts';
-import { firstSentence } from '../../../lib/text.ts';
 
 export const getStaticPaths = (() =>
   LANGUAGES.map((language) => ({ params: { lang: language.code } }))) satisfies GetStaticPaths;
@@ -23,7 +22,7 @@ const items = sources.map(({ source, url }) => ({
   title: source.data.name,
   url,
   meta: [`${t.labelPublisher}: ${source.data.publisher}`],
-  note: firstSentence(source.data.notes),
+  note: source.data.notes,
 }));
 ---
 
