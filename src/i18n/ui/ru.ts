@@ -1,50 +1,47 @@
 /**
  * Russian UI strings.
  *
- * Every value below is still the English text. Translate them, then delete the
- * `TODO translate` marker. The `satisfies typeof en` below makes a missing or
- * misspelled key a compile error.
+ * The `satisfies typeof en` below makes a missing or misspelled key a compile
+ * error.
  */
 import type { en } from './en.ts';
 
-// TODO translate
 export const ru = {
-  siteTitle: 'Discover Islam',
-  siteTagline: 'An introduction to Islam, in your language.',
+  siteTitle: 'Открой для себя ислам',
+  siteTagline: 'Введение в ислам на вашем языке.',
 
-  chooseLanguage: 'Choose your language',
-  languageChooserNote: 'This page is deliberately plain so it loads anywhere.',
+  chooseLanguage: 'Выберите язык',
+  languageChooserNote: 'Выберите язык, чтобы начать. Все страницы есть на каждом из них.',
 
-  navHome: 'Home',
-  navIntro: 'Introduction',
-  navQuran: 'The Quran',
-  navSources: 'Sources',
+  navHome: 'Главная',
+  navIntro: 'Введение',
+  navQuran: 'Коран',
+  navSources: 'Источники',
 
-  introHeading: 'Introduction',
-  introEmpty: 'No pages have been published in this language yet.',
+  introHeading: 'Введение',
+  introEmpty: 'На этом языке пока не опубликовано ни одной страницы.',
 
-  quranHeading: 'Read the Quran',
-  quranIntro: 'Translations and recitations available in this language.',
-  quranEmpty: 'No translations have been listed for this language yet.',
+  quranHeading: 'Читать Коран',
+  quranIntro: 'Переводы и чтения, доступные на этом языке.',
+  quranEmpty: 'Для этого языка переводы пока не указаны.',
 
-  sourcesHeading: 'Sources and attribution',
-  sourcesIntro: 'Everything quoted on this site, with its publisher and licence.',
+  sourcesHeading: 'Источники и указание авторства',
+  sourcesIntro: 'Всё, на что опирается сайт, с издателем и условиями использования.',
 
-  labelPublisher: 'Publisher',
-  labelLicense: 'Licence',
-  labelLanguages: 'Languages',
-  labelNotes: 'Notes',
-  labelSources: 'Sources',
-  labelReviewedBy: 'Reviewed by',
+  labelPublisher: 'Издатель',
+  labelLicense: 'Лицензия',
+  labelLanguages: 'Языки',
+  labelNotes: 'Примечания',
+  labelSources: 'Источники',
+  labelReviewedBy: 'Проверил',
 
-  draftBadge: 'Draft — not yet reviewed',
-  backToIndex: 'Back to the introduction',
+  draftBadge: 'Черновик, ещё не проверен',
+  backToIndex: 'Назад к введению',
 
-  // TODO translate
-  skipToContent: 'Skip to content',
-  languageLabel: 'Language',
-  readMore: 'Read more',
-  showLicense: 'Licence terms',
-  quranCalloutNote: 'Every translation we link to, with who published it.',
-  sourcesIntroHeading: 'Cited on the introduction pages',
+  skipToContent: 'Перейти к содержанию',
+  languageLabel: 'Язык',
+  readMore: 'Читать дальше',
+  showLicense: 'Условия лицензии',
+  quranCalloutNote: 'Каждый перевод, на который мы ссылаемся, и кто его издал.',
+  sourcesIntroHeading: 'Цитируется на страницах введения',
 } satisfies typeof en;
