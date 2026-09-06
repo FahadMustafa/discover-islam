@@ -10,7 +10,7 @@ export const en = {
   siteTagline: 'An introduction to Islam, in your language.',
 
   chooseLanguage: 'Choose your language',
-  languageChooserNote: 'This page is deliberately plain so it loads anywhere.',
+  languageChooserNote: 'Pick a language to start. Every page here exists in all of them.',
 
   navHome: 'Home',
   navIntro: 'Introduction',
@@ -25,7 +25,7 @@ export const en = {
   quranEmpty: 'No translations have been listed for this language yet.',
 
   sourcesHeading: 'Sources and attribution',
-  sourcesIntro: 'Everything quoted on this site, with its publisher and licence.',
+  sourcesIntro: 'Everything this site draws on, with its publisher and terms of use.',
 
   labelPublisher: 'Publisher',
   labelLicense: 'Licence',
@@ -34,13 +34,13 @@ export const en = {
   labelSources: 'Sources',
   labelReviewedBy: 'Reviewed by',
 
-  draftBadge: 'Draft — not yet reviewed',
+  draftBadge: 'Draft, not yet reviewed',
   backToIndex: 'Back to the introduction',
 
   skipToContent: 'Skip to content',
   languageLabel: 'Language',
   readMore: 'Read more',
   showLicense: 'Licence terms',
-  quranCalloutNote: 'Every translation we link to, with who published it.',
+  quranCalloutNote: 'Every translation we link to, and who published it.',
   sourcesIntroHeading: 'Cited on the introduction pages',
 };
