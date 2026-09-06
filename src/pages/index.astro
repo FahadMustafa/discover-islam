@@ -1,0 +1,43 @@
+---
+/**
+ * Root language chooser. Deliberately plain and self-contained: no layout, no
+ * webfonts, no JavaScript. It exists so someone landing on the bare domain can
+ * find their language on a slow connection.
+ */
+import { LANGUAGES } from '../i18n/languages.ts';
+import { en } from '../i18n/ui/en.ts';
+import '../styles/global.css';
+---
+
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{en.siteTitle}</title>
+    <meta name="description" content={en.siteTagline} />
+  </head>
+  <body>
+    <main>
+      <h1>{en.siteTitle}</h1>
+      <p>{en.siteTagline}</p>
+      <h2>{en.chooseLanguage}</h2>
+      <ul class="plain">
+        {
+          LANGUAGES.map((language) => (
+            <li>
+              <a
+                href={`/${language.code}/`}
+                hreflang={language.locale}
+                lang={language.locale}
+                dir={language.dir}
+              >
+                {language.name}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <p><small>{en.languageChooserNote}</small></p>
+    </main>
+  </body>
+</html>

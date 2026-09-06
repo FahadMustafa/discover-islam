@@ -1,0 +1,11 @@
+dist/
+.astro/
+node_modules/
+.beads/
+.superpowers/
+package-lock.json
+
+# Owned by other agents / tooling; leave their formatting alone.
+AGENTS.md
+CLAUDE.md
+README.md

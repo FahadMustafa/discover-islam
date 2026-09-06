@@ -1,0 +1,95 @@
+---
+/**
+ * The only layout. Sets `lang` and `dir` from the language registry and pulls
+ * in just the webfonts that language actually needs.
+ *
+ * Fonts are imported with Vite's `?url` suffix rather than as side-effect CSS
+ * imports: that hands us a URL we can attach conditionally, so an English
+ * reader never downloads the Arabic or Devanagari faces.
+ */
+import newsreaderUrl from '@fontsource-variable/newsreader/index.css?url';
+import sourceSans3Url from '@fontsource-variable/source-sans-3/index.css?url';
+import notoNaskhArabic400Url from '@fontsource/noto-naskh-arabic/arabic-400.css?url';
+import notoNaskhArabic700Url from '@fontsource/noto-naskh-arabic/arabic-700.css?url';
+import notoSansDevanagari400Url from '@fontsource/noto-sans-devanagari/devanagari-400.css?url';
+import notoSansDevanagari700Url from '@fontsource/noto-sans-devanagari/devanagari-700.css?url';
+
+import { type FontStack, type LangCode, getLanguage } from '../i18n/languages.ts';
+import { useTranslations } from '../i18n/ui/index.ts';
+import '../styles/global.css';
+
+interface FontChoice {
+  /** Stylesheets to load for this stack. Empty means system fonts only. */
+  readonly hrefs: readonly string[];
+  readonly body: string;
+  readonly heading: string;
+}
+
+const SYSTEM_SANS = 'system-ui, sans-serif';
+const LATIN_SANS = `'Source Sans 3 Variable', ${SYSTEM_SANS}`;
+const LATIN_SERIF = `'Newsreader Variable', Georgia, serif`;
+const LATIN_URLS = [sourceSans3Url, newsreaderUrl];
+
+const FONTS: Record<FontStack, FontChoice> = {
+  latin: { hrefs: LATIN_URLS, body: LATIN_SANS, heading: LATIN_SERIF },
+  // Source Sans 3 and Newsreader both cover Cyrillic, so no extra face.
+  cyrillic: { hrefs: LATIN_URLS, body: LATIN_SANS, heading: LATIN_SERIF },
+  arabic: {
+    hrefs: [notoNaskhArabic400Url, notoNaskhArabic700Url],
+    body: `'Noto Naskh Arabic', ${SYSTEM_SANS}`,
+    heading: `'Noto Naskh Arabic', ${SYSTEM_SANS}`,
+  },
+  devanagari: {
+    hrefs: [notoSansDevanagari400Url, notoSansDevanagari700Url],
+    body: `'Noto Sans Devanagari', ${SYSTEM_SANS}`,
+    heading: `'Noto Sans Devanagari', ${SYSTEM_SANS}`,
+  },
+  // A usable CJK webfont is several megabytes. System fonts it is.
+  cjk: {
+    hrefs: [],
+    body: `'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', ${SYSTEM_SANS}`,
+    heading: `'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', ${SYSTEM_SANS}`,
+  },
+};
+
+interface Props {
+  readonly lang: LangCode;
+  readonly title: string;
+  readonly description?: string | undefined;
+}
+
+const { lang, title, description } = Astro.props;
+const language = getLanguage(lang);
+const t = useTranslations(lang);
+const fonts = FONTS[language.fontStack];
+---
+
+<html lang={language.locale} dir={language.dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    {description !== undefined && <meta name="description" content={description} />}
+    {fonts.hrefs.map((href) => <link rel="stylesheet" href={href} />)}
+    <style is:inline set:html={`:root{--font-body:${fonts.body};--font-heading:${fonts.heading};}`}
+    ></style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href={`/${lang}/`}>{t.navHome}</a></li>
+          <li><a href={`/${lang}/quran/`}>{t.navQuran}</a></li>
+          <li><a href={`/${lang}/sources/`}>{t.navSources}</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer>
+      <p>{t.siteTitle}</p>
+      <p><a href="/">{t.chooseLanguage}</a></p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+---
+import type { GetStaticPaths } from 'astro';
+
+import Base from '../../layouts/Base.astro';
+import { LANGUAGES, getLanguage, toLangCode } from '../../i18n/languages.ts';
+import { useTranslations } from '../../i18n/ui/index.ts';
+import { SHOW_DRAFTS, getIntroPagesFor, isDraft, parseIntroId } from '../../lib/content.ts';
+
+export const getStaticPaths = (() =>
+  LANGUAGES.map((language) => ({ params: { lang: language.code } }))) satisfies GetStaticPaths;
+
+const lang = toLangCode(Astro.params.lang);
+const language = getLanguage(lang);
+const t = useTranslations(lang);
+const pages = await getIntroPagesFor(lang);
+---
+
+<Base lang={lang} title={`${t.siteTitle} — ${language.name}`} description={t.siteTagline}>
+  <h1>{t.siteTitle}</h1>
+  <p>{t.siteTagline}</p>
+
+  <h2>{t.introHeading}</h2>
+  {pages.length === 0 && <p>{t.introEmpty}</p>}
+  <ul class="plain">
+    {
+      pages.map((page) => (
+        <li>
+          <a href={`/${lang}/intro/${parseIntroId(page.id).slug}/`}>{page.data.title}</a>
+          {SHOW_DRAFTS && isDraft(page) && (
+            <>
+              {' '}
+              <span class="draft-badge">{t.draftBadge}</span>
+            </>
+          )}
+          <p>{page.data.description}</p>
+        </li>
+      ))
+    }
+  </ul>
+</Base>

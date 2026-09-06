@@ -1,0 +1,50 @@
+---
+import type { GetStaticPaths } from 'astro';
+
+import Base from '../../../layouts/Base.astro';
+import { LANGUAGES, getLanguage, toLangCode } from '../../../i18n/languages.ts';
+import { useTranslations } from '../../../i18n/ui/index.ts';
+import { getQuranSourcesFor } from '../../../lib/content.ts';
+
+export const getStaticPaths = (() =>
+  LANGUAGES.map((language) => ({ params: { lang: language.code } }))) satisfies GetStaticPaths;
+
+const lang = toLangCode(Astro.params.lang);
+const t = useTranslations(lang);
+const sources = await getQuranSourcesFor(lang);
+---
+
+<Base lang={lang} title={`${t.quranHeading} — ${t.siteTitle}`} description={t.quranIntro}>
+  <h1>{t.quranHeading}</h1>
+  <p>{t.quranIntro}</p>
+
+  {sources.length === 0 && <p>{t.quranEmpty}</p>}
+  <ul class="plain">
+    {
+      sources.map((source) => (
+        <li>
+          <h2>
+            <a href={source.data.url} rel="noopener noreferrer">
+              {source.data.name}
+            </a>
+          </h2>
+          <p>
+            {t.labelPublisher}: {source.data.publisher}
+          </p>
+          <p>
+            {t.labelLicense}: {source.data.license}
+          </p>
+          <p>
+            {t.labelLanguages}:{' '}
+            {source.data.languages.map((code) => getLanguage(code).name).join(', ')}
+          </p>
+          {source.data.notes !== undefined && (
+            <p>
+              {t.labelNotes}: {source.data.notes}
+            </p>
+          )}
+        </li>
+      ))
+    }
+  </ul>
+</Base>

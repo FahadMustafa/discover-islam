@@ -1,0 +1,63 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { render } from 'astro:content';
+
+import Base from '../../../layouts/Base.astro';
+import { toLangCode } from '../../../i18n/languages.ts';
+import { useTranslations } from '../../../i18n/ui/index.ts';
+import {
+  SHOW_DRAFTS,
+  type IntroPage,
+  getRoutableIntroPages,
+  isDraft,
+  parseIntroId,
+} from '../../../lib/content.ts';
+
+export const getStaticPaths = (async () => {
+  const pages = await getRoutableIntroPages();
+  return pages.map((page) => {
+    const { lang, slug } = parseIntroId(page.id);
+    return { params: { lang, slug }, props: { page } };
+  });
+}) satisfies GetStaticPaths;
+
+interface Props {
+  readonly page: IntroPage;
+}
+
+const { page } = Astro.props as Props;
+const lang = toLangCode(Astro.params.lang);
+const t = useTranslations(lang);
+const { Content } = await render(page);
+const { reviewer } = page.data.review;
+---
+
+<Base lang={lang} title={page.data.title} description={page.data.description}>
+  {SHOW_DRAFTS && isDraft(page) && <p class="draft-badge">{t.draftBadge}</p>}
+  <h1>{page.data.title}</h1>
+  <Content />
+
+  <h2>{t.labelSources}</h2>
+  <ul class="plain">
+    {
+      page.data.sources.map((source) => (
+        <li>
+          <a href={source.url} rel="noopener noreferrer">
+            {source.title}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+  {
+    reviewer !== undefined && (
+      <p>
+        <small>
+          {t.labelReviewedBy}: {reviewer}
+        </small>
+      </p>
+    )
+  }
+
+  <p><a href={`/${lang}/`}>{t.backToIndex}</a></p>
+</Base>
