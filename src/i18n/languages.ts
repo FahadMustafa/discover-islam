@@ -52,7 +52,7 @@ export const LANG_CODES: readonly LangCode[] = LANGUAGES.map((language) => langu
 
 /** Narrow arbitrary input (a route param, a YAML value) to a known code. */
 export function isLangCode(value: unknown): value is LangCode {
-  return typeof value === 'string' && LANG_CODES.includes(value as LangCode);
+  return typeof value === 'string' && (LANG_CODES as readonly string[]).includes(value);
 }
 
 /**

@@ -46,10 +46,24 @@ export async function getIntroPagesFor(lang: LangCode): Promise<IntroPage[]> {
   return pages.filter((page) => parseIntroId(page.id).lang === lang);
 }
 
-/** Quran sources that offer something in the given language. */
-export async function getQuranSourcesFor(lang: LangCode): Promise<QuranSource[]> {
+/** Every Quran source, name-sorted. Used by the attribution page. */
+export async function getAllQuranSources(): Promise<QuranSource[]> {
   const sources = await getCollection('quranSources');
-  return sources
-    .filter((source) => source.data.languages.includes(lang))
-    .sort((a, b) => a.data.name.localeCompare(b.data.name));
+  return [...sources].sort((a, b) => a.data.name.localeCompare(b.data.name));
+}
+
+/**
+ * Quran sources with a verified deep link for this language, paired with that
+ * link. Driven by `perLanguage`, not by declared `languages`: a source whose
+ * per-language URLs were never confirmed stays off the reader's page rather
+ * than sending them to a landing page that may not have their language.
+ */
+export async function getQuranSourcesFor(
+  lang: LangCode,
+): Promise<{ source: QuranSource; url: string }[]> {
+  const sources = await getAllQuranSources();
+  return sources.flatMap((source) => {
+    const url = source.data.perLanguage?.[lang];
+    return url === undefined ? [] : [{ source, url }];
+  });
 }

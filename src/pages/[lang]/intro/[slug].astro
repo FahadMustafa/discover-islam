@@ -25,7 +25,7 @@ interface Props {
   readonly page: IntroPage;
 }
 
-const { page } = Astro.props as Props;
+const { page }: Props = Astro.props;
 const lang = toLangCode(Astro.params.lang);
 const t = useTranslations(lang);
 const { Content } = await render(page);
@@ -42,9 +42,7 @@ const { reviewer } = page.data.review;
     {
       page.data.sources.map((source) => (
         <li>
-          <a href={source.url} rel="noopener noreferrer">
-            {source.title}
-          </a>
+          <a href={source.url}>{source.title}</a>
         </li>
       ))
     }

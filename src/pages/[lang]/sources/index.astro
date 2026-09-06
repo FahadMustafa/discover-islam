@@ -1,12 +1,11 @@
 ---
 /** Attribution page: every source the site relies on, in one list. */
 import type { GetStaticPaths } from 'astro';
-import { getCollection } from 'astro:content';
 
 import Base from '../../../layouts/Base.astro';
 import { LANGUAGES, getLanguage, toLangCode } from '../../../i18n/languages.ts';
 import { useTranslations } from '../../../i18n/ui/index.ts';
-import { getRoutableIntroPages, parseIntroId } from '../../../lib/content.ts';
+import { getAllQuranSources, getRoutableIntroPages, parseIntroId } from '../../../lib/content.ts';
 
 export const getStaticPaths = (() =>
   LANGUAGES.map((language) => ({ params: { lang: language.code } }))) satisfies GetStaticPaths;
@@ -14,9 +13,7 @@ export const getStaticPaths = (() =>
 const lang = toLangCode(Astro.params.lang);
 const t = useTranslations(lang);
 
-const quranSources = (await getCollection('quranSources')).sort((a, b) =>
-  a.data.name.localeCompare(b.data.name),
-);
+const quranSources = await getAllQuranSources();
 
 // Citations from the articles in this language, de-duplicated by URL.
 const pages = await getRoutableIntroPages();
@@ -38,10 +35,8 @@ for (const page of pages) {
     {
       quranSources.map((source) => (
         <li>
-          <a href={source.data.url} rel="noopener noreferrer">
-            {source.data.name}
-          </a>{' '}
-          — {source.data.publisher}, {source.data.license} (
+          <a href={source.data.url}>{source.data.name}</a> — {source.data.publisher},{' '}
+          {source.data.license} (
           {source.data.languages.map((code) => getLanguage(code).name).join(', ')})
         </li>
       ))
@@ -53,9 +48,7 @@ for (const page of pages) {
     {
       [...citations.values()].map((source) => (
         <li>
-          <a href={source.url} rel="noopener noreferrer">
-            {source.title}
-          </a>
+          <a href={source.url}>{source.title}</a>
         </li>
       ))
     }

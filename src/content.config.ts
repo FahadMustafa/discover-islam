@@ -2,7 +2,7 @@ import { file, glob } from 'astro/loaders';
 import { defineCollection } from 'astro:content';
 import { z } from 'astro/zod';
 
-import { type LangCode, isLangCode } from './i18n/languages.ts';
+import { LANG_CODES, type LangCode, isLangCode } from './i18n/languages.ts';
 
 /** A language code validated against the registry, typed as `LangCode`. */
 const langCode = z.custom<LangCode>(isLangCode, {
@@ -16,7 +16,8 @@ const langCode = z.custom<LangCode>(isLangCode, {
 const review = z.object({
   status: z.enum(['draft', 'reviewed']),
   reviewer: z.string().optional(),
-  date: z.coerce.date().optional(),
+  /** Free-form date string, e.g. '2026-09-06'. Not parsed; only displayed. */
+  date: z.string().optional(),
 });
 
 /**
@@ -44,9 +45,20 @@ const quranSources = defineCollection({
     name: z.string().min(1),
     url: z.url(),
     publisher: z.string().min(1),
+    /**
+     * Declared coverage: the languages this source offers something in. Drives
+     * the attribution list on the Sources page, not the per-language Quran page.
+     */
     languages: z.array(langCode).min(1),
     license: z.string().min(1),
-    notes: z.string().optional(),
+    /** Short prose only. Per-language URLs belong in `perLanguage`. */
+    notes: z.string().min(1),
+    /**
+     * Verified deep links, keyed by language. A source only appears on
+     * /{lang}/quran/ if it has an entry here, so a source whose per-language
+     * URLs were never confirmed simply omits it and stays on the Sources page.
+     */
+    perLanguage: z.partialRecord(z.enum(LANG_CODES), z.url()).optional(),
   }),
 });
 

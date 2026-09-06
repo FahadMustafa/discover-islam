@@ -3,10 +3,8 @@ title: ما هو الإسلام؟
 description: مقدمة موجزة عما يؤمن به المسلمون ومن أين تأتي هذه المعتقدات.
 order: 1
 sources:
-  - title: القرآن ٢:٢٥٥ (تنزيل)
-    url: https://tanzil.net/#2:255
-  - title: دائرة المعارف البريطانية — الإسلام
-    url: https://www.britannica.com/topic/Islam
+  - title: IslamHouse (العربية)
+    url: https://islamhouse.com/ar/
 review:
   status: draft
 ---

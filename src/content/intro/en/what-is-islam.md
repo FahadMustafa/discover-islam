@@ -3,10 +3,8 @@ title: What is Islam?
 description: A short introduction to what Muslims believe and where those beliefs come from.
 order: 1
 sources:
-  - title: Quran 2:255 (Tanzil)
-    url: https://tanzil.net/#2:255
-  - title: Encyclopaedia Britannica — Islam
-    url: https://www.britannica.com/topic/Islam
+  - title: IslamHouse (English)
+    url: https://islamhouse.com/en/
 review:
   status: draft
 ---
