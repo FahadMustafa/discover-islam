@@ -1,50 +1,47 @@
 /**
  * Arabic UI strings.
  *
- * Every value below is still the English text. Translate them, then delete the
- * `TODO translate` marker. The `satisfies typeof en` below makes a missing or
- * misspelled key a compile error.
+ * The `satisfies typeof en` below makes a missing or misspelled key a compile
+ * error.
  */
 import type { en } from './en.ts';
 
-// TODO translate
 export const ar = {
-  siteTitle: 'Discover Islam',
-  siteTagline: 'An introduction to Islam, in your language.',
+  siteTitle: 'اكتشف الإسلام',
+  siteTagline: 'مقدمة إلى الإسلام بلغتك.',
 
-  chooseLanguage: 'Choose your language',
-  languageChooserNote: 'This page is deliberately plain so it loads anywhere.',
+  chooseLanguage: 'اختر لغتك',
+  languageChooserNote: 'اختر لغة لتبدأ. كل صفحة هنا موجودة بجميع هذه اللغات.',
 
-  navHome: 'Home',
-  navIntro: 'Introduction',
-  navQuran: 'The Quran',
-  navSources: 'Sources',
+  navHome: 'الرئيسة',
+  navIntro: 'مقدمة',
+  navQuran: 'القرآن الكريم',
+  navSources: 'المصادر',
 
-  introHeading: 'Introduction',
-  introEmpty: 'No pages have been published in this language yet.',
+  introHeading: 'مقدمة',
+  introEmpty: 'لم تُنشر بعد أي صفحة بهذه اللغة.',
 
-  quranHeading: 'Read the Quran',
-  quranIntro: 'Translations and recitations available in this language.',
-  quranEmpty: 'No translations have been listed for this language yet.',
+  quranHeading: 'اقرأ القرآن الكريم',
+  quranIntro: 'ترجمات وتلاوات متاحة بهذه اللغة.',
+  quranEmpty: 'لم تُدرج بعد أي ترجمة بهذه اللغة.',
 
-  sourcesHeading: 'Sources and attribution',
-  sourcesIntro: 'Everything quoted on this site, with its publisher and licence.',
+  sourcesHeading: 'المصادر وحقوقها',
+  sourcesIntro: 'كل ما يعتمد عليه هذا الموقع، مع ناشره وشروط استخدامه.',
 
-  labelPublisher: 'Publisher',
-  labelLicense: 'Licence',
-  labelLanguages: 'Languages',
-  labelNotes: 'Notes',
-  labelSources: 'Sources',
-  labelReviewedBy: 'Reviewed by',
+  labelPublisher: 'الناشر',
+  labelLicense: 'الترخيص',
+  labelLanguages: 'اللغات',
+  labelNotes: 'ملاحظات',
+  labelSources: 'المصادر',
+  labelReviewedBy: 'راجعها',
 
-  draftBadge: 'Draft — not yet reviewed',
-  backToIndex: 'Back to the introduction',
+  draftBadge: 'مسودة لم تُراجع بعد',
+  backToIndex: 'رجوع إلى المقدمة',
 
-  // TODO translate
-  skipToContent: 'Skip to content',
-  languageLabel: 'Language',
-  readMore: 'Read more',
-  showLicense: 'Licence terms',
-  quranCalloutNote: 'Every translation we link to, with who published it.',
-  sourcesIntroHeading: 'Cited on the introduction pages',
+  skipToContent: 'تخطَّ إلى المحتوى',
+  languageLabel: 'اللغة',
+  readMore: 'اقرأ المزيد',
+  showLicense: 'شروط الترخيص',
+  quranCalloutNote: 'كل ترجمة نضع رابطها، ومن نشرها.',
+  sourcesIntroHeading: 'مذكورة في صفحات المقدمة',
 } satisfies typeof en;
