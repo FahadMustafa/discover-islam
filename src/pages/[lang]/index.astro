@@ -1,6 +1,11 @@
 ---
+/**
+ * Language home: the hero, then the introduction in reading order, then a
+ * pointer to the Quran page — which is the thing most people arrive wanting.
+ */
 import type { GetStaticPaths } from 'astro';
 
+import Hero from '../../components/Hero.astro';
 import Base from '../../layouts/Base.astro';
 import { LANGUAGES, getLanguage, toLangCode } from '../../i18n/languages.ts';
 import { useTranslations } from '../../i18n/ui/index.ts';
@@ -16,25 +21,35 @@ const pages = await getIntroPagesFor(lang);
 ---
 
 <Base lang={lang} title={`${t.siteTitle} — ${language.name}`} description={t.siteTagline}>
-  <h1>{t.siteTitle}</h1>
-  <p>{t.siteTagline}</p>
+  <Hero title={t.siteTitle} tagline={t.siteTagline} />
 
-  <h2>{t.introHeading}</h2>
-  {pages.length === 0 && <p>{t.introEmpty}</p>}
-  <ul class="plain">
+  <div class="shell">
+    <h2>{t.introHeading}</h2>
+    {pages.length === 0 && <p class="note measure">{t.introEmpty}</p>}
+
     {
-      pages.map((page) => (
-        <li>
-          <a href={`/${lang}/intro/${parseIntroId(page.id).slug}/`}>{page.data.title}</a>
-          {SHOW_DRAFTS && isDraft(page) && (
-            <>
-              {' '}
-              <span class="draft-badge">{t.draftBadge}</span>
-            </>
-          )}
-          <p>{page.data.description}</p>
-        </li>
-      ))
+      pages.length > 0 && (
+        <ol class="reading-list">
+          {pages.map((page) => (
+            <li>
+              <h2>
+                <a href={`/${lang}/intro/${parseIntroId(page.id).slug}/`}>{page.data.title}</a>
+              </h2>
+              {SHOW_DRAFTS && isDraft(page) && (
+                <p>
+                  <span class="draft-badge">{t.draftBadge}</span>
+                </p>
+              )}
+              <p>{page.data.description}</p>
+            </li>
+          ))}
+        </ol>
+      )
     }
-  </ul>
+
+    <div class="callout">
+      <h2><a href={`/${lang}/quran/`}>{t.quranHeading}</a></h2>
+      <p>{t.quranCalloutNote}</p>
+    </div>
+  </div>
 </Base>

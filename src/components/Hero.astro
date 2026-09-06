@@ -1,0 +1,69 @@
+---
+/**
+ * The language home's opening band: a title, one line of orientation, and the
+ * site's only ornament behind them — an eight-point star lattice (khatim),
+ * drawn as an inline SVG <pattern> so it costs no request and inherits the
+ * text colour.
+ *
+ * The star is generated rather than hand-typed: an {8/3} star polygon has an
+ * inner radius of cos(3pi/8) / cos(pi/4) = 0.5412 of its outer radius, and
+ * getting that ratio wrong by eye is how these end up looking like asterisks.
+ */
+const TILE = 88;
+const OUTER = 30;
+const INNER = OUTER * 0.5412;
+
+/** Star centres per tile: the middle, plus the four corners so the field is
+    continuous across tile edges rather than a grid of isolated motifs. */
+const CENTRES = [
+  [TILE / 2, TILE / 2],
+  [0, 0],
+  [TILE, 0],
+  [0, TILE],
+  [TILE, TILE],
+] as const;
+
+function star(cx: number, cy: number): string {
+  const points: string[] = [];
+  for (let i = 0; i < 16; i += 1) {
+    const radius = i % 2 === 0 ? OUTER : INNER;
+    // Start at -90deg so a point sits at the top of every star.
+    const angle = (Math.PI / 8) * i - Math.PI / 2;
+    const x = cx + radius * Math.cos(angle);
+    const y = cy + radius * Math.sin(angle);
+    points.push(`${x.toFixed(2)},${y.toFixed(2)}`);
+  }
+  return `M${points.join('L')}Z`;
+}
+
+const lattice = CENTRES.map(([cx, cy]) => star(cx, cy)).join(' ');
+
+interface Props {
+  readonly title: string;
+  readonly tagline: string;
+}
+
+const { title, tagline } = Astro.props;
+---
+
+<div class="hero">
+  <svg class="hero__lattice" aria-hidden="true" focusable="false">
+    <defs>
+      <pattern
+        id="star-lattice"
+        width={TILE}
+        height={TILE}
+        patternUnits="userSpaceOnUse"
+        patternTransform="rotate(22.5)"
+      >
+        <path d={lattice} fill="none" stroke="currentColor" stroke-width="1.25"></path>
+      </pattern>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#star-lattice)"></rect>
+  </svg>
+
+  <div class="shell hero__inner">
+    <h1>{title}</h1>
+    <p>{tagline}</p>
+  </div>
+</div>

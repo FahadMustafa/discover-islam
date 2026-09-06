@@ -36,4 +36,11 @@ export const en = {
 
   draftBadge: 'Draft — not yet reviewed',
   backToIndex: 'Back to the introduction',
+
+  skipToContent: 'Skip to content',
+  languageLabel: 'Language',
+  readMore: 'Read more',
+  showLicense: 'Licence terms',
+  quranCalloutNote: 'Every translation we link to, with who published it.',
+  sourcesIntroHeading: 'Cited on the introduction pages',
 };

@@ -1,7 +1,12 @@
 ---
-/** Attribution page: every source the site relies on, in one list. */
+/**
+ * Attribution page: every source the site relies on, its publisher, and its
+ * licence in full inside a <details> so the page stays readable while the exact
+ * terms remain one click away.
+ */
 import type { GetStaticPaths } from 'astro';
 
+import SourceList from '../../../components/SourceList.astro';
 import Base from '../../../layouts/Base.astro';
 import { LANGUAGES, getLanguage, toLangCode } from '../../../i18n/languages.ts';
 import { useTranslations } from '../../../i18n/ui/index.ts';
@@ -14,6 +19,16 @@ const lang = toLangCode(Astro.params.lang);
 const t = useTranslations(lang);
 
 const quranSources = await getAllQuranSources();
+const quranItems = quranSources.map((source) => ({
+  title: source.data.name,
+  url: source.data.url,
+  meta: [
+    `${t.labelPublisher}: ${source.data.publisher}`,
+    `${t.labelLanguages}: ${source.data.languages.map((code) => getLanguage(code).name).join(', ')}`,
+  ],
+  note: source.data.notes,
+  license: source.data.license,
+}));
 
 // Citations from the articles in this language, de-duplicated by URL.
 const pages = await getRoutableIntroPages();
@@ -27,30 +42,16 @@ for (const page of pages) {
 ---
 
 <Base lang={lang} title={`${t.sourcesHeading} — ${t.siteTitle}`} description={t.sourcesIntro}>
-  <h1>{t.sourcesHeading}</h1>
-  <p>{t.sourcesIntro}</p>
+  <div class="shell">
+    <h1>{t.sourcesHeading}</h1>
+    <p class="lede">{t.sourcesIntro}</p>
 
-  <h2>{t.quranHeading}</h2>
-  <ul class="plain">
-    {
-      quranSources.map((source) => (
-        <li>
-          <a href={source.data.url}>{source.data.name}</a> — {source.data.publisher},{' '}
-          {source.data.license} (
-          {source.data.languages.map((code) => getLanguage(code).name).join(', ')})
-        </li>
-      ))
-    }
-  </ul>
+    <SourceList lang={lang} heading={t.quranHeading} items={quranItems} />
 
-  <h2>{t.introHeading}</h2>
-  <ul class="plain">
     {
-      [...citations.values()].map((source) => (
-        <li>
-          <a href={source.url}>{source.title}</a>
-        </li>
-      ))
+      citations.size > 0 && (
+        <SourceList lang={lang} heading={t.sourcesIntroHeading} items={[...citations.values()]} />
+      )
     }
-  </ul>
+  </div>
 </Base>

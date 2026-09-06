@@ -1,8 +1,9 @@
 ---
 /**
- * Root language chooser. Deliberately plain and self-contained: no layout, no
- * webfonts, no JavaScript. It exists so someone landing on the bare domain can
- * find their language on a slow connection.
+ * Root language chooser. Deliberately plain and self-contained: no webfonts, no
+ * JavaScript, one stylesheet. It exists so someone landing on the bare domain
+ * on a slow connection can find their language and get on with it, so it stays
+ * on system fonts rather than waiting on Newsreader to arrive.
  */
 import { LANGUAGES } from '../i18n/languages.ts';
 import { en } from '../i18n/ui/en.ts';
@@ -13,15 +14,17 @@ import '../styles/global.css';
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <title>{en.siteTitle}</title>
     <meta name="description" content={en.siteTagline} />
   </head>
-  <body>
-    <main>
+  <body class="page">
+    <main class="shell chooser">
       <h1>{en.siteTitle}</h1>
-      <p>{en.siteTagline}</p>
+      <p class="lede">{en.siteTagline}</p>
+
       <h2>{en.chooseLanguage}</h2>
-      <ul class="plain">
+      <ul class="language-grid">
         {
           LANGUAGES.map((language) => (
             <li>
@@ -37,7 +40,8 @@ import '../styles/global.css';
           ))
         }
       </ul>
-      <p><small>{en.languageChooserNote}</small></p>
+
+      <p class="note">{en.languageChooserNote}</p>
     </main>
   </body>
 </html>

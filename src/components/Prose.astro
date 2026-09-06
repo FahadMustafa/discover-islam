@@ -1,0 +1,14 @@
+---
+/**
+ * Wraps rendered markdown so the article body gets the reading measure and
+ * vertical rhythm without those rules leaking into the rest of a page.
+ *
+ * The styles live in base.css, not in a scoped <style> here: markdown rendered
+ * through <Content /> never receives Astro's scoping attribute, so a scoped
+ * block would style nothing.
+ */
+---
+
+<div class="prose">
+  <slot />
+</div>

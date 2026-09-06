@@ -1,0 +1,56 @@
+---
+/**
+ * One list shape for every outbound link on the site: the Quran translations,
+ * the attribution register, and the "Read more" citations under an article.
+ *
+ * Licence text is long and legally exact, so it goes inside a native <details>
+ * rather than being cut down or dropped. Collapsed by default, readable in
+ * full, no script.
+ */
+import type { LangCode } from '../i18n/languages.ts';
+import { useTranslations } from '../i18n/ui/index.ts';
+
+export interface SourceItem {
+  readonly title: string;
+  readonly url: string;
+  /** Short facts under the title — publisher, coverage. One line each. */
+  readonly meta?: readonly string[] | undefined;
+  readonly note?: string | undefined;
+  readonly license?: string | undefined;
+}
+
+interface Props {
+  readonly lang: LangCode;
+  readonly items: readonly SourceItem[];
+  /** Omit when the list is the page's only content: item titles then take h2. */
+  readonly heading?: string | undefined;
+}
+
+const { lang, items, heading } = Astro.props;
+const t = useTranslations(lang);
+const ItemHeading = heading === undefined ? 'h2' : 'h3';
+---
+
+{heading !== undefined && <h2>{heading}</h2>}
+
+<ul class="source-list">
+  {
+    items.map((item) => (
+      <li>
+        <ItemHeading class="source-list__title">
+          <a href={item.url}>{item.title}</a>
+        </ItemHeading>
+        {item.meta?.map((line) => (
+          <p class="source-list__meta">{line}</p>
+        ))}
+        {item.note !== undefined && <p class="source-list__note">{item.note}</p>}
+        {item.license !== undefined && (
+          <details class="licence">
+            <summary>{t.showLicense}</summary>
+            <p>{item.license}</p>
+          </details>
+        )}
+      </li>
+    ))
+  }
+</ul>

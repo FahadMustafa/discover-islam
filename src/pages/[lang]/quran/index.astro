@@ -1,10 +1,16 @@
 ---
+/**
+ * The page most readers actually came for: where to read the Quran in their
+ * own language. One list, publisher named, no editorialising.
+ */
 import type { GetStaticPaths } from 'astro';
 
+import SourceList from '../../../components/SourceList.astro';
 import Base from '../../../layouts/Base.astro';
-import { LANGUAGES, getLanguage, toLangCode } from '../../../i18n/languages.ts';
+import { LANGUAGES, toLangCode } from '../../../i18n/languages.ts';
 import { useTranslations } from '../../../i18n/ui/index.ts';
 import { getQuranSourcesFor } from '../../../lib/content.ts';
+import { firstSentence } from '../../../lib/text.ts';
 
 export const getStaticPaths = (() =>
   LANGUAGES.map((language) => ({ params: { lang: language.code } }))) satisfies GetStaticPaths;
@@ -12,37 +18,21 @@ export const getStaticPaths = (() =>
 const lang = toLangCode(Astro.params.lang);
 const t = useTranslations(lang);
 const sources = await getQuranSourcesFor(lang);
+
+const items = sources.map(({ source, url }) => ({
+  title: source.data.name,
+  url,
+  meta: [`${t.labelPublisher}: ${source.data.publisher}`],
+  note: firstSentence(source.data.notes),
+}));
 ---
 
 <Base lang={lang} title={`${t.quranHeading} — ${t.siteTitle}`} description={t.quranIntro}>
-  <h1>{t.quranHeading}</h1>
-  <p>{t.quranIntro}</p>
+  <div class="shell">
+    <h1>{t.quranHeading}</h1>
+    <p class="lede">{t.quranIntro}</p>
 
-  {sources.length === 0 && <p>{t.quranEmpty}</p>}
-  <ul class="plain">
-    {
-      sources.map(({ source, url }) => (
-        <li>
-          <h2>
-            <a href={url}>{source.data.name}</a>
-          </h2>
-          <p>
-            {t.labelPublisher}: {source.data.publisher}
-          </p>
-          <p>
-            {t.labelLicense}: {source.data.license}
-          </p>
-          <p>
-            {t.labelLanguages}:{' '}
-            {source.data.languages.map((code) => getLanguage(code).name).join(', ')}
-          </p>
-          {source.data.notes !== undefined && (
-            <p>
-              {t.labelNotes}: {source.data.notes}
-            </p>
-          )}
-        </li>
-      ))
-    }
-  </ul>
+    {sources.length === 0 && <p class="note measure">{t.quranEmpty}</p>}
+    {sources.length > 0 && <SourceList lang={lang} items={items} />}
+  </div>
 </Base>

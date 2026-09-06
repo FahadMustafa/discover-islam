@@ -1,0 +1,570 @@
+/**
+ * Every rule the site uses. There is no per-component <style> block: the site
+ * is small enough that one readable stylesheet beats ten scoped ones, and
+ * markdown rendered through <Content /> never receives Astro's scoping
+ * attributes anyway, so .prose has to be global regardless.
+ *
+ * Direction: logical properties only. No `left`, `right`, `margin-left` or
+ * `text-align: left` appears below, so Arabic mirrors without a single override.
+ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--body-size);
+  line-height: var(--body-leading);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+/* --- Shell ---------------------------------------------------------------- */
+
+.shell {
+  inline-size: 100%;
+  max-inline-size: var(--shell);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* The reading column. Wider blocks (the language grid, source cards) opt out. */
+.measure {
+  max-inline-size: var(--measure);
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  min-block-size: 100vh;
+}
+
+.page > main {
+  flex: 1;
+  padding-block: var(--space-xl) var(--space-2xl);
+}
+
+/* --- Typography ----------------------------------------------------------- */
+
+h1,
+h2,
+h3,
+h4 {
+  margin-block: 0 var(--space-xs);
+  font-family: var(--font-heading);
+  font-weight: 500;
+  line-height: var(--heading-leading);
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: var(--step-4);
+  letter-spacing: var(--display-tracking);
+}
+
+h2 {
+  font-size: var(--step-2);
+  letter-spacing: var(--display-tracking);
+}
+
+h3 {
+  font-size: var(--step-1);
+}
+
+p,
+ul,
+ol {
+  margin-block: 0 var(--space-s);
+}
+
+a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  transition: color var(--transition);
+}
+
+a:hover {
+  color: var(--accent-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 1px;
+}
+
+.lede {
+  max-inline-size: var(--measure);
+  margin-block-end: var(--space-l);
+  color: var(--muted);
+  font-size: var(--step-1);
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.note {
+  color: var(--muted);
+  font-size: var(--step--1);
+}
+
+.plain {
+  list-style: none;
+  padding-inline-start: 0;
+}
+
+/* --- Skip link ------------------------------------------------------------ */
+
+.skip-link {
+  position: absolute;
+  inset-block-start: var(--space-2xs);
+  inset-inline-start: var(--space-2xs);
+  z-index: 2;
+  padding: var(--space-2xs) var(--space-s);
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+/* --- Header --------------------------------------------------------------- */
+
+.site-header {
+  border-block-end: 1px solid var(--rule);
+}
+
+.site-header__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-2xs) var(--space-m);
+  padding-block: var(--space-s);
+}
+
+.wordmark {
+  margin-inline-end: auto;
+  font-family: var(--font-heading);
+  font-size: var(--step-1);
+  letter-spacing: var(--display-tracking);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.wordmark:hover {
+  color: var(--accent);
+}
+
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-m);
+  margin: 0;
+  padding-inline-start: 0;
+  list-style: none;
+  font-size: var(--step--1);
+}
+
+.site-nav a[aria-current='page'] {
+  color: var(--ink);
+  text-decoration-color: var(--rule);
+}
+
+/* Language switcher: a native <details>, so it opens with the keyboard and
+   without a byte of JavaScript. */
+.langswitch {
+  position: relative;
+  font-size: var(--step--1);
+}
+
+.langswitch > summary {
+  cursor: pointer;
+  color: var(--accent);
+}
+
+.langswitch__menu {
+  position: absolute;
+  inset-block-start: calc(100% + var(--space-2xs));
+  inset-inline-end: 0;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(7rem, 1fr));
+  gap: var(--space-3xs) var(--space-s);
+  margin: 0;
+  padding: var(--space-s);
+  list-style: none;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+}
+
+.langswitch__menu a {
+  display: block;
+  padding-block: var(--space-3xs);
+  text-decoration: none;
+}
+
+.langswitch__menu a:hover {
+  text-decoration: underline;
+}
+
+.langswitch__menu [aria-current='true'] {
+  color: var(--muted);
+}
+
+/* --- Hero ----------------------------------------------------------------- */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  border-block-end: 1px solid var(--rule);
+}
+
+.hero__lattice {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  color: var(--accent);
+  opacity: 0.05;
+  pointer-events: none;
+}
+
+.hero__inner {
+  position: relative;
+  padding-block: var(--space-xl);
+}
+
+.hero h1 {
+  max-inline-size: 20ch;
+  margin-block-end: var(--space-s);
+}
+
+.hero p {
+  max-inline-size: 46ch;
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--step-1);
+  line-height: 1.5;
+}
+
+/* --- Prose ---------------------------------------------------------------- */
+
+.prose {
+  max-inline-size: var(--measure);
+}
+
+.prose > * + * {
+  margin-block-start: var(--space-s);
+}
+
+.prose h2 {
+  margin-block-start: var(--space-l);
+}
+
+.prose h3 {
+  margin-block-start: var(--space-m);
+}
+
+.prose li + li {
+  margin-block-start: var(--space-3xs);
+}
+
+.prose blockquote {
+  margin-inline: 0;
+  padding-inline-start: var(--space-s);
+  border-inline-start: 2px solid var(--rule);
+  color: var(--muted);
+}
+
+.prose code {
+  font-size: 0.9em;
+}
+
+/* --- Article -------------------------------------------------------------- */
+
+.article__header {
+  max-inline-size: var(--measure);
+  margin-block-end: var(--space-l);
+}
+
+.article__footer {
+  max-inline-size: var(--measure);
+  /* No rule here: the source list draws its own, and two hairlines a heading
+     apart look like a mistake rather than a division. */
+  margin-block-start: var(--space-xl);
+}
+
+.backlink {
+  display: inline-block;
+  margin-block-start: var(--space-l);
+  font-size: var(--step--1);
+}
+
+/* --- Reading list (intro index) ------------------------------------------- */
+
+/* Intro pages carry an explicit `order` and are written to be read through, so
+   the numbers are information rather than decoration. */
+.reading-list {
+  max-inline-size: var(--measure);
+  margin: 0;
+  padding-inline-start: 0;
+  list-style: none;
+  counter-reset: reading;
+}
+
+.reading-list > li {
+  counter-increment: reading;
+  display: grid;
+  grid-template-columns: 2.5rem 1fr;
+  gap: 0 var(--space-s);
+  padding-block: var(--space-m);
+  border-block-start: 1px solid var(--rule);
+}
+
+.reading-list > li:last-child {
+  border-block-end: 1px solid var(--rule);
+}
+
+.reading-list > li::before {
+  content: counter(reading);
+  font-family: var(--font-heading);
+  font-size: var(--step-1);
+  font-variant-numeric: oldstyle-nums;
+  color: var(--muted);
+  line-height: var(--heading-leading);
+}
+
+/* Everything but the counter shares the second column; without this, auto
+   placement would drop the second paragraph back under the number. */
+.reading-list > li > * {
+  grid-column: 2;
+}
+
+.reading-list h2 {
+  margin-block-end: var(--space-3xs);
+  font-size: var(--step-1);
+}
+
+.reading-list h2 a {
+  color: var(--ink);
+  text-decoration-color: var(--rule);
+}
+
+.reading-list h2 a:hover {
+  color: var(--accent);
+  text-decoration-color: currentcolor;
+}
+
+.reading-list p {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* --- Source lists --------------------------------------------------------- */
+
+.source-list {
+  max-inline-size: var(--measure);
+  margin: 0;
+  padding-inline-start: 0;
+  list-style: none;
+}
+
+.source-list > li {
+  padding-block: var(--space-m);
+  border-block-start: 1px solid var(--rule);
+}
+
+.source-list > li:last-child {
+  border-block-end: 1px solid var(--rule);
+}
+
+.source-list__title {
+  margin-block-end: var(--space-3xs);
+  font-size: var(--step-1);
+}
+
+.source-list__title a {
+  color: var(--ink);
+  text-decoration-color: var(--rule);
+}
+
+.source-list__title a:hover {
+  color: var(--accent);
+  text-decoration-color: currentcolor;
+}
+
+.source-list__meta {
+  margin-block-end: var(--space-3xs);
+  color: var(--muted);
+  font-size: var(--step--1);
+}
+
+.source-list__note {
+  margin: 0;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+.source-list + h2 {
+  margin-block-start: var(--space-xl);
+}
+
+/* Attribution page: the same list, plus collapsed licence text. */
+.licence {
+  margin-block-start: var(--space-s);
+  font-size: var(--step--1);
+}
+
+.licence > summary {
+  cursor: pointer;
+  color: var(--accent);
+}
+
+.licence > summary:hover {
+  color: var(--accent-ink);
+}
+
+.licence > p {
+  max-inline-size: 60ch;
+  margin-block: var(--space-2xs) 0;
+  padding-inline-start: var(--space-s);
+  border-inline-start: 2px solid var(--rule);
+  color: var(--muted);
+}
+
+/* --- Language chooser ----------------------------------------------------- */
+
+.language-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: 1px;
+  margin: 0;
+  padding-inline-start: 0;
+  list-style: none;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+}
+
+.language-grid > li {
+  display: flex;
+}
+
+.language-grid a {
+  flex: 1;
+  padding: var(--space-m) var(--space-s);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: var(--step-1);
+  text-decoration: none;
+  transition:
+    color var(--transition),
+    background var(--transition);
+}
+
+.language-grid a:hover {
+  color: var(--accent);
+}
+
+/* --- Callout -------------------------------------------------------------- */
+
+.callout {
+  max-inline-size: var(--measure);
+  margin-block-start: var(--space-xl);
+  padding: var(--space-m);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+}
+
+.callout h2 {
+  margin-block-end: var(--space-3xs);
+  font-size: var(--step-1);
+}
+
+.callout p {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* --- Footer --------------------------------------------------------------- */
+
+.site-footer {
+  border-block-start: 1px solid var(--rule);
+  padding-block: var(--space-l);
+  color: var(--muted);
+  font-size: var(--step--1);
+}
+
+.site-footer p {
+  max-inline-size: var(--measure);
+}
+
+.site-footer__langs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2xs) var(--space-s);
+  margin-block: var(--space-s) 0;
+  padding-inline-start: 0;
+  list-style: none;
+}
+
+/* --- Draft badge ---------------------------------------------------------- */
+
+.draft-badge {
+  display: inline-block;
+  padding: 0.1em 0.5em;
+  border: 1px solid currentcolor;
+  border-radius: var(--radius);
+  color: #a8410b;
+  font-size: var(--step--1);
+  letter-spacing: 0.02em;
+}
+
+@media (prefers-color-scheme: dark) {
+  .draft-badge {
+    color: #e39b6d;
+  }
+}
+
+.article__badge {
+  margin-block-end: var(--space-s);
+}
+
+/* The hero sits flush under the header, so it cancels main's top padding. */
+main > .hero:first-child {
+  margin-block: calc(-1 * var(--space-xl)) var(--space-xl);
+}
+
+/* --- Root chooser --------------------------------------------------------- */
+
+.chooser {
+  padding-block: var(--space-2xl);
+}
+
+.chooser h2 {
+  margin-block-end: var(--space-m);
+  font-size: var(--step-1);
+}
+
+.chooser .note {
+  margin-block-start: var(--space-m);
+}
+
+/* main only takes focus from the skip link; it should not draw a ring for it. */
+main:focus {
+  outline: none;
+}

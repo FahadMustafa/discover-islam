@@ -1,0 +1,39 @@
+---
+/** Attribution line, the sources link, and every language the site ships in. */
+import { LANGUAGES, type LangCode } from '../i18n/languages.ts';
+import { useTranslations } from '../i18n/ui/index.ts';
+
+interface Props {
+  readonly lang: LangCode;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<footer class="site-footer">
+  <div class="shell">
+    <p>
+      {t.siteTitle} — {t.siteTagline}
+      <br />
+      <a href={`/${lang}/sources/`}>{t.sourcesHeading}</a>
+    </p>
+
+    <ul class="site-footer__langs">
+      {
+        LANGUAGES.map((language) => (
+          <li>
+            <a
+              href={`/${language.code}/`}
+              hreflang={language.locale}
+              lang={language.locale}
+              dir={language.dir}
+            >
+              {language.name}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</footer>

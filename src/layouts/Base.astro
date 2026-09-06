@@ -14,6 +14,8 @@ import notoNaskhArabic700Url from '@fontsource/noto-naskh-arabic/arabic-700.css?
 import notoSansDevanagari400Url from '@fontsource/noto-sans-devanagari/devanagari-400.css?url';
 import notoSansDevanagari700Url from '@fontsource/noto-sans-devanagari/devanagari-700.css?url';
 
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
 import { type FontStack, type LangCode, getLanguage } from '../i18n/languages.ts';
 import { useTranslations } from '../i18n/ui/index.ts';
 import '../styles/global.css';
@@ -23,6 +25,12 @@ interface FontChoice {
   readonly hrefs: readonly string[];
   readonly body: string;
   readonly heading: string;
+  /** Body size relative to 1rem. Arabic naskh needs more to read as calmly. */
+  readonly size: string;
+  readonly bodyLeading: string;
+  readonly headingLeading: string;
+  /** Negative tracking is a Latin display convention and wrong everywhere else. */
+  readonly tracking: string;
 }
 
 const SYSTEM_SANS = 'system-ui, sans-serif';
@@ -30,25 +38,47 @@ const LATIN_SANS = `'Source Sans 3 Variable', ${SYSTEM_SANS}`;
 const LATIN_SERIF = `'Newsreader Variable', Georgia, serif`;
 const LATIN_URLS = [sourceSans3Url, newsreaderUrl];
 
+const LATIN_METRICS = {
+  size: '1em',
+  bodyLeading: '1.65',
+  headingLeading: '1.2',
+  tracking: '-0.015em',
+} as const;
+
 const FONTS: Record<FontStack, FontChoice> = {
-  latin: { hrefs: LATIN_URLS, body: LATIN_SANS, heading: LATIN_SERIF },
+  latin: { hrefs: LATIN_URLS, body: LATIN_SANS, heading: LATIN_SERIF, ...LATIN_METRICS },
   // Source Sans 3 and Newsreader both cover Cyrillic, so no extra face.
-  cyrillic: { hrefs: LATIN_URLS, body: LATIN_SANS, heading: LATIN_SERIF },
+  cyrillic: { hrefs: LATIN_URLS, body: LATIN_SANS, heading: LATIN_SERIF, ...LATIN_METRICS },
   arabic: {
     hrefs: [notoNaskhArabic400Url, notoNaskhArabic700Url],
     body: `'Noto Naskh Arabic', ${SYSTEM_SANS}`,
     heading: `'Noto Naskh Arabic', ${SYSTEM_SANS}`,
+    // Naskh sits small on the em and its ascenders and descenders are long:
+    // both the size bump and the open leading are readability, not taste.
+    size: '1.125em',
+    bodyLeading: '1.9',
+    headingLeading: '1.5',
+    tracking: '0',
   },
   devanagari: {
     hrefs: [notoSansDevanagari400Url, notoSansDevanagari700Url],
     body: `'Noto Sans Devanagari', ${SYSTEM_SANS}`,
     heading: `'Noto Sans Devanagari', ${SYSTEM_SANS}`,
+    // Room for the matras that hang above and below the shirorekha.
+    size: '1em',
+    bodyLeading: '1.8',
+    headingLeading: '1.45',
+    tracking: '0',
   },
   // A usable CJK webfont is several megabytes. System fonts it is.
   cjk: {
     hrefs: [],
     body: `'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', ${SYSTEM_SANS}`,
     heading: `'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', ${SYSTEM_SANS}`,
+    size: '1em',
+    bodyLeading: '1.8',
+    headingLeading: '1.4',
+    tracking: '0',
   },
 };
 
@@ -62,34 +92,34 @@ const { lang, title, description } = Astro.props;
 const language = getLanguage(lang);
 const t = useTranslations(lang);
 const fonts = FONTS[language.fontStack];
+
+const metrics = [
+  `--font-body:${fonts.body}`,
+  `--font-heading:${fonts.heading}`,
+  `--body-size:${fonts.size}`,
+  `--body-leading:${fonts.bodyLeading}`,
+  `--heading-leading:${fonts.headingLeading}`,
+  `--display-tracking:${fonts.tracking}`,
+].join(';');
 ---
 
 <html lang={language.locale} dir={language.dir}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <title>{title}</title>
     {description !== undefined && <meta name="description" content={description} />}
     {fonts.hrefs.map((href) => <link rel="stylesheet" href={href} />)}
-    <style is:inline set:html={`:root{--font-body:${fonts.body};--font-heading:${fonts.heading};}`}
-    ></style>
+    <style is:inline set:html={`:root{${metrics};}`}></style>
   </head>
-  <body>
-    <header>
-      <nav>
-        <ul>
-          <li><a href={`/${lang}/`}>{t.navHome}</a></li>
-          <li><a href={`/${lang}/quran/`}>{t.navQuran}</a></li>
-          <li><a href={`/${lang}/sources/`}>{t.navSources}</a></li>
-        </ul>
-      </nav>
-    </header>
-    <main>
+  <body class="page">
+    <a class="skip-link" href="#main">{t.skipToContent}</a>
+    <Header lang={lang} path={Astro.url.pathname} />
+    <!-- tabindex so the skip link moves keyboard focus, not just the scroll position. -->
+    <main id="main" tabindex="-1">
       <slot />
     </main>
-    <footer>
-      <p>{t.siteTitle}</p>
-      <p><a href="/">{t.chooseLanguage}</a></p>
-    </footer>
+    <Footer lang={lang} />
   </body>
 </html>

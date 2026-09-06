@@ -1,0 +1,73 @@
+---
+/**
+ * Wordmark, section nav and language switcher.
+ *
+ * The switcher is a native <details>: it opens on click and on Enter, closes on
+ * Escape, and needs no script. A <select> would have looked tidier and done
+ * nothing at all without JavaScript, which this site does not ship.
+ *
+ * Its links point at each language's home page rather than the translation of
+ * the current page. Drafts are dropped from production builds, so a
+ * same-page-in-another-language link would 404 whenever that translation is
+ * still in draft. The home page always exists.
+ */
+import { LANGUAGES, type LangCode, getLanguage } from '../i18n/languages.ts';
+import { useTranslations } from '../i18n/ui/index.ts';
+
+interface Props {
+  readonly lang: LangCode;
+  /** Current pathname, used to mark the active nav item. */
+  readonly path: string;
+}
+
+const { lang, path } = Astro.props;
+const t = useTranslations(lang);
+const current = getLanguage(lang);
+
+const links = [
+  { href: `/${lang}/`, label: t.navHome },
+  { href: `/${lang}/quran/`, label: t.navQuran },
+  { href: `/${lang}/sources/`, label: t.navSources },
+];
+---
+
+<header class="site-header">
+  <div class="shell site-header__inner">
+    <a class="wordmark" href={`/${lang}/`}>{t.siteTitle}</a>
+
+    <nav class="site-nav">
+      <ul>
+        {
+          links.map((link) => (
+            <li>
+              <a href={link.href} aria-current={path === link.href ? 'page' : undefined}>
+                {link.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <details class="langswitch">
+      <summary>{t.languageLabel}: {current.name}</summary>
+      <ul class="langswitch__menu" aria-label={t.languageLabel}>
+        {
+          LANGUAGES.map((language) => (
+            <li>
+              <a
+                href={`/${language.code}/`}
+                hreflang={language.locale}
+                lang={language.locale}
+                dir={language.dir}
+                aria-current={language.code === lang ? 'true' : undefined}
+              >
+                {language.name}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </details>
+  </div>
+</header>
