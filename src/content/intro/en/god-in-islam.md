@@ -19,7 +19,7 @@ refuses the idea of a pantheon or a divine consort. He, Him and His appear in
 translation for grammatical reasons only, and Muslims do not read gender into
 them.
 
-The creed is compressed into six Arabic words: _la ilaha illa Allah_, there is
+The creed is compressed into four Arabic words: _la ilaha illa Allah_, there is
 no god but God. Muslims call this _tawhid_, oneness, and treat it as the axis the
 whole religion turns on. Saying it with understanding is what makes a person a
 Muslim. Denying it, or setting anything alongside God as an object of worship,

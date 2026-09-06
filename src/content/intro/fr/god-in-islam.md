@@ -23,7 +23,7 @@ langue elle-même refuse l’idée d’un panthéon ou d’une épouse divine. L
 apparaît en traduction pour des raisons grammaticales seulement, et les musulmans
 n’y lisent aucun genre.
 
-Le credo tient en six mots arabes : _lâ ilâha illâ Allâh_, il n’y a de dieu que
+Le credo tient en quatre mots arabes : _lâ ilâha illâ Allâh_, il n’y a de dieu que
 Dieu. Les musulmans nomment cela _tawhîd_, l’unicité, et le traitent comme l’axe
 autour duquel tourne toute la religion. Le dire en le comprenant, c’est devenir
 musulman. Le nier, ou dresser quoi que ce soit à côté de Dieu comme objet

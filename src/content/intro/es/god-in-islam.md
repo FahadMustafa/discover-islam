@@ -21,7 +21,7 @@ el propio idioma le cierra la puerta al panteón y a la consorte divina. Él, su
 y los demás masculinos aparecen en las traducciones por razones gramaticales, y
 los musulmanes no leen en ellos ningún género.
 
-El credo cabe en seis palabras árabes: _la ilaha illa Allah_, no hay más dios que
+El credo cabe en cuatro palabras árabes: _la ilaha illa Allah_, no hay más dios que
 Dios. A esto lo llaman _tawhid_, unicidad, y lo tratan como el eje sobre el que
 gira toda la religión. Decirlo con conciencia es lo que hace musulmana a una
 persona. Negarlo, o colocar algo junto a Dios como objeto de adoración, es lo
