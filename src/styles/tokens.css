@@ -18,11 +18,13 @@
   --accent: #155e4a;
   --accent-ink: #0f3f32;
 
-  /* Typography. Base family and metrics are injected per language by
-     Base.astro from the registry, so these are only the fallbacks. */
+  /* Typography. Family and metrics are injected per language by Base.astro as a
+     style attribute on <html>, which outranks these fallbacks whatever order
+     the bundled stylesheet lands in — do not move them back to a :root rule in
+     the layout. The values below are only the fallbacks. */
   --font-body: system-ui, sans-serif;
   --font-heading: var(--font-body);
-  --body-size: 1em;
+  --body-scale: 1;
   --body-leading: 1.65;
   --heading-leading: 1.2;
   /* Latin display sizes get a hair of negative tracking; scripts that must not

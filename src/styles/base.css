@@ -23,7 +23,7 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: var(--font-body);
-  font-size: var(--body-size);
+  font-size: calc(var(--step-0) * var(--body-scale));
   line-height: var(--body-leading);
   font-synthesis: none;
   text-rendering: optimizeLegibility;

@@ -5,6 +5,8 @@ node_modules/
 .superpowers/
 package-lock.json
 
-# Tooling-managed; leave their formatting alone.
+# Tooling-managed; leave their formatting alone. Claude Code rewrites
+# .claude/settings.json without a trailing newline whenever hooks change.
 AGENTS.md
 CLAUDE.md
+.claude/
