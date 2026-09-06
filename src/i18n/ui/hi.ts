@@ -11,10 +11,9 @@ export const hi = {
   siteTagline: 'इस्लाम का परिचय, आपकी अपनी भाषा में।',
 
   chooseLanguage: 'अपनी भाषा चुनिए',
-  languageChooserNote: 'शुरू करने के लिए एक भाषा चुनिए। यहाँ का हर पन्ना सभी भाषाओं में मौजूद है।',
+  languageChooserNote: 'यह साइट इन भाषाओं में प्रकाशित होती है।',
 
   navHome: 'मुख्य पृष्ठ',
-  navIntro: 'परिचय',
   navQuran: 'क़ुरआन',
   navSources: 'स्रोत',
 
@@ -29,15 +28,13 @@ export const hi = {
   sourcesIntro: 'इस साइट का हर स्रोत, उसके प्रकाशक और उपयोग की शर्तों के साथ।',
 
   labelPublisher: 'प्रकाशक',
-  labelLicense: 'लाइसेंस',
   labelLanguages: 'भाषाएँ',
-  labelNotes: 'टिप्पणियाँ',
-  labelSources: 'स्रोत',
   labelReviewedBy: 'समीक्षक',
 
   draftBadge: 'मसौदा, समीक्षा अभी बाक़ी है',
   backToIndex: 'परिचय पर वापस',
 
+  notFound: 'यह पृष्ठ मौजूद नहीं है। कोई भाषा चुनें और वहीं से शुरू करें।',
   skipToContent: 'सीधे सामग्री पर जाइए',
   languageLabel: 'भाषा',
   readMore: 'और पढ़िए',

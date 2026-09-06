@@ -59,3 +59,43 @@ come from `src/layouts/Base.astro` as a `style` attribute on `<html>`, not a
 `:root` rule — tokens.css declares the same properties as fallbacks, and an
 element-level declaration is the only way to win regardless of where Astro puts
 the bundled stylesheet link.
+
+## Deployment
+
+Cloudflare Pages, building from `main`.
+
+| Setting          | Value                                                                       |
+| ---------------- | --------------------------------------------------------------------------- |
+| Build command    | `npm run build`                                                             |
+| Output directory | `dist`                                                                      |
+| Node version     | `NODE_VERSION` environment variable, set to the version in `.nvmrc` (22.12) |
+
+Pages does not read `.nvmrc` on its own, so the two have to be kept in step by
+hand. A build that suddenly fails on syntax Astro 7 expects is usually this.
+
+## Publishing a page
+
+Every intro page carries a `review` block in its frontmatter. It has two legal
+shapes and nothing in between:
+
+```yaml
+review:
+  status: draft
+```
+
+```yaml
+review:
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: 2026-09-07
+```
+
+`reviewed` requires both a reviewer and a `YYYY-MM-DD` date; marking a page
+reviewed without them fails the build rather than shipping a byline nobody
+signed. Publishing is that flip and nothing else.
+
+`astro dev` shows drafts with a badge. `astro build` drops them from the routes,
+the sitemap and the hreflang sets, so a draft translation is never advertised as
+existing. Every intro page is currently a draft, which means production ships
+the language homes, the Quran pages and the sources pages, and no intro articles
+at all until someone reviews them.

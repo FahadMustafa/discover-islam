@@ -7,7 +7,7 @@
  */
 import { DEFAULT_LANG, LANGUAGES, LANG_CODES } from '../i18n/languages.ts';
 import { en } from '../i18n/ui/en.ts';
-import { SITE_URL, buildAlternates, ogLocale } from '../lib/seo.ts';
+import { SITE_URL, buildAlternates, ogLocale, organizationSchema } from '../lib/seo.ts';
 import '../styles/global.css';
 
 // The same home cluster every `/{lang}/` page emits, so the annotation is
@@ -35,6 +35,7 @@ const alternates = buildAlternates({ path: '', availableIn: LANG_CODES, xDefault
     <meta property="og:type" content="website" />
     <meta property="og:locale" content={ogLocale(DEFAULT_LANG)} />
     <meta name="twitter:card" content="summary" />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(organizationSchema())} />
   </head>
   <body class="page">
     <main class="shell chooser">

@@ -1,0 +1,23 @@
+---
+/**
+ * The 404. English only and deliberately so: it is served under whatever
+ * address the reader mistyped, so there is no language segment to read a
+ * language from, and guessing wrong is worse than answering in the site's
+ * source language and offering the chooser.
+ *
+ * `noindex`, because this page has no canonical URL of its own.
+ */
+import Base from '../layouts/Base.astro';
+import { en } from '../i18n/ui/en.ts';
+---
+
+<Base lang="en" title="404" description={en.notFound} noindex>
+  <div class="shell chooser">
+    <h1>404</h1>
+    <p class="lede">{en.notFound}</p>
+    <ul class="language-grid">
+      <li><a href="/">{en.chooseLanguage}</a></li>
+      <li><a href="/en/">{en.siteTitle}</a></li>
+    </ul>
+  </div>
+</Base>

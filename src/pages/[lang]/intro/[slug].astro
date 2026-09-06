@@ -33,7 +33,9 @@ const { page }: Props = Astro.props;
 const lang = toLangCode(Astro.params.lang);
 const t = useTranslations(lang);
 const { Content } = await render(page);
-const { reviewer } = page.data.review;
+// Narrowed off the discriminated union: only a reviewed page has a reviewer.
+const { review } = page.data;
+const reviewer = review.status === 'reviewed' ? review.reviewer : undefined;
 
 const { slug } = parseIntroId(page.id);
 // Only the languages that actually built a page for this slug: in production

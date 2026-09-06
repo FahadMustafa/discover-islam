@@ -11,10 +11,9 @@ export const ar = {
   siteTagline: 'مقدمة إلى الإسلام بلغتك.',
 
   chooseLanguage: 'اختر لغتك',
-  languageChooserNote: 'اختر لغة لتبدأ. كل صفحة هنا موجودة بجميع هذه اللغات.',
+  languageChooserNote: 'يصدر هذا الموقع بهذه اللغات.',
 
   navHome: 'الرئيسة',
-  navIntro: 'مقدمة',
   navQuran: 'القرآن الكريم',
   navSources: 'المصادر',
 
@@ -29,15 +28,13 @@ export const ar = {
   sourcesIntro: 'كل ما يعتمد عليه هذا الموقع، مع ناشره وشروط استخدامه.',
 
   labelPublisher: 'الناشر',
-  labelLicense: 'الترخيص',
   labelLanguages: 'اللغات',
-  labelNotes: 'ملاحظات',
-  labelSources: 'المصادر',
   labelReviewedBy: 'راجعها',
 
   draftBadge: 'مسودة لم تُراجع بعد',
   backToIndex: 'رجوع إلى المقدمة',
 
+  notFound: 'هذه الصفحة غير موجودة. اختر لغة وابدأ منها.',
   skipToContent: 'تخطَّ إلى المحتوى',
   languageLabel: 'اللغة',
   readMore: 'اقرأ المزيد',

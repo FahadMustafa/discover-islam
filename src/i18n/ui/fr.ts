@@ -11,11 +11,9 @@ export const fr = {
   siteTagline: 'Une introduction à l’islam, dans votre langue.',
 
   chooseLanguage: 'Choisissez votre langue',
-  languageChooserNote:
-    'Choisissez une langue pour commencer. Toutes les pages existent dans chacune.',
+  languageChooserNote: 'Le site est publié dans ces langues.',
 
   navHome: 'Accueil',
-  navIntro: 'Introduction',
   navQuran: 'Le Coran',
   navSources: 'Sources',
 
@@ -31,15 +29,13 @@ export const fr = {
     'Tout ce sur quoi ce site s’appuie, avec son éditeur et ses conditions d’utilisation.',
 
   labelPublisher: 'Éditeur',
-  labelLicense: 'Licence',
   labelLanguages: 'Langues',
-  labelNotes: 'Remarques',
-  labelSources: 'Sources',
   labelReviewedBy: 'Relu par',
 
   draftBadge: 'Brouillon, pas encore relu',
   backToIndex: 'Retour à l’introduction',
 
+  notFound: 'Cette page n’existe pas. Choisissez une langue et repartez de là.',
   skipToContent: 'Aller au contenu',
   languageLabel: 'Langue',
   readMore: 'Lire la suite',

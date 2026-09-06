@@ -29,6 +29,22 @@ function linkTag({ hreflang, href }: Alternate): string {
 const X_DEFAULT_TAG = linkTag({ hreflang: 'x-default', href: ROOT_URL });
 
 /**
+ * Append the x-default link to one `<url>` node, found by string search.
+ *
+ * Plain `indexOf` rather than a RegExp built from the URL: a URL is full of
+ * regex metacharacters (`.`, `?`, `/`), and interpolating one into a pattern
+ * is how a dot silently becomes "any character". Nothing here needs matching
+ * power that string search lacks.
+ */
+function addXDefault(xml: string, home: string): string {
+  const start = xml.indexOf(`<url><loc>${home}</loc>`);
+  if (start === -1) return xml;
+  const end = xml.indexOf('</url>', start);
+  if (end === -1) return xml;
+  return `${xml.slice(0, end)}${X_DEFAULT_TAG}${xml.slice(end)}`;
+}
+
+/**
  * Add the root `<url>` and the reciprocal `x-default` links. Pure string in,
  * string out, and idempotent so a re-run cannot duplicate anything.
  */
@@ -40,11 +56,7 @@ export function addRootToSitemap(xml: string): string {
 
   let out = xml;
   for (const language of LANGUAGES) {
-    const home = pageUrl(language.code, '');
-    out = out.replace(
-      new RegExp(`(<url><loc>${home}</loc>)([\\s\\S]*?)(</url>)`),
-      `$1$2${X_DEFAULT_TAG}$3`,
-    );
+    out = addXDefault(out, pageUrl(language.code, ''));
   }
 
   const alternates = buildAlternates({ path: '', availableIn: LANG_CODES, xDefault: 'root' });

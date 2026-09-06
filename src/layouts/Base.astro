@@ -129,6 +129,8 @@ interface Props {
   readonly xDefault?: XDefault | undefined;
   readonly ogType?: 'website' | 'article' | undefined;
   readonly jsonLd?: readonly JsonLd[] | undefined;
+  /** Pages with no URL of their own: the 404. */
+  readonly noindex?: boolean | undefined;
 }
 
 const {
@@ -139,6 +141,7 @@ const {
   xDefault,
   ogType,
   jsonLd,
+  noindex,
 } = Astro.props;
 const language = getLanguage(lang);
 const t = useTranslations(lang);
@@ -175,6 +178,7 @@ const metrics = [
       xDefault={xDefault}
       ogType={ogType}
       jsonLd={jsonLd}
+      noindex={noindex}
     />
     {
       fonts.preload.map((href) => (

@@ -11,11 +11,9 @@ export const id = {
   siteTagline: 'Pengantar tentang Islam, dalam bahasa Anda.',
 
   chooseLanguage: 'Pilih bahasa Anda',
-  languageChooserNote:
-    'Pilih satu bahasa untuk memulai. Semua halaman di sini tersedia dalam semuanya.',
+  languageChooserNote: 'Situs ini terbit dalam bahasa-bahasa berikut.',
 
   navHome: 'Beranda',
-  navIntro: 'Pengantar',
   navQuran: "Al-Qur'an",
   navSources: 'Sumber',
 
@@ -31,15 +29,13 @@ export const id = {
     'Semua yang menjadi rujukan situs ini, lengkap dengan penerbit dan ketentuan pemakaiannya.',
 
   labelPublisher: 'Penerbit',
-  labelLicense: 'Lisensi',
   labelLanguages: 'Bahasa',
-  labelNotes: 'Catatan',
-  labelSources: 'Sumber',
   labelReviewedBy: 'Ditinjau oleh',
 
   draftBadge: 'Draf, belum ditinjau',
   backToIndex: 'Kembali ke pengantar',
 
+  notFound: 'Halaman ini tidak ada. Pilih bahasa dan mulailah dari sana.',
   skipToContent: 'Lompat ke konten',
   languageLabel: 'Bahasa',
   readMore: 'Selengkapnya',

@@ -11,10 +11,9 @@ export const zh = {
   siteTagline: '用你的语言了解伊斯兰。',
 
   chooseLanguage: '选择语言',
-  languageChooserNote: '先选一种语言。这里的每一页，每种语言都有。',
+  languageChooserNote: '本站以这些语言发布。',
 
   navHome: '首页',
-  navIntro: '入门',
   navQuran: '《古兰经》',
   navSources: '资料来源',
 
@@ -29,15 +28,13 @@ export const zh = {
   sourcesIntro: '本站所依据的全部资料，附出版方和使用条款。',
 
   labelPublisher: '出版方',
-  labelLicense: '授权条款',
   labelLanguages: '语言',
-  labelNotes: '说明',
-  labelSources: '资料来源',
   labelReviewedBy: '审校',
 
   draftBadge: '草稿，尚未审校',
   backToIndex: '返回入门目录',
 
+  notFound: '页面不存在。请选择一种语言，从那里开始。',
   skipToContent: '跳到正文',
   languageLabel: '语言',
   readMore: '阅读全文',

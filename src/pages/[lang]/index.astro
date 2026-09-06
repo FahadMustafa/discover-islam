@@ -18,9 +18,10 @@ export const getStaticPaths = (() =>
 const lang = toLangCode(Astro.params.lang);
 const t = useTranslations(lang);
 const pages = await getIntroPagesFor(lang);
+// No `title` below: a language home is titled with the wordmark alone, not
+// "Home · Discover Islam".
 ---
 
-<!-- No `title`: a language home is titled with the wordmark alone, not "Home · Discover Islam". -->
 <Base lang={lang} description={t.siteTagline} xDefault="root" jsonLd={[organizationSchema()]}>
   <Hero title={t.siteTitle} tagline={t.siteTagline} />
 

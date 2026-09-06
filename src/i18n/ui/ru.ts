@@ -11,10 +11,9 @@ export const ru = {
   siteTagline: 'Введение в ислам на вашем языке.',
 
   chooseLanguage: 'Выберите язык',
-  languageChooserNote: 'Выберите язык, чтобы начать. Все страницы есть на каждом из них.',
+  languageChooserNote: 'Сайт выходит на этих языках.',
 
   navHome: 'Главная',
-  navIntro: 'Введение',
   navQuran: 'Коран',
   navSources: 'Источники',
 
@@ -29,15 +28,13 @@ export const ru = {
   sourcesIntro: 'Всё, на что опирается сайт, с издателем и условиями использования.',
 
   labelPublisher: 'Издатель',
-  labelLicense: 'Лицензия',
   labelLanguages: 'Языки',
-  labelNotes: 'Примечания',
-  labelSources: 'Источники',
   labelReviewedBy: 'Проверил',
 
   draftBadge: 'Черновик, ещё не проверен',
   backToIndex: 'Назад к введению',
 
+  notFound: 'Такой страницы нет. Выберите язык и начните оттуда.',
   skipToContent: 'Перейти к содержанию',
   languageLabel: 'Язык',
   readMore: 'Читать дальше',
