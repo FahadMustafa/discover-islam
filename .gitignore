@@ -1,5 +1,11 @@
-
 # Beads / Dolt files (added by bd init)
 .dolt/
 *.db
 .beads-credential-key
+
+.superpowers/
+node_modules/
+dist/
+.astro/
+.env
+.wrangler/

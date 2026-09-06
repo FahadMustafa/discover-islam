@@ -1,0 +1,154 @@
+# Quran and intro-to-Islam source register for discover-islam.com
+# Every URL below was fetched over HTTP during research on 2026-09-06.
+# Anything that could not be confirmed is marked "unverified: <reason>" in notes.
+
+- id: quran-encyclopedia-noor
+  name: Encyclopedia of the Noble Quran (QuranEnc)
+  url: https://quranenc.com/en/home
+  publisher: Noor International Center, Riyadh, Saudi Arabia
+  languages: [en, ar, es, fr, pt, de, ru, zh, hi, id]
+  license: >-
+    Explicit reuse terms published in the "Terms and Policies" panel on
+    https://quranenc.com/en/home. Verbatim: "Contents of the translations can be
+    downloaded and re-published, with the following terms and conditions: 1. No
+    modification, addition, or deletion of the content. 2. Clearly referring to the
+    publisher and the source (QuranEnc.com). 3. Mentioning the version number when
+    re-publishing the translation. 4. Keeping the transcript information inside the
+    document. 5. Notifying the source (QuranEnc.com) of any note on the translation.
+    6. Updating the translation according to the latest version issued from the
+    source (QuranEnc.com). 7. Inappropriate advertisements must not be included when
+    displaying translations of the meanings of the Noble Quran."
+  notes: >-
+    Only source in this register that covers all ten working languages with a stable
+    per-translation URL. Every deep link below returned HTTP 200 and a matching
+    <title>.
+    en: https://quranenc.com/en/browse/english_saheeh
+    ar: https://quranenc.com/en/browse/arabic_moyassar
+    es: https://quranenc.com/en/browse/spanish_montada_eu
+    fr: https://quranenc.com/en/browse/french_montada
+    pt: https://quranenc.com/en/browse/portuguese_nasr
+    de: https://quranenc.com/en/browse/german_bubenheim
+    ru: https://quranenc.com/en/browse/russian_aboadel
+    zh: https://quranenc.com/en/browse/chinese_makin
+    hi: https://quranenc.com/en/browse/hindi_omari
+    id: https://quranenc.com/en/browse/indonesian_affairs
+    Alternates exist for most languages (for example english_hilali_khan,
+    spanish_garcia, russian_saadi, chinese_mokhtasar, indonesian_complex); the list
+    above is the pick, not the full inventory.
+
+- id: islamhouse
+  name: IslamHouse
+  url: https://islamhouse.com/en
+  publisher: Saudi Ministry of Islamic Affairs, Dawah and Guidance (via the Islamic Propagation Office in Rabwah, Riyadh)
+  languages: [en, ar, es, fr, pt, de, ru, zh, hi, id]
+  license: >-
+    No explicit reuse or copyright terms found. The only policy document linked from
+    the site is a privacy policy at https://d1.islamhouse.com/html/policy.htm, which
+    covers visitor data and says nothing about republishing content. The site's own
+    "About Us" link (https://d1.islamhouse.com/data//ar/about/index.html) returns
+    HTTP 404. Treat as: no explicit terms found; linking only.
+  notes: >-
+    Primary intro-to-Islam source. All ten per-language landing pages returned HTTP
+    200 with no redirect away from the requested locale.
+    en: https://islamhouse.com/en/
+    ar: https://islamhouse.com/ar/
+    es: https://islamhouse.com/es/
+    fr: https://islamhouse.com/fr/
+    pt: https://islamhouse.com/pt/
+    de: https://islamhouse.com/de/
+    ru: https://islamhouse.com/ru/
+    zh: https://islamhouse.com/zh/
+    hi: https://islamhouse.com/hi/
+    id: https://islamhouse.com/id/
+    Carries Quran translations and audio as well as books and articles, so it doubles
+    as a fallback Quran source, but its Quran material is filed per item rather than
+    at one stable per-language URL, so QuranEnc stays the Quran link target.
+
+- id: ksu-electronic-mosaf
+  name: Electronic Mosaf Project (Ayat)
+  url: https://quran.ksu.edu.sa/index.php
+  publisher: Electronic Technology Centre, King Saud University, Riyadh
+  languages: [en, ar, es, fr, pt, de, ru, zh, id]
+  license: >-
+    No terms or reuse page found; there is no link to one anywhere on the reader. The
+    page carries a credits line instead: "Special thanks to King Fahd Complex for the
+    Printing of the Holy Qur'an (source of Quran images files), Tanzil.net (source of
+    Quran text and translations), mosshaf.com (source of Tafasir (explanations)) and
+    Verse by Verse Quran (source of recitations audio files)", followed by
+    "Disclaimer: No translation of Quran can be a hundred percent accurate, nor it can
+    be used as a replacement of the Quran text." Treat as: no explicit terms found;
+    linking only. Note the translations are redistributed from Tanzil.net, so
+    Tanzil's own terms govern the text.
+  notes: >-
+    Saudi government university project; pairs a scanned Madinah mushaf with a
+    translation selector and Husary recitation audio. Caveat on verification: the
+    translation choice lives in the URL fragment, which browsers never send to the
+    server, so all of these resolve server-side to the same HTTP 200 document. What
+    was verified is that index.php returns 200 and that each trans key below appears
+    in the rendered translation selector markup of that document.
+    ar: https://quran.ksu.edu.sa/index.php#aya=1_1&m=hafs&qaree=husary&trans=ar_mu
+    en: https://quran.ksu.edu.sa/index.php#aya=1_1&m=hafs&qaree=husary&trans=en_sh
+    fr: https://quran.ksu.edu.sa/index.php#aya=1_1&m=hafs&qaree=husary&trans=fr_ha
+    es: https://quran.ksu.edu.sa/index.php#aya=1_1&m=hafs&qaree=husary&trans=es_navio
+    de: https://quran.ksu.edu.sa/index.php#aya=1_1&m=hafs&qaree=husary&trans=de_bo
+    pt: https://quran.ksu.edu.sa/index.php#aya=1_1&m=hafs&qaree=husary&trans=pt_elhayek
+    ru: https://quran.ksu.edu.sa/index.php#aya=1_1&m=hafs&qaree=husary&trans=ru_ku
+    id: https://quran.ksu.edu.sa/index.php#aya=1_1&m=hafs&qaree=husary&trans=id_indonesian
+    zh: https://quran.ksu.edu.sa/index.php#aya=1_1&m=hafs&qaree=husary&trans=zh_jian
+    hi: unverified: no Hindi entry exists in the translation selector. The interface
+    language switcher (?l=) also omits Hindi. Hindi is genuinely absent, not just
+    unconfirmed.
+    Translators behind the keys, taken from the selector labels: Sahih International
+    (en), At-Tafsir Al-Muyassar (ar), Hamidullah (fr), Abdel Ghani Navio (es),
+    Bubenheim & Elyas (de), El Hayek (pt), Kuliev (ru), Ma Jian (zh).
+
+- id: quran-com
+  name: Quran.com
+  url: https://quran.com/
+  publisher: Quran Foundation
+  languages: [en, ar, es, fr, pt, ru, zh, id]
+  license: >-
+    Full terms at https://quran.com/terms-and-conditions (fetched, HTTP 200), titled
+    "END USER SOFTWARE LICENSE AND TERMS OF SERVICE AGREEMENT". It governs use of the
+    service rather than granting content redistribution rights, so the safe reading is
+    linking only. Privacy policy at https://quran.com/privacy, organisation background
+    at https://quran.com/about-us, both HTTP 200.
+  notes: >-
+    Not a Saudi government body, included because it is widely trusted and the
+    per-locale reader is good. Each locale path was fetched individually.
+    en: https://quran.com/en
+    ar: https://quran.com/ar
+    es: https://quran.com/es
+    fr: https://quran.com/fr
+    pt: https://quran.com/pt
+    ru: https://quran.com/ru
+    zh: https://quran.com/zh
+    id: https://quran.com/id
+    de: unverified: https://quran.com/de returns HTTP 404. The site's own
+    schema.org inLanguage list also omits German.
+    hi: unverified: https://quran.com/hi returns HTTP 404. Hindi is likewise absent
+    from the inLanguage list.
+
+- id: kfgqpc
+  name: King Fahd Glorious Quran Printing Complex, translations of the meanings of the Quran
+  url: https://qurancomplex.gov.sa/quran-translations/
+  publisher: King Fahd Glorious Quran Printing Complex, Madinah (Saudi Ministry of Islamic Affairs)
+  languages: [en, ar, es, fr, pt, de, ru, zh, hi, id]
+  license: >-
+    No reuse or copyright terms page found. The only policy document on the site is
+    https://qurancomplex.gov.sa/privacypolicy/ (fetched, HTTP 200), which is a privacy
+    policy for the Complex's websites and is silent on republishing. Treat as: no
+    explicit terms found; linking only.
+  notes: >-
+    The most authoritative publisher on this list, and the weakest to link into. The
+    translations index at https://qurancomplex.gov.sa/quran-translations/ returned
+    HTTP 200 and its rendered catalogue does list our languages by Arabic name,
+    including الهندية (Hindi), الصينية (Chinese), الإسبانية (Spanish), الألمانية
+    (German) and اللغة الإندونيسية (Indonesian).
+    all languages: unverified deep links: the catalogue entries carry no href in the
+    served HTML; every language label was checked and none has an anchor, so the list
+    is built client-side. Nothing but the index URL can be linked with confidence
+    today. The WordPress REST category "quran-translation" (id 13) holds a single
+    post, so it is not a per-language index either.
+    Link the index page only until a per-language URL pattern is confirmed by hand in
+    a browser.
