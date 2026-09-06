@@ -7,21 +7,20 @@
  * imports: that hands us a URL we can attach conditionally, so an English
  * reader never downloads the Arabic or Devanagari faces.
  */
-import newsreaderUrl from '@fontsource-variable/newsreader/index.css?url';
-import sourceSans3Url from '@fontsource-variable/source-sans-3/index.css?url';
-import notoNaskhArabic400Url from '@fontsource/noto-naskh-arabic/arabic-400.css?url';
-import notoNaskhArabic700Url from '@fontsource/noto-naskh-arabic/arabic-700.css?url';
-import notoSansDevanagari400Url from '@fontsource/noto-sans-devanagari/devanagari-400.css?url';
-import notoSansDevanagari700Url from '@fontsource/noto-sans-devanagari/devanagari-700.css?url';
+import literataUrl from '@fontsource-variable/literata/index.css?url';
+import literataItalicUrl from '@fontsource-variable/literata/wght-italic.css?url';
+import amiri400Url from '@fontsource/amiri/arabic-400.css?url';
+import amiri700Url from '@fontsource/amiri/arabic-700.css?url';
+import tiroUrl from '@fontsource/tiro-devanagari-hindi/devanagari-400.css?url';
+import tiroItalicUrl from '@fontsource/tiro-devanagari-hindi/devanagari-400-italic.css?url';
 // The regular weight of each face, preloaded so it arrives before first paint.
 // Without this the browser only discovers the woff2 after parsing the font
-// stylesheet, paints in the fallback, then reflows when the real face lands —
-// measured as 0.20 cumulative layout shift on the English pages.
-import naskhFile from '@fontsource/noto-naskh-arabic/files/noto-naskh-arabic-arabic-400-normal.woff2?url';
-import devanagariFile from '@fontsource/noto-sans-devanagari/files/noto-sans-devanagari-devanagari-400-normal.woff2?url';
-import newsreaderFile from '@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2?url';
-import sourceSans3CyrillicFile from '@fontsource-variable/source-sans-3/files/source-sans-3-cyrillic-wght-normal.woff2?url';
-import sourceSans3File from '@fontsource-variable/source-sans-3/files/source-sans-3-latin-wght-normal.woff2?url';
+// stylesheet, paints in the fallback, then reflows when the real face lands:
+// measured as 0.20 cumulative layout shift before preloading was added.
+import amiriFile from '@fontsource/amiri/files/amiri-arabic-400-normal.woff2?url';
+import literataCyrillicFile from '@fontsource-variable/literata/files/literata-cyrillic-wght-normal.woff2?url';
+import literataFile from '@fontsource-variable/literata/files/literata-latin-wght-normal.woff2?url';
+import tiroFile from '@fontsource/tiro-devanagari-hindi/files/tiro-devanagari-hindi-devanagari-400-normal.woff2?url';
 
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
@@ -42,68 +41,68 @@ interface FontChoice {
   readonly size: string;
   readonly bodyLeading: string;
   readonly headingLeading: string;
-  /** Negative tracking is a Latin display convention and wrong everywhere else. */
-  readonly tracking: string;
+  /** Heading weight. Single-weight faces must ask for 400 or the browser fakes bold. */
+  readonly headingWeight: string;
 }
 
-const SYSTEM_SANS = 'system-ui, sans-serif';
-const LATIN_SANS = `'Source Sans 3 Variable', ${SYSTEM_SANS}`;
-const LATIN_SERIF = `'Newsreader Variable', Georgia, serif`;
-const LATIN_URLS = [sourceSans3Url, newsreaderUrl];
-// Fixed by the design direction, verbatim. No system-ui: these four families
-// cover macOS, Windows, Android and Linux between them, and `sans-serif` is the
-// last resort rather than whatever the platform calls its UI font.
+const SYSTEM_SERIF = 'Georgia, serif';
+/** One family for everything Latin and Cyrillic: Literata carries body, headings
+    and UI, with weight and optical size doing the differentiating. */
+const LITERATA = `'Literata Variable', ${SYSTEM_SERIF}`;
+const LITERATA_URLS = [literataUrl, literataItalicUrl];
+// No system-ui: these four families cover macOS, Windows, Android and Linux
+// between them, and `sans-serif` is the last resort rather than whatever the
+// platform calls its UI font.
 const CJK_STACK = `'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif`;
 
-const LATIN_METRICS = {
+const LITERATA_METRICS = {
   size: '1',
-  bodyLeading: '1.65',
-  headingLeading: '1.2',
-  tracking: '-0.015em',
+  bodyLeading: '1.7',
+  headingLeading: '1.15',
+  headingWeight: '500',
 } as const;
 
 const FONTS: Record<FontStack, FontChoice> = {
   latin: {
-    hrefs: LATIN_URLS,
-    preload: [sourceSans3File, newsreaderFile],
-    body: LATIN_SANS,
-    heading: LATIN_SERIF,
-    ...LATIN_METRICS,
+    hrefs: LITERATA_URLS,
+    preload: [literataFile],
+    body: LITERATA,
+    heading: LITERATA,
+    ...LITERATA_METRICS,
   },
-  // Source Sans 3 covers Cyrillic. Newsreader does not ship a Cyrillic subset,
-  // so Russian headings render in the Georgia fallback by design — but the
-  // wordmark is Latin either way, and so are source names like "Quran.com", so
-  // the Latin subsets are preloaded alongside the Cyrillic one. Without the
-  // Latin sans here the header reflowed when it arrived: 0.20 layout shift.
+  // Literata ships a Cyrillic subset, so Russian gets the same face throughout.
+  // The Latin subset is preloaded too: the wordmark and source names are Latin.
   cyrillic: {
-    hrefs: LATIN_URLS,
-    preload: [sourceSans3CyrillicFile, sourceSans3File, newsreaderFile],
-    body: LATIN_SANS,
-    heading: LATIN_SERIF,
-    ...LATIN_METRICS,
+    hrefs: LITERATA_URLS,
+    preload: [literataCyrillicFile, literataFile],
+    body: LITERATA,
+    heading: LITERATA,
+    ...LITERATA_METRICS,
   },
+  // Amiri is the naskh drawn for Quranic text, so the Arabic pages read in the
+  // face the subject is set in. It sits small on the em with long ascenders and
+  // descenders: the size bump and open leading are readability, not taste.
   arabic: {
-    hrefs: [notoNaskhArabic400Url, notoNaskhArabic700Url],
-    preload: [naskhFile],
-    body: `'Noto Naskh Arabic', ${SYSTEM_SANS}`,
-    heading: `'Noto Naskh Arabic', ${SYSTEM_SANS}`,
-    // Naskh sits small on the em and its ascenders and descenders are long:
-    // both the size bump and the open leading are readability, not taste.
-    size: '1.125',
-    bodyLeading: '1.9',
-    headingLeading: '1.5',
-    tracking: '0',
+    hrefs: [amiri400Url, amiri700Url],
+    preload: [amiriFile],
+    body: `'Amiri', ${SYSTEM_SERIF}`,
+    heading: `'Amiri', ${SYSTEM_SERIF}`,
+    size: '1.1',
+    bodyLeading: '2',
+    headingLeading: '1.6',
+    headingWeight: '700',
   },
+  // Tiro Devanagari Hindi is a text face in the same spirit as Literata. It has
+  // one weight, so headings stay at 400 and size does the hierarchy.
   devanagari: {
-    hrefs: [notoSansDevanagari400Url, notoSansDevanagari700Url],
-    preload: [devanagariFile],
-    body: `'Noto Sans Devanagari', ${SYSTEM_SANS}`,
-    heading: `'Noto Sans Devanagari', ${SYSTEM_SANS}`,
-    // Room for the matras that hang above and below the shirorekha.
+    hrefs: [tiroUrl, tiroItalicUrl],
+    preload: [tiroFile],
+    body: `'Tiro Devanagari Hindi', ${SYSTEM_SERIF}`,
+    heading: `'Tiro Devanagari Hindi', ${SYSTEM_SERIF}`,
     size: '1',
-    bodyLeading: '1.8',
+    bodyLeading: '1.85',
     headingLeading: '1.45',
-    tracking: '0',
+    headingWeight: '400',
   },
   // A usable CJK webfont is several megabytes. System fonts it is.
   cjk: {
@@ -112,9 +111,9 @@ const FONTS: Record<FontStack, FontChoice> = {
     body: CJK_STACK,
     heading: CJK_STACK,
     size: '1',
-    bodyLeading: '1.8',
+    bodyLeading: '1.85',
     headingLeading: '1.4',
-    tracking: '0',
+    headingWeight: '500',
   },
 };
 
@@ -161,7 +160,7 @@ const metrics = [
   `--body-scale:${fonts.size}`,
   `--body-leading:${fonts.bodyLeading}`,
   `--heading-leading:${fonts.headingLeading}`,
-  `--display-tracking:${fonts.tracking}`,
+  `--heading-weight:${fonts.headingWeight}`,
 ].join(';');
 ---
 

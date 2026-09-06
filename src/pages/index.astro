@@ -1,10 +1,12 @@
 ---
 /**
- * Root language chooser. Deliberately plain and self-contained: no webfonts, no
- * JavaScript, one stylesheet. It exists so someone landing on the bare domain
- * on a slow connection can find their language and get on with it, so it stays
- * on system fonts rather than waiting on Newsreader to arrive.
+ * Root language chooser. Self-contained: no JavaScript, one stylesheet, and
+ * only the Latin face, since the endonyms fall back to each script's system
+ * font and that is fine for a list of ten words.
  */
+import literataUrl from '@fontsource-variable/literata/index.css?url';
+import literataFile from '@fontsource-variable/literata/files/literata-latin-wght-normal.woff2?url';
+
 import { DEFAULT_LANG, LANGUAGES, LANG_CODES } from '../i18n/languages.ts';
 import { en } from '../i18n/ui/en.ts';
 import { SITE_URL, buildAlternates, ogLocale, organizationSchema } from '../lib/seo.ts';
@@ -15,11 +17,13 @@ import '../styles/global.css';
 const alternates = buildAlternates({ path: '', availableIn: LANG_CODES, xDefault: 'root' });
 ---
 
-<html lang="en" dir="ltr">
+<html lang="en" dir="ltr" style="--font-body:'Literata Variable', Georgia, serif">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href={literataFile} as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href={literataUrl} />
     <title>{en.siteTitle}</title>
     <meta name="description" content={en.siteTagline} />
     <link rel="canonical" href={`${SITE_URL}/`} />
@@ -39,11 +43,13 @@ const alternates = buildAlternates({ path: '', availableIn: LANG_CODES, xDefault
   </head>
   <body class="page">
     <main class="shell chooser">
-      <h1>{en.siteTitle}</h1>
-      <p class="lede">{en.siteTagline}</p>
+      <header class="colophon">
+        <h1>{en.siteTitle}</h1>
+        <p>{en.siteTagline}</p>
+      </header>
 
       <h2>{en.chooseLanguage}</h2>
-      <ul class="language-grid">
+      <ul class="language-list">
         {
           LANGUAGES.map((language) => (
             <li>

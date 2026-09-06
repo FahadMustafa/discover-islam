@@ -2,45 +2,44 @@
  * Design tokens. Colour, type scale, rhythm and shell width live here and
  * nowhere else; base.css and the components only ever read them.
  *
- * The palette is fixed by the design direction and is not a starting point for
- * improvisation. Both themes were checked for AA contrast: ink and muted text
- * and accent links all clear 4.5:1 against their paper.
+ * The palette comes from the Quran manuscript page: warm paper, dense ink,
+ * lapis for the marks a scribe made in the margin, gold leaf used exactly once.
+ * Both themes were checked for AA contrast: ink, muted and lapis all clear
+ * 4.5:1 against their paper.
  */
 
 :root {
   color-scheme: light dark;
 
   /* Palette — light */
-  --paper: #f6f1e8;
-  --ink: #1c1a17;
-  --muted: #5e5a52;
-  --rule: #d9d2c5;
-  --accent: #155e4a;
-  --accent-ink: #0f3f32;
+  --paper: #f3efe6;
+  --ink: #17150f;
+  --muted: #625b4f;
+  --rule: #cfc6b4;
+  --lapis: #23459a;
+  --lapis-ink: #172f6d;
+  --gold: #a9832f;
 
   /* Typography. Family and metrics are injected per language by Base.astro as a
      style attribute on <html>, which outranks these fallbacks whatever order
      the bundled stylesheet lands in — do not move them back to a :root rule in
      the layout. The values below are only the fallbacks. */
-  --font-body: system-ui, sans-serif;
+  --font-body: Georgia, serif;
   --font-heading: var(--font-body);
   --body-scale: 1;
-  --body-leading: 1.65;
-  --heading-leading: 1.2;
-  /* Latin display sizes get a hair of negative tracking; scripts that must not
-     be tracked set this to zero. */
-  --display-tracking: -0.015em;
+  --body-leading: 1.7;
+  --heading-leading: 1.15;
+  --heading-weight: 500;
 
-  /* Fluid scale. Body sits between 1.0625rem and 1.125rem as specified; the
-     rest is a modest fourth-ish progression so headings stay bookish. */
-  --step--1: clamp(0.875rem, 0.85rem + 0.12vw, 0.9375rem);
+  /* Fluid scale. Body sits between 1.0625rem and 1.125rem; the rest is a
+     modest progression so headings stay bookish rather than poster-sized. */
+  --step--1: clamp(0.9rem, 0.87rem + 0.15vw, 0.975rem);
   --step-0: clamp(1.0625rem, 1.035rem + 0.14vw, 1.125rem);
   --step-1: clamp(1.1875rem, 1.13rem + 0.29vw, 1.375rem);
   --step-2: clamp(1.4375rem, 1.32rem + 0.6vw, 1.8125rem);
-  /* step-3 titles an interior page; step-4 belongs to the hero alone, so the
-     home page stays the largest voice on the site. */
-  --step-3: clamp(1.75rem, 1.52rem + 1.15vw, 2.5rem);
-  --step-4: clamp(2.125rem, 1.72rem + 2vw, 3.25rem);
+  --step-3: clamp(1.8rem, 1.55rem + 1.25vw, 2.6rem);
+  --step-4: clamp(2.25rem, 1.8rem + 2.25vw, 3.5rem);
+  --step-5: clamp(2.75rem, 2.1rem + 3.25vw, 4.75rem);
 
   /* Rhythm */
   --space-3xs: 0.25rem;
@@ -50,26 +49,28 @@
   --space-m: 1.5rem;
   --space-l: 2.25rem;
   --space-xl: 3.5rem;
-  --space-2xl: 5rem;
+  --space-2xl: 5.5rem;
 
-  /* Layout */
-  --shell: 68rem;
-  --measure: 66ch;
+  /* Layout. The text block is one column with a margin on the start side that
+     carries the marks: section rosettes and reading-order numbers. The margin
+     only exists from --margin-breakpoint up; below it the marks sit inline. */
+  --shell: 60rem;
+  --measure: 62ch;
+  --margin: 4.5rem;
   --gutter: clamp(1.25rem, 0.9rem + 1.8vw, 2.5rem);
 
-  /* One radius, used only where a shape genuinely needs softening. */
-  --radius: 3px;
   --transition: 150ms ease;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #14130f;
-    --ink: #ece6da;
-    --muted: #a8a196;
-    --rule: #2a2823;
-    --accent: #5dbb9a;
-    --accent-ink: #8ad4ba;
+    --paper: #12110e;
+    --ink: #e9e2d3;
+    --muted: #a49c8d;
+    --rule: #2c2921;
+    --lapis: #8fa9f0;
+    --lapis-ink: #b3c4f5;
+    --gold: #c9a85a;
   }
 }
 

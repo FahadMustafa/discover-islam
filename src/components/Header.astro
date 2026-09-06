@@ -52,7 +52,7 @@ const links = [
     </nav>
 
     <details class="langswitch">
-      <summary>{t.languageLabel}: {current.name}</summary>
+      <summary aria-label={`${t.languageLabel}: ${current.name}`}>{current.name}</summary>
       {
         /* No aria-label here: it is inert on a plain list, and the summary above
           already names this control. */
