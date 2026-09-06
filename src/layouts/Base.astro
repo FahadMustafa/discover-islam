@@ -48,6 +48,10 @@ const SYSTEM_SANS = 'system-ui, sans-serif';
 const LATIN_SANS = `'Source Sans 3 Variable', ${SYSTEM_SANS}`;
 const LATIN_SERIF = `'Newsreader Variable', Georgia, serif`;
 const LATIN_URLS = [sourceSans3Url, newsreaderUrl];
+// Fixed by the design direction, verbatim. No system-ui: these four families
+// cover macOS, Windows, Android and Linux between them, and `sans-serif` is the
+// last resort rather than whatever the platform calls its UI font.
+const CJK_STACK = `'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif`;
 
 const LATIN_METRICS = {
   size: '1',
@@ -103,8 +107,8 @@ const FONTS: Record<FontStack, FontChoice> = {
   cjk: {
     hrefs: [],
     preload: [],
-    body: `'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', ${SYSTEM_SANS}`,
-    heading: `'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', ${SYSTEM_SANS}`,
+    body: CJK_STACK,
+    heading: CJK_STACK,
     size: '1',
     bodyLeading: '1.8',
     headingLeading: '1.4',

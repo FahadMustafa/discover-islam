@@ -32,9 +32,9 @@ const pages = await getIntroPagesFor(lang);
         <ol class="reading-list">
           {pages.map((page) => (
             <li>
-              <h2>
+              <h3>
                 <a href={`/${lang}/intro/${parseIntroId(page.id).slug}/`}>{page.data.title}</a>
-              </h2>
+              </h3>
               {SHOW_DRAFTS && isDraft(page) && (
                 <p>
                   <span class="draft-badge">{t.draftBadge}</span>

@@ -37,6 +37,8 @@
   --step-0: clamp(1.0625rem, 1.035rem + 0.14vw, 1.125rem);
   --step-1: clamp(1.1875rem, 1.13rem + 0.29vw, 1.375rem);
   --step-2: clamp(1.4375rem, 1.32rem + 0.6vw, 1.8125rem);
+  /* step-3 titles an interior page; step-4 belongs to the hero alone, so the
+     home page stays the largest voice on the site. */
   --step-3: clamp(1.75rem, 1.52rem + 1.15vw, 2.5rem);
   --step-4: clamp(2.125rem, 1.72rem + 2vw, 3.25rem);
 

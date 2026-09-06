@@ -31,26 +31,28 @@ const t = useTranslations(lang);
 const ItemHeading = heading === undefined ? 'h2' : 'h3';
 ---
 
-{heading !== undefined && <h2>{heading}</h2>}
+<section class="source-section">
+  {heading !== undefined && <h2>{heading}</h2>}
 
-<ul class="source-list">
-  {
-    items.map((item) => (
-      <li>
-        <ItemHeading class="source-list__title">
-          <a href={item.url}>{item.title}</a>
-        </ItemHeading>
-        {item.meta?.map((line) => (
-          <p class="source-list__meta">{line}</p>
-        ))}
-        {item.note !== undefined && <p class="source-list__note">{item.note}</p>}
-        {item.license !== undefined && (
-          <details class="licence">
-            <summary>{t.showLicense}</summary>
-            <p>{item.license}</p>
-          </details>
-        )}
-      </li>
-    ))
-  }
-</ul>
+  <ul class="source-list">
+    {
+      items.map((item) => (
+        <li>
+          <ItemHeading class="source-list__title">
+            <a href={item.url}>{item.title}</a>
+          </ItemHeading>
+          {item.meta?.map((line) => (
+            <p class="source-list__meta">{line}</p>
+          ))}
+          {item.note !== undefined && <p class="source-list__note">{item.note}</p>}
+          {item.license !== undefined && (
+            <details class="licence">
+              <summary>{t.showLicense}</summary>
+              <p>{item.license}</p>
+            </details>
+          )}
+        </li>
+      ))
+    }
+  </ul>
+</section>

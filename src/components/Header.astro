@@ -2,8 +2,10 @@
 /**
  * Wordmark, section nav and language switcher.
  *
- * The switcher is a native <details>: it opens on click and on Enter, closes on
- * Escape, and needs no script. A <select> would have looked tidier and done
+ * The switcher is a native <details>: it opens by mouse or keyboard and needs
+ * no script. It does not close on Escape — <details> has no such behaviour and
+ * adding it would mean shipping JavaScript — so it closes the way it opened, by
+ * activating the summary again. A <select> would have looked tidier and done
  * nothing at all without JavaScript, which this site does not ship.
  *
  * Its links point at each language's home page rather than the translation of
@@ -51,7 +53,11 @@ const links = [
 
     <details class="langswitch">
       <summary>{t.languageLabel}: {current.name}</summary>
-      <ul class="langswitch__menu" aria-label={t.languageLabel}>
+      {
+        /* No aria-label here: it is inert on a plain list, and the summary above
+          already names this control. */
+      }
+      <ul class="langswitch__menu">
         {
           LANGUAGES.map((language) => (
             <li>

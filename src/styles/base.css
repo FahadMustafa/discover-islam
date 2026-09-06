@@ -54,6 +54,11 @@ body {
   padding-block: var(--space-xl) var(--space-2xl);
 }
 
+/* main only takes focus from the skip link; it should not draw a ring for it. */
+main:focus {
+  outline: none;
+}
+
 /* --- Typography ----------------------------------------------------------- */
 
 h1,
@@ -68,7 +73,7 @@ h4 {
 }
 
 h1 {
-  font-size: var(--step-4);
+  font-size: var(--step-3);
   letter-spacing: var(--display-tracking);
 }
 
@@ -116,11 +121,6 @@ a:hover {
 .note {
   color: var(--muted);
   font-size: var(--step--1);
-}
-
-.plain {
-  list-style: none;
-  padding-inline-start: 0;
 }
 
 /* --- Skip link ------------------------------------------------------------ */
@@ -234,6 +234,11 @@ a:hover {
   border-block-end: 1px solid var(--rule);
 }
 
+/* The hero sits flush under the header, so it cancels main's top padding. */
+main > .hero:first-child {
+  margin-block: calc(-1 * var(--space-xl)) var(--space-xl);
+}
+
 .hero__lattice {
   position: absolute;
   inset: 0;
@@ -252,6 +257,7 @@ a:hover {
 .hero h1 {
   max-inline-size: 20ch;
   margin-block-end: var(--space-s);
+  font-size: var(--step-4);
 }
 
 .hero p {
@@ -355,19 +361,9 @@ a:hover {
   grid-column: 2;
 }
 
-.reading-list h2 {
+.reading-list h3 {
   margin-block-end: var(--space-3xs);
   font-size: var(--step-1);
-}
-
-.reading-list h2 a {
-  color: var(--ink);
-  text-decoration-color: var(--rule);
-}
-
-.reading-list h2 a:hover {
-  color: var(--accent);
-  text-decoration-color: currentcolor;
 }
 
 .reading-list p {
@@ -376,6 +372,12 @@ a:hover {
 }
 
 /* --- Source lists --------------------------------------------------------- */
+
+/* SourceList wraps itself in this, so a page that renders two of them gets the
+   gap between them without any page-level rule reaching across siblings. */
+.source-section + .source-section {
+  margin-block-start: var(--space-xl);
+}
 
 .source-list {
   max-inline-size: var(--measure);
@@ -398,11 +400,15 @@ a:hover {
   font-size: var(--step-1);
 }
 
+/* Titles in both list types are links that should read as headings first: ink
+   coloured, with the underline dialled back until you point at them. */
+.reading-list h3 a,
 .source-list__title a {
   color: var(--ink);
   text-decoration-color: var(--rule);
 }
 
+.reading-list h3 a:hover,
 .source-list__title a:hover {
   color: var(--accent);
   text-decoration-color: currentcolor;
@@ -418,10 +424,6 @@ a:hover {
   margin: 0;
   color: var(--muted);
   text-wrap: pretty;
-}
-
-.source-list + h2 {
-  margin-block-start: var(--space-xl);
 }
 
 /* Attribution page: the same list, plus collapsed licence text. */
@@ -441,6 +443,7 @@ a:hover {
 
 .licence > p {
   max-inline-size: 60ch;
+  overflow-wrap: anywhere;
   margin-block: var(--space-2xs) 0;
   padding-inline-start: var(--space-s);
   border-inline-start: 2px solid var(--rule);
@@ -544,11 +547,6 @@ a:hover {
   margin-block-end: var(--space-s);
 }
 
-/* The hero sits flush under the header, so it cancels main's top padding. */
-main > .hero:first-child {
-  margin-block: calc(-1 * var(--space-xl)) var(--space-xl);
-}
-
 /* --- Root chooser --------------------------------------------------------- */
 
 .chooser {
@@ -562,9 +560,4 @@ main > .hero:first-child {
 
 .chooser .note {
   margin-block-start: var(--space-m);
-}
-
-/* main only takes focus from the skip link; it should not draw a ring for it. */
-main:focus {
-  outline: none;
 }
