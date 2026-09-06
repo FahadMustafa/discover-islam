@@ -6,16 +6,30 @@
  * Licence text is long and legally exact, so it goes inside a native <details>
  * rather than being cut down or dropped. Collapsed by default, readable in
  * full, no script.
+ *
+ * Publisher lines and notes arrive as `LocalisedText`: the string plus the
+ * language it is really in. When that is not the page's language — a source
+ * with no translation yet — the text is marked `lang="en" dir="ltr"` so
+ * screen readers switch voice and an English sentence dropped into an Arabic
+ * page renders left to right instead of shattering.
  */
 import type { LangCode } from '../i18n/languages.ts';
 import { useTranslations } from '../i18n/ui/index.ts';
+import type { LocalisedText } from '../lib/content-data.ts';
+
+/** A short fact under the title: a translated label and a possibly-English value. */
+export interface SourceMeta {
+  readonly label: string;
+  readonly value: LocalisedText;
+}
 
 export interface SourceItem {
   readonly title: string;
   readonly url: string;
   /** Short facts under the title — publisher, coverage. One line each. */
-  readonly meta?: readonly string[] | undefined;
-  readonly note?: string | undefined;
+  readonly meta?: readonly SourceMeta[] | undefined;
+  readonly note?: LocalisedText | undefined;
+  /** Licence terms, quoted verbatim from the publisher, so always English. */
   readonly license?: string | undefined;
 }
 
@@ -29,6 +43,9 @@ interface Props {
 const { lang, items, heading } = Astro.props;
 const t = useTranslations(lang);
 const ItemHeading = heading === undefined ? 'h2' : 'h3';
+/** Attributes that flag foreign text. Empty when the text is in the page's language. */
+const foreign = (text: LocalisedText) =>
+  text.lang === lang ? {} : { lang: text.lang, dir: 'ltr' as const };
 ---
 
 <section class="source-section">
@@ -42,13 +59,19 @@ const ItemHeading = heading === undefined ? 'h2' : 'h3';
             <a href={item.url}>{item.title}</a>
           </ItemHeading>
           {item.meta?.map((line) => (
-            <p class="source-list__meta">{line}</p>
+            <p class="source-list__meta">
+              {line.label}: <span {...foreign(line.value)}>{line.value.text}</span>
+            </p>
           ))}
-          {item.note !== undefined && <p class="source-list__note">{item.note}</p>}
+          {item.note !== undefined && (
+            <p class="source-list__note" {...foreign(item.note)}>
+              {item.note.text}
+            </p>
+          )}
           {item.license !== undefined && (
             <details class="licence">
               <summary>{t.showLicense}</summary>
-              <p>{item.license}</p>
+              <p {...(lang === 'en' ? {} : { lang: 'en', dir: 'ltr' as const })}>{item.license}</p>
             </details>
           )}
         </li>

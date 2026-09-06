@@ -12,13 +12,21 @@ const langCode = z.custom<LangCode>(isLangCode, {
 /**
  * Editorial review state. Draft pages are visible in `astro dev` with a badge
  * and dropped from the production build, so nothing unreviewed ships.
+ *
+ * A union rather than one object with optional fields: `reviewed` is a claim
+ * that a named person checked this page on a given day, and a claim nobody
+ * signed is worth nothing. Marking a page reviewed without both now fails the
+ * build instead of shipping an unattributable byline.
  */
-const review = z.object({
-  status: z.enum(['draft', 'reviewed']),
-  reviewer: z.string().optional(),
-  /** Free-form date string, e.g. '2026-09-06'. Not parsed; only displayed. */
-  date: z.string().optional(),
-});
+const review = z.discriminatedUnion('status', [
+  z.object({ status: z.literal('draft') }),
+  z.object({
+    status: z.literal('reviewed'),
+    reviewer: z.string().min(1),
+    /** ISO calendar date, e.g. '2026-09-06'. */
+    date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'must be a date in YYYY-MM-DD form'),
+  }),
+]);
 
 /**
  * Introductory articles, one directory per language:
@@ -53,6 +61,13 @@ const quranSources = defineCollection({
     license: z.string().min(1),
     /** Short prose only. Per-language URLs belong in `perLanguage`. */
     notes: z.string().min(1),
+    /**
+     * `publisher` and `notes` translated for the reader, keyed by language.
+     * A page in a language with no entry here falls back to the English text,
+     * marked up as English rather than silently passed off as translated.
+     */
+    publisherByLang: z.partialRecord(z.enum(LANG_CODES), z.string().min(1)).optional(),
+    notesByLang: z.partialRecord(z.enum(LANG_CODES), z.string().min(1)).optional(),
     /**
      * Verified deep links, keyed by language. A source only appears on
      * /{lang}/quran/ if it has an entry here, so a source whose per-language

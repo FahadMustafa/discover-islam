@@ -31,6 +31,26 @@
     A library of Quran translations published by the Noor International Center in
     Riyadh. It is the only source here that carries a translation in every language
     this site is published in, each at its own address.
+  publisherByLang:
+    ar: 'مركز نور الدولي، الرياض، المملكة العربية السعودية'
+    es: 'Centro Internacional Noor, Riad, Arabia Saudí'
+    fr: 'Centre international Noor, Riyad, Arabie saoudite'
+    pt: 'Centro Internacional Noor, Riade, Arábia Saudita'
+    de: 'Internationales Noor-Zentrum, Riad, Saudi-Arabien'
+    ru: 'Международный центр «Нур», Эр-Рияд, Саудовская Аравия'
+    zh: '努尔国际中心，沙特阿拉伯利雅得'
+    hi: 'नूर इंटरनेशनल सेंटर, रियाद, सऊदी अरब'
+    id: 'Pusat Internasional Noor, Riyadh, Arab Saudi'
+  notesByLang:
+    ar: 'مكتبة لترجمات معاني القرآن الكريم يصدرها مركز نور الدولي في الرياض. وهو المصدر الوحيد هنا الذي يوفر ترجمة بكل لغة يصدر بها هذا الموقع، ولكل ترجمة عنوانها الخاص.'
+    es: 'Una biblioteca de traducciones del Corán publicada por el Centro Internacional Noor, en Riad. Es la única fuente de esta lista con una traducción en todos los idiomas en que se publica este sitio, cada una en su propia dirección.'
+    fr: "Une bibliothèque de traductions du Coran publiée par le Centre international Noor, à Riyad. C'est la seule source de cette liste à proposer une traduction dans chacune des langues de ce site, chacune à sa propre adresse."
+    pt: 'Uma biblioteca de traduções do Alcorão publicada pelo Centro Internacional Noor, em Riade. É a única fonte desta lista com tradução em todos os idiomas em que este site é publicado, cada uma no seu próprio endereço.'
+    de: 'Eine Bibliothek von Koranübersetzungen, herausgegeben vom Internationalen Noor-Zentrum in Riad. Sie ist die einzige Quelle hier, die eine Übersetzung in jeder Sprache dieser Website führt, jede unter eigener Adresse.'
+    ru: 'Библиотека переводов Корана, которую издаёт Международный центр «Нур» в Эр-Рияде. Это единственный источник в списке, где есть перевод на каждый язык этого сайта, и у каждого свой адрес.'
+    zh: '由利雅得努尔国际中心发布的《古兰经》译文库。这是本站列出的来源中唯一一个涵盖本站全部语言的，每种语言都有各自的网址。'
+    hi: 'रियाद के नूर इंटरनेशनल सेंटर द्वारा प्रकाशित क़ुरआन अनुवादों का संग्रह। यह इस सूची का इकलौता स्रोत है जिसमें इस साइट की हर भाषा में अनुवाद मौजूद है, और हर एक का अपना पता है।'
+    id: "Perpustakaan terjemahan Al-Qur'an yang diterbitkan Pusat Internasional Noor di Riyadh. Inilah satu-satunya sumber di sini yang memuat terjemahan dalam setiap bahasa yang dipakai situs ini, masing-masing pada alamatnya sendiri."
   perLanguage:
     en: https://quranenc.com/en/browse/english_saheeh
     ar: https://quranenc.com/en/browse/arabic_moyassar
@@ -60,6 +80,26 @@
     A large library of books, articles and audio introducing Islam, run by a dawah
     office in Riyadh under the supervision of the Saudi Ministry of Islamic Affairs.
     It publishes in every language this site covers.
+  publisherByLang:
+    ar: 'المكتب التعاوني للدعوة وتوعية الجاليات بالربوة في الرياض، بإشراف وزارة الشؤون الإسلامية'
+    es: 'Oficina de predicación de Rabwah, una oficina cooperativa de dawah en Riad supervisada por el Ministerio de Asuntos Islámicos'
+    fr: 'Bureau de prédication de Rabwah, un bureau coopératif de dawah à Riyad placé sous la supervision du ministère des Affaires islamiques'
+    pt: "Escritório de pregação de Rabwah, um escritório cooperativo de da'wah em Riade supervisionado pelo Ministério dos Assuntos Islâmicos"
+    de: 'Islamisches Missionsbüro in Rabwa, ein kooperatives Dawa-Büro in Riad unter Aufsicht des Ministeriums für Islamische Angelegenheiten'
+    ru: 'Исламский центр призыва в Рабве — кооперативное отделение даавы в Эр-Рияде под надзором Министерства по делам ислама'
+    zh: '利雅得拉布瓦伊斯兰宣教合作办公室，由伊斯兰事务部监管'
+    hi: 'रब्वा (रियाद) का इस्लामी प्रचार कार्यालय, इस्लामी मामलों के मंत्रालय की देखरेख में चलने वाला सहकारी दावा कार्यालय'
+    id: 'Kantor Dakwah Islam di Rabwah, kantor dakwah kooperatif di Riyadh di bawah pengawasan Kementerian Urusan Islam'
+  notesByLang:
+    ar: 'مكتبة كبيرة من الكتب والمقالات والتسجيلات الصوتية التي تعرّف بالإسلام، يديرها مكتب دعوي في الرياض بإشراف وزارة الشؤون الإسلامية السعودية. وينشر بكل لغة يغطيها هذا الموقع.'
+    es: 'Una amplia biblioteca de libros, artículos y audios que presentan el islam, gestionada por una oficina de dawah en Riad bajo la supervisión del Ministerio saudí de Asuntos Islámicos. Publica en todos los idiomas que cubre este sitio.'
+    fr: "Une vaste bibliothèque de livres, d'articles et d'enregistrements audio qui présentent l'islam, tenue par un bureau de dawah à Riyad sous la supervision du ministère saoudien des Affaires islamiques. Elle publie dans toutes les langues de ce site."
+    pt: "Uma grande biblioteca de livros, artigos e áudios que apresentam o islã, mantida por um escritório de da'wah em Riade sob supervisão do Ministério saudita dos Assuntos Islâmicos. Publica em todos os idiomas deste site."
+    de: 'Eine große Bibliothek mit Büchern, Artikeln und Audioaufnahmen, die in den Islam einführen, betrieben von einem Dawa-Büro in Riad unter Aufsicht des saudischen Ministeriums für Islamische Angelegenheiten. Sie veröffentlicht in jeder Sprache dieser Website.'
+    ru: 'Большая библиотека книг, статей и аудиозаписей, знакомящих с исламом; её ведёт центр даавы в Эр-Рияде под надзором саудовского Министерства по делам ислама. Материалы выходят на всех языках этого сайта.'
+    zh: '一个介绍伊斯兰的大型资料库，收有书籍、文章和音频，由利雅得的一家宣教办公室在沙特伊斯兰事务部监管下运营。本站涵盖的每种语言，它都有出版。'
+    hi: 'इस्लाम का परिचय देने वाली किताबों, लेखों और ऑडियो का बड़ा संग्रह, जिसे रियाद का एक दावा कार्यालय सऊदी इस्लामी मामलों के मंत्रालय की देखरेख में चलाता है। यह इस साइट की हर भाषा में प्रकाशित करता है।'
+    id: 'Perpustakaan besar berisi buku, artikel, dan audio yang memperkenalkan Islam, dikelola kantor dakwah di Riyadh di bawah pengawasan Kementerian Urusan Islam Arab Saudi. Ia menerbitkan dalam setiap bahasa yang dicakup situs ini.'
   perLanguage:
     en: https://islamhouse.com/en/
     ar: https://islamhouse.com/ar/
@@ -91,6 +131,26 @@
     A Quran reader from King Saud University, a Saudi government institution. It
     pairs a scanned Madinah mushaf with your choice of translation and Husary's
     recitation.
+  publisherByLang:
+    ar: 'مركز التقنية الإلكترونية، جامعة الملك سعود، الرياض'
+    es: 'Centro de Tecnología Electrónica, Universidad Rey Saúd, Riad'
+    fr: 'Centre de technologie électronique, université du Roi-Saoud, Riyad'
+    pt: 'Centro de Tecnologia Eletrônica, Universidade Rei Saud, Riade'
+    de: 'Zentrum für elektronische Technologie, König-Saud-Universität, Riad'
+    ru: 'Центр электронных технологий Университета короля Сауда, Эр-Рияд'
+    zh: '沙特国王大学电子技术中心，利雅得'
+    hi: 'इलेक्ट्रॉनिक टेक्नोलॉजी सेंटर, किंग सऊद विश्वविद्यालय, रियाद'
+    id: 'Pusat Teknologi Elektronik, Universitas King Saud, Riyadh'
+  notesByLang:
+    ar: 'مصحف إلكتروني من جامعة الملك سعود، وهي مؤسسة حكومية سعودية. يعرض مصحف المدينة مصوَّرًا مع الترجمة التي تختارها وتلاوة الحصري.'
+    es: 'Un lector del Corán de la Universidad Rey Saúd, una institución pública saudí. Muestra el mushaf de Medina escaneado junto a la traducción que elijas y la recitación de Al-Husary.'
+    fr: "Un lecteur du Coran de l'université du Roi-Saoud, un établissement public saoudien. Il présente le mushaf de Médine numérisé avec la traduction de votre choix et la récitation d'al-Housary."
+    pt: 'Um leitor do Alcorão da Universidade Rei Saud, uma instituição pública saudita. Mostra o mushaf de Medina digitalizado ao lado da tradução que você escolher e da recitação de Al-Husary.'
+    de: 'Ein Koran-Leser der König-Saud-Universität, einer staatlichen saudischen Einrichtung. Er zeigt den gescannten Medina-Mushaf zusammen mit der Übersetzung Ihrer Wahl und der Rezitation von al-Husary.'
+    ru: 'Электронный Коран Университета короля Сауда — государственного учреждения Саудовской Аравии. Он показывает отсканированный мединский мусхаф вместе с выбранным вами переводом и чтением аль-Хусари.'
+    zh: '沙特国王大学（沙特政府机构）推出的《古兰经》阅读器。它把麦地那版扫描经文、你选择的译文和胡萨里的诵读配在一起。'
+    hi: 'किंग सऊद विश्वविद्यालय, एक सऊदी सरकारी संस्थान, का क़ुरआन रीडर। इसमें मदीना मुसहफ़ की स्कैन प्रति आपके चुने हुए अनुवाद और हुसरी की तिलावत के साथ मिलती है।'
+    id: "Pembaca Al-Qur'an dari Universitas King Saud, lembaga pemerintah Arab Saudi. Ia menyandingkan pindaian mushaf Madinah dengan terjemahan pilihan Anda dan bacaan Al-Husary."
   perLanguage:
     ar: 'https://quran.ksu.edu.sa/index.php#aya=1_1&m=hafs&qaree=husary&trans=ar_mu'
     en: 'https://quran.ksu.edu.sa/index.php#aya=1_1&m=hafs&qaree=husary&trans=en_sh'
@@ -117,6 +177,26 @@
     A widely used Quran reader from the Quran Foundation, an independent non-profit
     rather than a government body. Each language it supports has its own edition of
     the reader.
+  publisherByLang:
+    ar: 'مؤسسة القرآن'
+    es: 'Quran Foundation'
+    fr: 'Quran Foundation'
+    pt: 'Quran Foundation'
+    de: 'Quran Foundation'
+    ru: 'Фонд «Коран»'
+    zh: '古兰经基金会'
+    hi: 'क़ुरआन फ़ाउंडेशन'
+    id: 'Quran Foundation'
+  notesByLang:
+    ar: 'مصحف إلكتروني واسع الانتشار تصدره مؤسسة القرآن، وهي منظمة مستقلة غير ربحية لا جهة حكومية. ولكل لغة يدعمها نسخته الخاصة منها.'
+    es: 'Un lector del Corán muy utilizado, de la Quran Foundation, una entidad sin ánimo de lucro independiente y no gubernamental. Cada idioma que admite tiene su propia edición del lector.'
+    fr: 'Un lecteur du Coran très utilisé, publié par la Quran Foundation, une organisation à but non lucratif indépendante et non gouvernementale. Chaque langue prise en charge a sa propre édition du lecteur.'
+    pt: 'Um leitor do Alcorão muito usado, da Quran Foundation, uma organização sem fins lucrativos independente, e não um órgão de governo. Cada idioma que ele oferece tem a sua própria edição.'
+    de: 'Ein weit verbreiteter Koran-Leser der Quran Foundation, einer unabhängigen gemeinnützigen Organisation, keiner Behörde. Jede unterstützte Sprache hat eine eigene Ausgabe des Lesers.'
+    ru: 'Широко используемый электронный Коран от фонда «Коран» — независимой некоммерческой организации, а не государственного органа. Для каждого поддерживаемого языка есть своя версия.'
+    zh: '古兰经基金会推出的一款广泛使用的《古兰经》阅读器；该基金会是独立的非营利组织，并非政府机构。它支持的每种语言都有各自的版本。'
+    hi: 'क़ुरआन फ़ाउंडेशन का व्यापक रूप से इस्तेमाल होने वाला क़ुरआन रीडर। यह फ़ाउंडेशन कोई सरकारी संस्था नहीं, बल्कि एक स्वतंत्र ग़ैर-लाभकारी संगठन है। यह जिन भाषाओं में उपलब्ध है, हर एक का अपना संस्करण है।'
+    id: "Pembaca Al-Qur'an yang banyak dipakai, dari Quran Foundation, lembaga nirlaba independen, bukan badan pemerintah. Setiap bahasa yang didukung punya edisinya sendiri."
   perLanguage:
     en: https://quran.com/en
     ar: https://quran.com/ar
@@ -142,3 +222,23 @@
     its meanings, part of the Ministry of Islamic Affairs in Madinah. It is listed
     here for the record: its catalogue offers no per-language address to send a
     reader to.
+  publisherByLang:
+    ar: 'مجمع الملك فهد لطباعة المصحف الشريف بالمدينة المنورة (وزارة الشؤون الإسلامية السعودية)'
+    es: 'Complejo Rey Fahd para la Impresión del Noble Corán, Medina (Ministerio saudí de Asuntos Islámicos)'
+    fr: "Complexe du Roi Fahd pour l'impression du noble Coran, Médine (ministère saoudien des Affaires islamiques)"
+    pt: 'Complexo Rei Fahd para a Impressão do Nobre Alcorão, Medina (Ministério saudita dos Assuntos Islâmicos)'
+    de: 'König-Fahd-Komplex für den Druck des Heiligen Koran, Medina (saudisches Ministerium für Islamische Angelegenheiten)'
+    ru: 'Комплекс имени короля Фахда по изданию Священного Корана, Медина (Министерство по делам ислама Саудовской Аравии)'
+    zh: '法赫德国王《古兰经》印制局，麦地那（沙特伊斯兰事务部）'
+    hi: 'किंग फ़हद क़ुरआन मुद्रण परिसर, मदीना (सऊदी इस्लामी मामलों का मंत्रालय)'
+    id: "Kompleks Percetakan Al-Qur'an Raja Fahd, Madinah (Kementerian Urusan Islam Arab Saudi)"
+  notesByLang:
+    ar: 'الناشر الحكومي السعودي للمصحف المطبوع ولترجمات معانيه الرسمية، تابع لوزارة الشؤون الإسلامية في المدينة المنورة. وهو مذكور هنا للعلم فحسب، إذ لا يتيح فهرسه عنوانًا مستقلًا لكل لغة نُحيل القارئ إليه.'
+    es: 'El editor estatal saudí del mushaf impreso y de las traducciones oficiales de sus significados, dependiente del Ministerio de Asuntos Islámicos en Medina. Figura aquí solo para dejar constancia: su catálogo no ofrece una dirección por idioma a la que enviar al lector.'
+    fr: "L'éditeur d'État saoudien du mushaf imprimé et des traductions officielles de ses sens, rattaché au ministère des Affaires islamiques à Médine. Il figure ici pour mémoire : son catalogue n'offre aucune adresse par langue vers laquelle orienter le lecteur."
+    pt: 'A editora estatal saudita do mushaf impresso e das traduções oficiais de seus significados, ligada ao Ministério dos Assuntos Islâmicos em Medina. Está aqui apenas para registro: seu catálogo não oferece um endereço por idioma para onde enviar o leitor.'
+    de: 'Der saudische Staatsverlag des gedruckten Mushafs und der offiziellen Übersetzungen seiner Bedeutungen, Teil des Ministeriums für Islamische Angelegenheiten in Medina. Er steht hier nur der Vollständigkeit halber: Sein Katalog bietet keine Adresse je Sprache, auf die sich Lesende schicken ließen.'
+    ru: 'Государственное саудовское издательство печатного мусхафа и официальных переводов его смыслов, входит в Министерство по делам ислама в Медине. Здесь оно указано для полноты: в его каталоге нет отдельного адреса для каждого языка, куда можно было бы направить читателя.'
+    zh: '沙特官方的印本《古兰经》及其经义官方译本的出版机构，隶属麦地那的伊斯兰事务部。此处仅作记录列出：其目录没有可供分语言跳转的网址。'
+    hi: 'छपे हुए मुसहफ़ और उसके अर्थों के आधिकारिक अनुवादों का सऊदी सरकारी प्रकाशक, जो मदीना में इस्लामी मामलों के मंत्रालय का हिस्सा है। इसे यहाँ केवल दर्ज करने के लिए रखा गया है: इसकी सूची में हर भाषा के लिए अलग पता नहीं है जहाँ पाठक को भेजा जा सके।'
+    id: 'Penerbit negara Arab Saudi untuk mushaf cetak dan terjemahan resmi maknanya, bagian dari Kementerian Urusan Islam di Madinah. Dicantumkan di sini sebagai catatan saja: katalognya tidak menyediakan alamat per bahasa untuk dituju pembaca.'

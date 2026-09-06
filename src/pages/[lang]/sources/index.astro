@@ -10,7 +10,12 @@ import SourceList from '../../../components/SourceList.astro';
 import Base from '../../../layouts/Base.astro';
 import { LANGUAGES, getLanguage, toLangCode } from '../../../i18n/languages.ts';
 import { useTranslations } from '../../../i18n/ui/index.ts';
-import { getAllQuranSources, getRoutableIntroPages, parseIntroId } from '../../../lib/content.ts';
+import {
+  getAllQuranSources,
+  getRoutableIntroPages,
+  localisedField,
+  parseIntroId,
+} from '../../../lib/content.ts';
 
 export const getStaticPaths = (() =>
   LANGUAGES.map((language) => ({ params: { lang: language.code } }))) satisfies GetStaticPaths;
@@ -23,10 +28,14 @@ const quranItems = quranSources.map((source) => ({
   title: source.data.name,
   url: source.data.url,
   meta: [
-    `${t.labelPublisher}: ${source.data.publisher}`,
-    `${t.labelLanguages}: ${source.data.languages.map((code) => getLanguage(code).name).join(', ')}`,
+    { label: t.labelPublisher, value: localisedField(source.data, 'publisher', lang) },
+    {
+      label: t.labelLanguages,
+      // Endonyms: already in their own language, whatever page they sit on.
+      value: { text: source.data.languages.map((code) => getLanguage(code).name).join(', '), lang },
+    },
   ],
-  note: source.data.notes,
+  note: localisedField(source.data, 'notes', lang),
   license: source.data.license,
 }));
 

@@ -1,6 +1,16 @@
 import { type CollectionEntry, getCollection } from 'astro:content';
 
-import { LANG_CODES, type LangCode, isLangCode } from '../i18n/languages.ts';
+import type { LangCode } from '../i18n/languages.ts';
+import { languagesWithSlug, parseIntroId } from './content-data.ts';
+
+export {
+  type LocalisableField,
+  type LocalisableSource,
+  type LocalisedText,
+  languagesWithSlug,
+  localisedField,
+  parseIntroId,
+} from './content-data.ts';
 
 export type IntroPage = CollectionEntry<'intro'>;
 export type QuranSource = CollectionEntry<'quranSources'>;
@@ -13,20 +23,6 @@ export const SHOW_DRAFTS = !import.meta.env.PROD;
 
 export function isDraft(entry: IntroPage): boolean {
   return entry.data.review.status === 'draft';
-}
-
-/** Split an `intro` entry id — always `{lang}/{slug}` — into its two halves. */
-export function parseIntroId(id: string): { lang: LangCode; slug: string } {
-  const slash = id.indexOf('/');
-  const lang = slash === -1 ? '' : id.slice(0, slash);
-  const slug = slash === -1 ? id : id.slice(slash + 1);
-  if (!isLangCode(lang) || slug === '') {
-    throw new Error(
-      `Content id "${id}" is not shaped like {lang}/{slug}. ` +
-        'Every file under src/content/intro/ must live in a language directory.',
-    );
-  }
-  return { lang, slug };
 }
 
 /**
@@ -55,13 +51,10 @@ export async function getIntroPagesFor(lang: LangCode): Promise<IntroPage[]> {
  */
 export async function getLanguagesWithSlug(slug: string): Promise<LangCode[]> {
   const pages = await getRoutableIntroPages();
-  const published = new Set(
-    pages
-      .map((page) => parseIntroId(page.id))
-      .filter((id) => id.slug === slug)
-      .map((id) => id.lang),
+  return languagesWithSlug(
+    pages.map((page) => page.id),
+    slug,
   );
-  return LANG_CODES.filter((code) => published.has(code));
 }
 
 /** Every Quran source, name-sorted. Used by the attribution page. */

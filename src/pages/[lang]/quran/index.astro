@@ -9,7 +9,7 @@ import SourceList from '../../../components/SourceList.astro';
 import Base from '../../../layouts/Base.astro';
 import { LANGUAGES, toLangCode } from '../../../i18n/languages.ts';
 import { useTranslations } from '../../../i18n/ui/index.ts';
-import { getQuranSourcesFor } from '../../../lib/content.ts';
+import { getQuranSourcesFor, localisedField } from '../../../lib/content.ts';
 
 export const getStaticPaths = (() =>
   LANGUAGES.map((language) => ({ params: { lang: language.code } }))) satisfies GetStaticPaths;
@@ -21,8 +21,8 @@ const sources = await getQuranSourcesFor(lang);
 const items = sources.map(({ source, url }) => ({
   title: source.data.name,
   url,
-  meta: [`${t.labelPublisher}: ${source.data.publisher}`],
-  note: source.data.notes,
+  meta: [{ label: t.labelPublisher, value: localisedField(source.data, 'publisher', lang) }],
+  note: localisedField(source.data, 'notes', lang),
 }));
 ---
 
