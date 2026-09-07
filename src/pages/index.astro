@@ -22,6 +22,35 @@ const alternates = buildAlternates({ path: '', availableIn: LANG_CODES, xDefault
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {/* Same theme bootstrap as Base.astro, so a stored choice carries over here. */}
+    <script is:inline>
+      (function () {
+        var root = document.documentElement;
+        root.classList.add('has-js');
+        var media = matchMedia('(prefers-color-scheme: dark)');
+        var stored = null;
+        try {
+          stored = localStorage.getItem('theme');
+        } catch (e) {}
+        if (stored === 'light' || stored === 'dark') root.dataset.theme = stored;
+        function reflect() {
+          var dark = root.dataset.theme === 'dark' || (!root.dataset.theme && media.matches);
+          root.classList.toggle('is-dark', dark);
+        }
+        reflect();
+        media.addEventListener('change', reflect);
+        document.addEventListener('click', function (event) {
+          var button = event.target.closest('[data-theme-toggle]');
+          if (!button) return;
+          var next = root.classList.contains('is-dark') ? 'light' : 'dark';
+          root.dataset.theme = next;
+          try {
+            localStorage.setItem('theme', next);
+          } catch (e) {}
+          reflect();
+        });
+      })();
+    </script>
     <link rel="preload" href={literataFile} as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href={literataUrl} />
     <title>{en.siteTitle}</title>

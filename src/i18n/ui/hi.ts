@@ -37,6 +37,7 @@ export const hi = {
   notFound: 'यह पृष्ठ मौजूद नहीं है। कोई भाषा चुनें और वहीं से शुरू करें।',
   skipToContent: 'सीधे सामग्री पर जाइए',
   languageLabel: 'भाषा',
+  themeToggle: 'हल्के और गहरे मोड के बीच बदलें',
   readMore: 'और पढ़िए',
   showLicense: 'लाइसेंस की शर्तें',
   quranCalloutNote: 'हर वह अनुवाद जिससे हम जोड़ते हैं, और उसका प्रकाशक कौन है।',

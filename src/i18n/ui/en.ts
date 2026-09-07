@@ -36,6 +36,7 @@ export const en = {
   notFound: 'This page does not exist. Pick a language and start from there.',
   skipToContent: 'Skip to content',
   languageLabel: 'Language',
+  themeToggle: 'Switch between light and dark',
   readMore: 'Read more',
   showLicense: 'Licence terms',
   quranCalloutNote: 'Every translation we link to, and who published it.',

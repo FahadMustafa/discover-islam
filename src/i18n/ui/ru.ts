@@ -37,6 +37,7 @@ export const ru = {
   notFound: 'Такой страницы нет. Выберите язык и начните оттуда.',
   skipToContent: 'Перейти к содержанию',
   languageLabel: 'Язык',
+  themeToggle: 'Переключить светлую и тёмную тему',
   readMore: 'Читать дальше',
   showLicense: 'Условия лицензии',
   quranCalloutNote: 'Каждый перевод, на который мы ссылаемся, и кто его издал.',

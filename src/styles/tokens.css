@@ -19,6 +19,7 @@
   --lapis: #23459a;
   --lapis-ink: #172f6d;
   --gold: #a9832f;
+  --draft: #a8410b;
 
   /* Typography. Family and metrics are injected per language by Base.astro as a
      style attribute on <html>, which outranks these fallbacks whatever order
@@ -62,8 +63,11 @@
   --transition: 150ms ease;
 }
 
+/* Dark palette. Applies when the reader's system asks for it and they have
+   not chosen otherwise, or whenever they have chosen dark with the toggle in
+   the header. The choice is stored as `data-theme` on <html>. */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme='light']) {
     --paper: #12110e;
     --ink: #e9e2d3;
     --muted: #a49c8d;
@@ -71,7 +75,24 @@
     --lapis: #8fa9f0;
     --lapis-ink: #b3c4f5;
     --gold: #c9a85a;
+    --draft: #e39b6d;
   }
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #12110e;
+  --ink: #e9e2d3;
+  --muted: #a49c8d;
+  --rule: #2c2921;
+  --lapis: #8fa9f0;
+  --lapis-ink: #b3c4f5;
+  --gold: #c9a85a;
+  --draft: #e39b6d;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -38,6 +38,7 @@ export const es = {
   notFound: 'Esta página no existe. Elige un idioma y empieza desde ahí.',
   skipToContent: 'Saltar al contenido',
   languageLabel: 'Idioma',
+  themeToggle: 'Cambiar entre modo claro y oscuro',
   readMore: 'Leer más',
   showLicense: 'Condiciones de la licencia',
   quranCalloutNote: 'Todas las traducciones que enlazamos, y quién las publicó.',

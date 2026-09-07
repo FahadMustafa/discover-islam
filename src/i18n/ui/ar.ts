@@ -37,6 +37,7 @@ export const ar = {
   notFound: 'هذه الصفحة غير موجودة. اختر لغة وابدأ منها.',
   skipToContent: 'تخطَّ إلى المحتوى',
   languageLabel: 'اللغة',
+  themeToggle: 'التبديل بين الوضع الفاتح والداكن',
   readMore: 'اقرأ المزيد',
   showLicense: 'شروط الترخيص',
   quranCalloutNote: 'كل ترجمة نضع رابطها، ومن نشرها.',

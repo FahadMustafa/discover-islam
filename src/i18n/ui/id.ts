@@ -38,6 +38,7 @@ export const id = {
   notFound: 'Halaman ini tidak ada. Pilih bahasa dan mulailah dari sana.',
   skipToContent: 'Lompat ke konten',
   languageLabel: 'Bahasa',
+  themeToggle: 'Beralih antara mode terang dan gelap',
   readMore: 'Selengkapnya',
   showLicense: 'Ketentuan lisensi',
   quranCalloutNote: 'Setiap terjemahan yang kami tautkan, dan siapa penerbitnya.',

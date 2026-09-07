@@ -37,6 +37,7 @@ export const zh = {
   notFound: '页面不存在。请选择一种语言，从那里开始。',
   skipToContent: '跳到正文',
   languageLabel: '语言',
+  themeToggle: '切换浅色和深色模式',
   readMore: '阅读全文',
   quranCalloutNote: '我们链接的每一个译本，以及它的出版方。',
   showLicense: '授权条款',
