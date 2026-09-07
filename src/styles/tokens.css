@@ -63,6 +63,17 @@
   --transition: 150ms ease;
 }
 
+/* The salutation ligature ﷺ (U+FDFA) is drawn by Amiri, and no other face on
+   the site has it. This face holds that one glyph, cut from Amiri (OFL 1.1), and
+   sits first in every stack so the ligature renders in Amiri whatever the
+   page's script. */
+@font-face {
+  font-family: 'Salawat';
+  src: url('/fonts/amiri-salawat.woff') format('woff');
+  unicode-range: U+FDFA;
+  font-display: swap;
+}
+
 /* Dark palette. Applies when the reader's system asks for it and they have
    not chosen otherwise, or whenever they have chosen dark with the toggle in
    the header. The choice is stored as `data-theme` on <html>. */

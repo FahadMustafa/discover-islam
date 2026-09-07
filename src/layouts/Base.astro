@@ -48,12 +48,12 @@ interface FontChoice {
 const SYSTEM_SERIF = 'Georgia, serif';
 /** One family for everything Latin and Cyrillic: Literata carries body, headings
     and UI, with weight and optical size doing the differentiating. */
-const LITERATA = `'Literata Variable', ${SYSTEM_SERIF}`;
+const LITERATA = `'Salawat', 'Literata Variable', ${SYSTEM_SERIF}`;
 const LITERATA_URLS = [literataUrl, literataItalicUrl];
 // No system-ui: these four families cover macOS, Windows, Android and Linux
 // between them, and `sans-serif` is the last resort rather than whatever the
 // platform calls its UI font.
-const CJK_STACK = `'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif`;
+const CJK_STACK = `'Salawat', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif`;
 
 const LITERATA_METRICS = {
   size: '1',
@@ -85,8 +85,8 @@ const FONTS: Record<FontStack, FontChoice> = {
   arabic: {
     hrefs: [amiri400Url, amiri700Url],
     preload: [amiriFile],
-    body: `'Amiri', ${SYSTEM_SERIF}`,
-    heading: `'Amiri', ${SYSTEM_SERIF}`,
+    body: `'Salawat', 'Amiri', ${SYSTEM_SERIF}`,
+    heading: `'Salawat', 'Amiri', ${SYSTEM_SERIF}`,
     size: '1.1',
     bodyLeading: '2',
     headingLeading: '1.6',
@@ -97,8 +97,8 @@ const FONTS: Record<FontStack, FontChoice> = {
   devanagari: {
     hrefs: [tiroUrl, tiroItalicUrl],
     preload: [tiroFile],
-    body: `'Tiro Devanagari Hindi', ${SYSTEM_SERIF}`,
-    heading: `'Tiro Devanagari Hindi', ${SYSTEM_SERIF}`,
+    body: `'Salawat', 'Tiro Devanagari Hindi', ${SYSTEM_SERIF}`,
+    heading: `'Salawat', 'Tiro Devanagari Hindi', ${SYSTEM_SERIF}`,
     size: '1',
     bodyLeading: '1.85',
     headingLeading: '1.45',
