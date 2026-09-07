@@ -39,7 +39,8 @@ não pelo que as pessoas imaginam a respeito d'Ele.
 
 ## Os noventa e nove nomes
 
-Conta-se que Muhammad disse que Deus tem noventa e nove nomes, um a menos que
+Conta-se que Muhammad, que a paz esteja com ele, disse que Deus tem noventa e
+nove nomes, um a menos que
 cem, e que quem os aprende entra no Paraíso. Aprender, aqui, é mais do que
 decorar uma lista. É entender o que cada nome descreve e invocar a Deus pelo nome
 que serve àquele momento. Ar-Rahman, o Clementíssimo. Al-Ghafur, o que perdoa sem

@@ -35,11 +35,12 @@ se reza a eles.
 mesma instrução: adorar só a Deus. O Alcorão nomeia muitos, e a lista soará
 familiar a leitores judeus e cristãos: Adão, Noé, Abraão, Moisés, Davi, Salomão,
 João Batista, Jesus. O muçulmano deve crer em todos eles sem opor um ao outro.
-Muhammad encerra a linha, e os muçulmanos não esperam profeta depois dele.
+Muhammad, que a paz esteja com ele, encerra a linha, e os muçulmanos não
+esperam profeta depois dele.
 
 **Os livros revelados.** Junto com os profetas veio a escritura. Os muçulmanos
 nomeiam os folhetos de Abraão, a Torá dada a Moisés, os Salmos dados a Davi, o
-Evangelho dado a Jesus e o Alcorão dado a Muhammad. Todos, no entendimento
+Evangelho dado a Jesus e o Alcorão dado a Muhammad ﷺ. Todos, no entendimento
 muçulmano, vieram da mesma origem com a mesma mensagem. Os muçulmanos sustentam
 que os textos anteriores não se conservaram na forma original ao longo dos
 séculos e que o Alcorão se conservou, e é por isso que ele carrega para eles a

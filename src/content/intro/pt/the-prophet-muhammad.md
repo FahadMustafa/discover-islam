@@ -1,6 +1,6 @@
 ---
-title: O profeta Muhammad
-description: A vida de Muhammad, da infância órfã em Meca à migração para Medina, e o lugar que ele ocupa para os muçulmanos.
+title: O profeta Muhammad ﷺ
+description: A vida de Muhammad ﷺ, da infância órfã em Meca à migração para Medina, e o lugar que ele ocupa para os muçulmanos.
 order: 4
 sources:
   - title: 'Biografia de Muhammad (IslamHouse)'
@@ -13,7 +13,8 @@ review:
   status: draft
 ---
 
-Muhammad, nome que a tradição portuguesa também verteu como Maomé, nasceu em
+Muhammad, que a paz esteja com ele, nome que a tradição portuguesa também
+verteu como Maomé, nasceu em
 Meca por volta do ano 570, no clã Hachim da tribo dos coraixitas, que mandava na
 cidade. Meca era uma praça de comércio e um lugar de peregrinação, construída em
 torno de um santuário antigo chamado Caaba, e as famílias de mercadores
@@ -60,7 +61,7 @@ curta.
 
 ## Como os muçulmanos o veem
 
-Os muçulmanos não adoram Muhammad, e as fontes são enfáticas nisso. Ele era um
+Os muçulmanos não adoram Muhammad ﷺ, e as fontes são enfáticas nisso. Ele era um
 homem, disse isso, e advertiu os seguidores para que não o elevassem como, na sua
 leitura, comunidades anteriores tinham elevado os seus profetas. Chamava a si
 mesmo de servo e mensageiro de Deus. O afeto que os muçulmanos guardam por ele é

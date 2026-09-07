@@ -21,7 +21,8 @@ sem nenhum parentesco reconhecem a prática uns dos outros de imediato.
 ## Os cinco, um a um
 
 **O testemunho, _chahada_.** Dizer, com convicção, que nada merece adoração além
-de Deus e que Muhammad é o mensageiro de Deus. Dito uma vez com entendimento,
+de Deus e que Muhammad, que a paz esteja com ele, é o mensageiro de Deus. Dito
+uma vez com entendimento,
 torna a pessoa muçulmana. Também é hábito diário: ao acordar, antes de dormir e
 dentro de cada oração. A palavra árabe significa dar testemunho, o que sugere
 depoimento prestado e não fórmula recitada.

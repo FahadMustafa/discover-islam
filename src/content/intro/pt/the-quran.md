@@ -16,7 +16,8 @@ review:
 ---
 
 Os muçulmanos creem que o Alcorão é a fala de Deus, transmitida palavra por
-palavra em árabe a Muhammad pelo anjo Gabriel ao longo de uns vinte e três anos,
+palavra em árabe a Muhammad, que a paz esteja com ele, pelo anjo Gabriel ao
+longo de uns vinte e três anos,
 e que é a última escritura que será enviada. A palavra _qur'an_ significa
 recitação, o que já é uma pista útil: este é um livro que foi ouvido antes de ser
 escrito, e os muçulmanos continuam aprendendo-o de ouvido.
@@ -36,12 +37,12 @@ antemão.
 
 Os muçulmanos sustentam que Deus se comprometeu a preservar esse texto, e
 apontam duas correntes paralelas para explicar como isso funcionou na prática.
-Uma é a memória. Os companheiros de Muhammad decoravam as passagens conforme
+Uma é a memória. Os companheiros de Muhammad ﷺ decoravam as passagens conforme
 eram reveladas, e o costume nunca parou; ainda hoje há gente que memoriza o texto
 inteiro, com uma linhagem de ensino ininterrupta por trás. A outra é a escrita.
 Escribas registravam a revelação à medida que chegava, no que houvesse à mão,
 incluindo pedra lisa, cascas de árvore, ossos e couro, sob a supervisão do
-próprio Muhammad. Em uma geração o material foi reunido em uma cópia padrão sob o
+próprio Muhammad ﷺ. Em uma geração o material foi reunido em uma cópia padrão sob o
 terceiro califa, Uthman ibn Affan, e cópias foram enviadas por todo o mundo
 muçulmano. Dois manuscritos muito antigos, guardados na Turquia e no Uzbequistão,
 são tradicionalmente associados a esse projeto.
@@ -53,7 +54,7 @@ parte da história literária árabe. Ele desafia quem duvida da sua origem a
 produzir algo parecido, e vai estreitando o desafio por etapas: o livro inteiro,
 depois dez capítulos, depois um capítulo só, sendo que o capítulo mais curto tem
 três linhas breves. A Meca do século VII valorizava a poesia acima de quase tudo
-e tinha motivos de sobra para desacreditar Muhammad, e os autores muçulmanos
+e tinha motivos de sobra para desacreditar Muhammad ﷺ, e os autores muçulmanos
 argumentam que o fracasso dos seus opositores diante de uma exigência tão pequena
 já é, em si, uma evidência. Achar isso convincente ou não é assunto de cada um. O
 que ninguém discute é o efeito que a sonoridade do texto tem sobre falantes de

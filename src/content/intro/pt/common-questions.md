@@ -55,7 +55,8 @@ de um muçulmano quando ele usa a palavra.
 
 ## O islã permite violência contra civis?
 
-Não, e as fontes são específicas em vez de vagas. Muhammad proibiu matar
+Não, e as fontes são específicas em vez de vagas. Muhammad, que a paz esteja
+com ele, proibiu matar
 mulheres e crianças na guerra, proibiu quebrar tratados, proibiu o excesso e
 proibiu punir pelo fogo. Disse que quem mata alguém protegido por um pacto com
 os muçulmanos não sentirá sequer o cheiro do Paraíso, e colocou o homicídio como
@@ -69,7 +70,7 @@ O Alcorão diz que quem faz o bem, homem ou mulher, recebe a mesma recompensa. A
 lei islâmica deu à mulher o direito de possuir e administrar bens em seu próprio
 nome, de tocar um negócio, de herdar por cotas fixas, de pedir divórcio e de
 manter o próprio sobrenome. Perguntado sobre quem mais merece a boa companhia de
-uma pessoa, Muhammad respondeu “sua mãe” três vezes antes de dizer “seu pai”. A
+uma pessoa, Muhammad ﷺ respondeu “sua mãe” três vezes antes de dizer “seu pai”. A
 prática nos países de maioria muçulmana varia enormemente, e muita coisa
 defendida como islâmica é costume local que contraria a religião; casamento
 forçado e crime de honra são os exemplos de sempre, e as fontes citadas aqui os

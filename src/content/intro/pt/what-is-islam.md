@@ -29,7 +29,8 @@ muçulmanos entendem que Deus enviou profetas a todos os povos da história, cad
 um com a mesma instrução, adorar só a Deus, e cada um falando às condições
 concretas de quem o ouvia. Adão, Noé, Abraão, Moisés, Davi e Jesus aparecem no
 Alcorão como profetas, e o muçulmano é obrigado a crer em todos eles sem colocar
-um acima do outro. Muhammad, que em português também aparece como Maomé, viveu
+um acima do outro. Muhammad, que a paz esteja com ele, e que em português
+também aparece como Maomé, viveu
 na Arábia do século VII e é entendido como o último dessa linhagem. Lida assim,
 a religião não começou no ano 610: é a mensagem que todo profeta carregou, agora
 em forma final e definitiva.
@@ -63,6 +64,6 @@ comunidades pequenas mas antigas, com mesquitas em São Paulo, no Rio de Janeiro
 em Foz do Iguaçu e em Lisboa.
 
 Tornar-se muçulmano não é um processo administrativo longo. A pessoa declara,
-com entendimento e sinceridade, que não há divindade além de Deus e que Muhammad
-é o mensageiro de Deus. Pronto, o limiar foi cruzado. As páginas seguintes
+com entendimento e sinceridade, que não há divindade além de Deus e que
+Muhammad ﷺ é o mensageiro de Deus. Pronto, o limiar foi cruzado. As páginas seguintes
 desdobram o que essa frase carrega.
