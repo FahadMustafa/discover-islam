@@ -110,11 +110,21 @@ main:focus {
   }
 }
 
+/* Outside a folio (the home page, phones) the rosette sits inline before the
+   heading text, a little smaller, with a space after it. */
+.rosette:not(.folio *)::before,
+.prose h2:not(.folio *)::before {
+  inline-size: 0.7em;
+  block-size: 0.7em;
+  margin-inline-end: 0.45em;
+}
+
 @media (max-width: 55.99rem) {
-  .rosette::before,
-  .prose h2::before {
-    display: block;
-    margin-block-end: var(--space-2xs);
+  .folio .rosette::before,
+  .folio .prose h2::before {
+    inline-size: 0.7em;
+    block-size: 0.7em;
+    margin-inline-end: 0.45em;
   }
 }
 
@@ -322,16 +332,25 @@ em {
   color: var(--muted);
 }
 
-/* --- Colophon (language home opening) ------------------------------------- */
+/* --- Hero (language home opening) ----------------------------------------- */
 
-/* The site name set large and light, the tagline beneath, and the site's one
-   gold rule. The way the first page of a manuscript opens: a title, then the
-   text, with nothing decorated but the line between them. */
-.colophon {
-  padding-block: var(--space-2xl) var(--space-xl);
+/* Title and tagline beside a band of eight-fold geometric art. The art is the
+   memorable thing on this page, so the type beside it stays plain. */
+.hero {
+  display: grid;
+  gap: var(--space-l);
+  padding-block: var(--space-l) var(--space-xl);
 }
 
-.colophon h1 {
+@media (min-width: 56rem) {
+  .hero {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    align-items: center;
+    padding-block: var(--space-xl) var(--space-2xl);
+  }
+}
+
+.hero h1 {
   max-inline-size: 14ch;
   margin-block-end: var(--space-s);
   font-size: var(--step-5);
@@ -339,8 +358,8 @@ em {
   line-height: 1.05;
 }
 
-.colophon p {
-  max-inline-size: 40ch;
+.hero__text p {
+  max-inline-size: 36ch;
   margin: 0;
   color: var(--muted);
   font-size: calc(var(--step-1) * var(--body-scale));
@@ -348,17 +367,186 @@ em {
   text-wrap: pretty;
 }
 
-.colophon::after {
-  content: '';
-  display: block;
-  inline-size: 6rem;
-  block-size: 1px;
-  margin-block-start: var(--space-l);
-  background: var(--gold);
+.hero__art {
+  position: relative;
+  aspect-ratio: 5 / 3;
+  border: 1px solid var(--gold);
+  outline: 1px solid var(--rule);
+  outline-offset: 5px;
+}
+
+.hero__pattern {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+.hero__lines {
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: 1.2;
+}
+
+.hero__inner {
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: 0.7;
+}
+
+.hero__crosses {
+  fill: var(--lapis);
+  opacity: 0.1;
+}
+
+.hero__hearts {
+  fill: var(--lapis);
+  opacity: 0.85;
 }
 
 .home-section + .home-section {
   margin-block-start: var(--space-xl);
+}
+
+.home-section > h2.rosette {
+  margin-block-end: var(--space-m);
+}
+
+/* --- Cards (intro grid) --------------------------------------------------- */
+
+/* The intro pages laid out as a grid of cards. They are numbered in the
+   margin of each card because the intro is a sequence with an explicit
+   `order`, not because cards look better numbered. */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: var(--space-m);
+  margin: 0;
+  padding-inline-start: 0;
+  list-style: none;
+  counter-reset: reading;
+}
+
+.card {
+  counter-increment: reading;
+  display: flex;
+}
+
+.card__link {
+  position: relative;
+  flex: 1;
+  padding: var(--space-m) var(--space-m) var(--space-m) var(--space-m);
+  padding-inline-start: calc(var(--space-m) + 1.75rem);
+  border: 1px solid var(--rule);
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color var(--transition);
+}
+
+.card__link::before {
+  content: counter(reading);
+  position: absolute;
+  inset-inline-start: var(--space-m);
+  inset-block-start: calc(var(--space-m) + 0.1em);
+  font-family: var(--font-heading);
+  font-size: var(--step-1);
+  font-variant-numeric: oldstyle-nums;
+  line-height: var(--heading-leading);
+  color: var(--gold);
+}
+
+.card__link:hover {
+  border-color: var(--gold);
+  color: var(--ink);
+}
+
+.card__link:hover h3 {
+  color: var(--lapis);
+}
+
+.card h3 {
+  margin-block-end: var(--space-2xs);
+  font-size: var(--step-1);
+  font-weight: 500;
+  transition: color var(--transition);
+}
+
+.card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--step--1);
+  text-wrap: pretty;
+}
+
+.card .draft-badge {
+  display: block;
+  margin-block-end: var(--space-2xs);
+}
+
+/* --- Feature (the Quran, the page most people came for) ------------------- */
+
+.feature {
+  display: grid;
+  gap: var(--space-m);
+  margin-inline: 6px;
+  padding: var(--space-l);
+  border: 1px solid var(--gold);
+  outline: 1px solid var(--rule);
+  outline-offset: 5px;
+}
+
+@media (min-width: 56rem) {
+  .feature {
+    grid-template-columns: 6rem minmax(0, 1fr);
+    align-items: center;
+    padding: var(--space-xl);
+  }
+}
+
+/* A single large rosette, the same mark the sections carry, set as the
+   feature's emblem. */
+.feature__art {
+  inline-size: 4.5rem;
+  block-size: 4.5rem;
+  background-color: var(--gold);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 1L19.1 8.5L26.6 5.4L23.5 12.9L31 16L23.5 19.1L26.6 26.6L19.1 23.5L16 31L12.9 23.5L5.4 26.6L8.5 19.1L1 16L8.5 12.9L5.4 5.4L12.9 8.5Z'/%3E%3Ccircle cx='16' cy='16' r='4' fill='black'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+}
+
+.feature h2 {
+  margin-block-end: var(--space-2xs);
+  font-size: var(--step-3);
+  font-weight: 400;
+}
+
+.feature__body > p {
+  max-inline-size: 48ch;
+  margin: 0;
+  color: var(--muted);
+  font-size: calc(var(--step-1) * var(--body-scale));
+  line-height: calc(var(--body-leading) - 0.2);
+  text-wrap: pretty;
+}
+
+.feature__cta {
+  margin-block-start: var(--space-m);
+}
+
+.feature__cta a {
+  display: inline-block;
+  padding: var(--space-2xs) var(--space-m);
+  border: 1px solid var(--lapis);
+  color: var(--lapis);
+  font-size: var(--step-0);
+  text-decoration: none;
+  transition:
+    background var(--transition),
+    color var(--transition);
+}
+
+.feature__cta a:hover {
+  background: var(--lapis);
+  color: var(--paper);
 }
 
 /* --- Prose ---------------------------------------------------------------- */
@@ -421,63 +609,6 @@ em {
   font-size: var(--step--1);
 }
 
-/* --- Reading list (intro index) ------------------------------------------- */
-
-/* Intro pages carry an explicit `order` and are written to be read through, so
-   the numbers are information rather than decoration. They live in the margin
-   like folio numbers. */
-.reading-list {
-  max-inline-size: var(--measure);
-  margin: 0;
-  padding-inline-start: 0;
-  list-style: none;
-  counter-reset: reading;
-}
-
-.reading-list > li {
-  counter-increment: reading;
-  position: relative;
-  padding-block: var(--space-s);
-}
-
-.reading-list > li + li {
-  margin-block-start: var(--space-xs);
-}
-
-.reading-list > li::before {
-  content: counter(reading);
-  display: block;
-  margin-block-end: var(--space-3xs);
-  font-family: var(--font-heading);
-  font-size: var(--step-0);
-  font-variant-numeric: oldstyle-nums;
-  color: var(--gold);
-  line-height: var(--heading-leading);
-}
-
-@media (min-width: 56rem) {
-  .reading-list > li::before {
-    position: absolute;
-    inset-inline-start: calc(-1 * var(--margin));
-    inset-block-start: calc(var(--space-s) + 0.1em);
-    margin: 0;
-    font-size: var(--step-2);
-    line-height: var(--heading-leading);
-  }
-}
-
-.reading-list h3 {
-  margin-block-end: var(--space-3xs);
-  font-size: var(--step-2);
-  font-weight: 400;
-}
-
-.reading-list p {
-  margin: 0;
-  color: var(--muted);
-  text-wrap: pretty;
-}
-
 /* --- Source lists --------------------------------------------------------- */
 
 .source-section + .source-section {
@@ -507,13 +638,11 @@ em {
 
 /* Titles in both list types are links that should read as headings first: ink
    coloured, with the underline dialled back until you point at them. */
-.reading-list h3 a,
 .source-list__title a {
   color: var(--ink);
   text-decoration-color: var(--rule);
 }
 
-.reading-list h3 a:hover,
 .source-list__title a:hover {
   color: var(--lapis);
   text-decoration-color: currentcolor;
@@ -551,31 +680,6 @@ em {
   margin-block: var(--space-2xs) 0;
   padding-inline-start: var(--space-s);
   border-inline-start: 1px solid var(--gold);
-  color: var(--muted);
-}
-
-/* --- Pointer (home page's link to the Quran page) ------------------------- */
-
-.pointer {
-  max-inline-size: var(--measure);
-}
-
-.pointer h2 {
-  font-size: var(--step-2);
-}
-
-.pointer h2 a {
-  color: var(--ink);
-  text-decoration-color: var(--rule);
-}
-
-.pointer h2 a:hover {
-  color: var(--lapis);
-  text-decoration-color: currentcolor;
-}
-
-.pointer p {
-  margin: 0;
   color: var(--muted);
 }
 
@@ -665,6 +769,31 @@ em {
 
 .chooser {
   padding-block: var(--space-2xl);
+}
+
+.colophon h1 {
+  max-inline-size: 14ch;
+  margin-block-end: var(--space-s);
+  font-size: var(--step-5);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.colophon p {
+  max-inline-size: 40ch;
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--step-1);
+  line-height: 1.45;
+}
+
+.colophon::after {
+  content: '';
+  display: block;
+  inline-size: 6rem;
+  block-size: 1px;
+  margin-block-start: var(--space-l);
+  background: var(--gold);
 }
 
 .chooser h2 {

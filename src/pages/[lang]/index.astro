@@ -24,38 +24,36 @@ const pages = await getIntroPagesFor(lang);
 
 <Base lang={lang} description={t.siteTagline} xDefault="root" jsonLd={[organizationSchema()]}>
   <div class="shell">
-    <div class="folio">
-      <Hero title={t.siteTitle} tagline={t.siteTagline} />
+    <Hero title={t.siteTitle} tagline={t.siteTagline} />
 
-      <section class="home-section">
-        <h2 class="rosette">{t.introHeading}</h2>
-        {pages.length === 0 && <p class="note measure">{t.introEmpty}</p>}
+    <section class="home-section">
+      <h2 class="rosette">{t.introHeading}</h2>
+      {pages.length === 0 && <p class="note measure">{t.introEmpty}</p>}
 
-        {
-          pages.length > 0 && (
-            <ol class="reading-list">
-              {pages.map((page) => (
-                <li>
-                  <h3>
-                    <a href={`/${lang}/intro/${parseIntroId(page.id).slug}/`}>{page.data.title}</a>
-                  </h3>
-                  {SHOW_DRAFTS && isDraft(page) && (
-                    <p>
-                      <span class="draft-badge">{t.draftBadge}</span>
-                    </p>
-                  )}
+      {
+        pages.length > 0 && (
+          <ol class="card-grid">
+            {pages.map((page) => (
+              <li class="card">
+                <a class="card__link" href={`/${lang}/intro/${parseIntroId(page.id).slug}/`}>
+                  <h3>{page.data.title}</h3>
+                  {SHOW_DRAFTS && isDraft(page) && <span class="draft-badge">{t.draftBadge}</span>}
                   <p>{page.data.description}</p>
-                </li>
-              ))}
-            </ol>
-          )
-        }
-      </section>
+                </a>
+              </li>
+            ))}
+          </ol>
+        )
+      }
+    </section>
 
-      <section class="home-section pointer">
-        <h2 class="rosette"><a href={`/${lang}/quran/`}>{t.quranHeading}</a></h2>
+    <section class="home-section feature">
+      <div class="feature__art" aria-hidden="true"></div>
+      <div class="feature__body">
+        <h2>{t.quranHeading}</h2>
         <p>{t.quranCalloutNote}</p>
-      </section>
-    </div>
+        <p class="feature__cta"><a href={`/${lang}/quran/`}>{t.navQuran}</a></p>
+      </div>
+    </section>
   </div>
 </Base>

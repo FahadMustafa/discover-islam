@@ -1,19 +1,103 @@
 ---
 /**
- * The language home's opening: the site name set large and light, one line of
- * orientation, and the site's single gold rule beneath. A manuscript's first
- * page opens the same way, with the title and then the text and nothing
- * decorated but the line between them.
+ * The language home's opening: the site name and one line of orientation,
+ * with a band of geometric art beside them.
+ *
+ * The art is the classic eight-fold pattern found on Quran frontispieces and
+ * mosque tilework: eight-point stars (khatim) whose points extend into a
+ * lattice of interlocking crosses. It is drawn here as line work in gold on
+ * paper, with the star centres filled lapis, because a frontispiece is drawn
+ * in exactly those two pigments. One SVG <pattern>, no image request.
+ *
+ * Geometry: an {8/3} star has an inner radius of cos(3pi/8)/cos(pi/4) = 0.5412
+ * of its outer radius. Star centres sit on a square grid; the gaps between
+ * four stars form the cross shapes, which are outlined by the star edges alone
+ * rather than drawn separately, so the whole tile is one path.
  */
 interface Props {
   readonly title: string;
   readonly tagline: string;
 }
 
+const TILE = 96;
+const OUTER = 34;
+const INNER = OUTER * 0.5412;
+
+const CENTRES = [
+  [TILE / 2, TILE / 2],
+  [0, 0],
+  [TILE, 0],
+  [0, TILE],
+  [TILE, TILE],
+] as const;
+
+function polygon(
+  cx: number,
+  cy: number,
+  count: number,
+  radius: (i: number) => number,
+  offset: number,
+): string {
+  const points: string[] = [];
+  for (let i = 0; i < count; i += 1) {
+    const r = radius(i);
+    const angle = ((2 * Math.PI) / count) * i + offset;
+    points.push(
+      `${(cx + r * Math.cos(angle)).toFixed(2)},${(cy + r * Math.sin(angle)).toFixed(2)}`,
+    );
+  }
+  return `M${points.join('L')}Z`;
+}
+
+/** The {8/3} star itself. */
+const star = (cx: number, cy: number) =>
+  polygon(cx, cy, 16, (i) => (i % 2 === 0 ? OUTER : INNER), -Math.PI / 2);
+
+/** The octagon inscribed in the star's inner points: the classic interlace
+    line that turns a field of stars into a lattice. */
+const inner = (cx: number, cy: number) =>
+  polygon(cx, cy, 8, () => INNER, -Math.PI / 2 + Math.PI / 8);
+
+/** A small filled octagon at the heart, the gilded centre of a frontispiece. */
+const heart = (cx: number, cy: number) => polygon(cx, cy, 8, () => INNER * 0.4, -Math.PI / 8);
+
+/** The cross between four stars, drawn as a square rotated 45 degrees with its
+    corners at the four star centres' midpoints, which the star edges then
+    interrupt: this is what makes the crosses read as tiles, not gaps. */
+const crossR = TILE / 2 - OUTER;
+const cross = (cx: number, cy: number) => polygon(cx, cy, 4, () => crossR * 1.9, 0);
+
+const stars = CENTRES.map(([cx, cy]) => star(cx, cy)).join(' ');
+const inners = CENTRES.map(([cx, cy]) => inner(cx, cy)).join(' ');
+const hearts = CENTRES.map(([cx, cy]) => heart(cx, cy)).join(' ');
+const CROSS_CENTRES = [
+  [TILE / 2, 0],
+  [0, TILE / 2],
+  [TILE, TILE / 2],
+  [TILE / 2, TILE],
+] as const;
+const crosses = CROSS_CENTRES.map(([cx, cy]) => cross(cx, cy)).join(' ');
+
 const { title, tagline } = Astro.props;
 ---
 
-<header class="colophon">
-  <h1>{title}</h1>
-  <p>{tagline}</p>
+<header class="hero">
+  <div class="hero__text">
+    <h1>{title}</h1>
+    <p>{tagline}</p>
+  </div>
+
+  <div class="hero__art" aria-hidden="true">
+    <svg class="hero__pattern" focusable="false">
+      <defs>
+        <pattern id="girih" width={TILE} height={TILE} patternUnits="userSpaceOnUse">
+          <path d={crosses} class="hero__crosses"></path>
+          <path d={stars} class="hero__lines"></path>
+          <path d={inners} class="hero__inner"></path>
+          <path d={hearts} class="hero__hearts"></path>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#girih)"></rect>
+    </svg>
+  </div>
 </header>
