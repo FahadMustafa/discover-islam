@@ -431,18 +431,15 @@ html.is-dark .theme-toggle__moon {
 }
 
 .hero__art {
-  position: relative;
-  aspect-ratio: 5 / 3;
   border: 1px solid var(--gold);
   outline: 1px solid var(--rule);
   outline-offset: 5px;
 }
 
 .hero__pattern {
-  position: absolute;
-  inset: 0;
+  display: block;
   inline-size: 100%;
-  block-size: 100%;
+  block-size: auto;
 }
 
 .hero__lines {

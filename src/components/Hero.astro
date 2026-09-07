@@ -88,7 +88,20 @@ const { title, tagline } = Astro.props;
   </div>
 
   <div class="hero__art" aria-hidden="true">
-    <svg class="hero__pattern" focusable="false">
+    {
+      /* width/height give the browser the panel's aspect ratio from the HTML
+         alone, before any stylesheet arrives, so the hero never reflows. The
+         pattern is in userSpaceOnUse units and preserveAspectRatio="none"
+         lets the rect fill whatever size CSS makes the box. */
+    }
+    <svg
+      class="hero__pattern"
+      width="500"
+      height="300"
+      viewBox="0 0 500 300"
+      preserveAspectRatio="xMidYMid slice"
+      focusable="false"
+    >
       <defs>
         <pattern id="girih" width={TILE} height={TILE} patternUnits="userSpaceOnUse">
           <path d={crosses} class="hero__crosses"></path>
