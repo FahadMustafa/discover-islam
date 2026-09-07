@@ -66,16 +66,39 @@ the bundled stylesheet link.
 
 ## Deployment
 
-Cloudflare Pages, building from `main`.
+Cloudflare Pages project `discover-islam`, from the private GitHub repo
+`FahadMustafa/discover-islam`. Live at
+[discover-islam-c7z.pages.dev](https://discover-islam-c7z.pages.dev).
 
-| Setting          | Value                                                                       |
-| ---------------- | --------------------------------------------------------------------------- |
-| Build command    | `npm run build`                                                             |
-| Output directory | `dist`                                                                      |
-| Node version     | `NODE_VERSION` environment variable, set to the version in `.nvmrc` (22.12) |
+`.github/workflows/deploy.yml` is the deploy path: every push to `main` runs
+`npm ci`, `npm run check`, `npm test`, `npm run build`, then uploads `dist` with
+`wrangler pages deploy`. The Pages project is not git-connected, so this
+workflow is the only thing that ships — a green build that never reaches
+Cloudflare means the deploy step, not Astro.
 
-Pages does not read `.nvmrc` on its own, so the two have to be kept in step by
-hand. A build that suddenly fails on syntax Astro 7 expects is usually this.
+Two repository secrets feed it:
+
+| Secret                  | Value                                                       |
+| ----------------------- | ----------------------------------------------------------- |
+| `CLOUDFLARE_ACCOUNT_ID` | `dfca004c03bb747007e31787d76bea11`                          |
+| `CLOUDFLARE_API_TOKEN`  | A **Cloudflare Pages: Edit** token, minted in the dashboard |
+
+CI installs Node from `.nvmrc`, so there is no second version to keep in step.
+
+### Analytics
+
+`PUBLIC_CF_BEACON_TOKEN` carries the Cloudflare Web Analytics beacon token. It
+is public — it is served in the HTML — so it belongs in the Pages project's
+environment variables, not its secrets. A production build without it ships no
+beacon and warns; one with a value that is not 32 hex characters fails outright,
+because a wrong token collects nothing while looking perfectly healthy. See
+`src/lib/analytics.ts` and `.env.example`.
+
+### Custom domain
+
+`discover-islam.com` and `www.discover-islam.com` are attached to the Pages
+project and the zone is on Cloudflare, but both are `pending`: each needs a
+proxied CNAME to `discover-islam-c7z.pages.dev` before the certificate issues.
 
 ## Publishing a page
 
