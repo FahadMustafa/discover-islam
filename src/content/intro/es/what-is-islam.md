@@ -30,7 +30,7 @@ nada de esto. Los musulmanes sostienen que Dios envió profetas a cada pueblo de
 la historia, todos con la misma instrucción de adorar solo a Dios, cada uno
 hablando a las condiciones concretas de la gente a la que fue enviado. Adán, Noé,
 Abraham, Moisés, David y Jesús aparecen en el Corán como profetas, y un musulmán
-debe creer en todos ellos sin poner a uno por encima de otro. Muhámmad, que
+debe creer en todos ellos sin poner a uno por encima de otro. Muhámmad, la paz sea con él, que
 vivió en Arabia en el siglo VII, es el último de esa línea. Leído así, el islam
 no empezó en el año 610: es el mensaje que llevó cada profeta, en su forma final
 y ya inalterable.

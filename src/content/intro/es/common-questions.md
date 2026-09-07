@@ -60,8 +60,8 @@ palabra.
 
 No, y las fuentes son concretas en vez de vagas. _Yihad_ significa esfuerzo, y en
 su uso más frecuente designa el esfuerzo de una persona por corregirse a sí
-misma; el sentido militar existe y está sujeto a condiciones estrictas. Muhámmad
-prohibió matar a mujeres y a niños en la guerra, romper un tratado, incurrir en
+misma; el sentido militar existe y está sujeto a condiciones estrictas. Muhámmad,
+la paz sea con él, prohibió matar a mujeres y a niños en la guerra, romper un tratado, incurrir en
 exceso y castigar con fuego. Dijo que quien mate a una persona amparada por un
 pacto con los musulmanes no olerá siquiera el Paraíso, y puso el homicidio en
 segundo lugar entre los pecados más graves. Los atentados, los secuestros y los
@@ -74,7 +74,7 @@ El Corán dice que quien obre bien, sea varón o mujer, recibe la misma recompen
 La ley islámica dio a la mujer el derecho a poseer y administrar bienes a su
 nombre, a llevar un negocio, a heredar por cuotas fijas, a iniciar el divorcio y
 a conservar su apellido. Preguntado por quién merece más la
-buena compañía de una persona, Muhámmad respondió «tu madre» tres veces antes de
+buena compañía de una persona, Muhámmad ﷺ respondió «tu madre» tres veces antes de
 decir «tu padre». La práctica varía muchísimo entre los países de mayoría
 musulmana, y bastantes cosas que se defienden como islámicas son costumbre local
 anterior a la religión o contraria a ella; el matrimonio forzado y el llamado

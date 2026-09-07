@@ -1,6 +1,6 @@
 ---
-title: El profeta Muhámmad
-description: La vida de Muhámmad, de una infancia huérfana en La Meca a la emigración a Medina, y qué lugar ocupa para los musulmanes.
+title: El profeta Muhámmad ﷺ
+description: La vida de Muhámmad ﷺ, de una infancia huérfana en La Meca a la emigración a Medina, y qué lugar ocupa para los musulmanes.
 order: 4
 sources:
   - title: '¿Quién es el Profeta Muhámmad? (IslamHouse)'
@@ -13,7 +13,7 @@ review:
   status: draft
 ---
 
-Muhámmad, a quien el español tradicional llama Mahoma, nació en La Meca hacia el
+Muhámmad, la paz sea con él, a quien el español tradicional llama Mahoma, nació en La Meca hacia el
 año 570, en el clan Hashim de los Quraish, la tribu que dirigía la ciudad. La
 Meca era plaza de comercio y sitio de peregrinación, levantada alrededor de un
 santuario antiguo llamado la Kaaba, y el poder estaba en manos de las familias de
@@ -58,7 +58,7 @@ una enfermedad corta.
 
 ## Cómo lo ven los musulmanes
 
-Los musulmanes no adoran a Muhámmad, y las fuentes insisten en ello. Era un
+Los musulmanes no adoran a Muhámmad ﷺ, y las fuentes insisten en ello. Era un
 hombre, él mismo lo dijo, y advirtió a sus seguidores que no lo elevaran como
 creía que otras comunidades habían elevado a sus profetas. Se llamaba a sí mismo
 siervo y mensajero de Dios. El cariño que le tienen es real y a veces sorprende a

@@ -38,7 +38,7 @@ sí mismo, no por lo que la gente imagine.
 
 ## Los noventa y nueve nombres
 
-Se relata que Muhámmad dijo que Dios tiene noventa y nueve nombres, uno menos que
+Se relata que Muhámmad, la paz sea con él, dijo que Dios tiene noventa y nueve nombres, uno menos que
 cien, y que quien los aprende entra en el Paraíso. Aprender, aquí, va más allá de
 memorizar una lista: significa entender qué describe cada nombre e invocar a Dios
 por el que corresponde al momento. Ar-Rahmán, el Más Misericordioso. Al-Gafur, el

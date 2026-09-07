@@ -34,12 +34,12 @@ de ninguna clase. No se les reza.
 misma instrucción: adorar solo a Dios. El Corán nombra a muchos, y la lista le
 sonará a cualquier lector judío o cristiano: Adán, Noé, Abraham, Moisés, David,
 Salomón, Juan el Bautista, Jesús. A los musulmanes se les manda creer en todos
-ellos sin enfrentar a unos con otros. Muhámmad cierra la línea, y no se espera
+ellos sin enfrentar a unos con otros. Muhámmad, la paz sea con él, cierra la línea, y no se espera
 ningún profeta después de él.
 
 **Los libros revelados.** Con los profetas vino la escritura. Los musulmanes
 nombran las hojas de Abraham, la Torá dada a Moisés, los Salmos dados a David, el
-Evangelio dado a Jesús y el Corán dado a Muhámmad. Todos, tal como lo entienden,
+Evangelio dado a Jesús y el Corán dado a Muhámmad ﷺ. Todos, tal como lo entienden,
 salieron de la misma fuente con el mismo mensaje. Sostienen que los textos
 anteriores no se conservaron en su forma original a lo largo de los siglos y que
 el Corán sí, y de ahí que para ellos sea el que tiene la última autoridad.

@@ -14,7 +14,7 @@ review:
 ---
 
 Los musulmanes creen que el Corán es la palabra de Dios, entregada literalmente
-en árabe a Muhámmad por medio del ángel Gabriel a lo largo de unos veintitrés
+en árabe a Muhámmad, la paz sea con él, por medio del ángel Gabriel a lo largo de unos veintitrés
 años, y que es la última escritura que se enviará. La palabra _qurán_ significa
 recitación, y la pista sirve: es un libro que se oyó antes de escribirse, y los
 musulmanes lo siguen aprendiendo de oído.
@@ -33,12 +33,12 @@ conviene saberlo de antemano.
 
 Los musulmanes sostienen que Dios se comprometió a preservar este texto, y
 señalan dos cadenas paralelas para explicar cómo funcionó eso en la práctica. Una
-es la memoria. Los compañeros de Muhámmad aprendían los pasajes de corrido según
+es la memoria. Los compañeros de Muhámmad ﷺ aprendían los pasajes de corrido según
 se iban revelando, y la costumbre no se interrumpió nunca: todavía hoy hay gente
 que memoriza el texto entero, con un linaje de maestros detrás. La otra es la
 escritura. Los escribas anotaban la revelación según llegaba, en lo que hubiera a
 mano, piedra plana, corteza, hueso y cuero incluidos, bajo la supervisión del
-propio Muhámmad. En una generación el material se reunió en una copia estándar
+propio Muhámmad ﷺ. En una generación el material se reunió en una copia estándar
 bajo el tercer califa, Uzmán ibn Affán, y de ahí salieron copias hacia todo el
 mundo musulmán. Dos manuscritos muy tempranos conservados en Turquía y en
 Uzbekistán se asocian tradicionalmente con aquel proyecto.
@@ -50,7 +50,7 @@ parte de la historia literaria árabe. Reta a quien dude de su origen a producir
 algo parecido, y estrecha el reto por etapas: el libro entero, luego diez
 capítulos, luego un solo capítulo, y el capítulo más corto son tres líneas
 breves. La Meca del siglo VII valoraba la poesía por encima de casi todo y tenía
-motivos de sobra para desacreditar a Muhámmad; los autores musulmanes argumentan
+motivos de sobra para desacreditar a Muhámmad ﷺ; los autores musulmanes argumentan
 que el fracaso de sus adversarios ante una exigencia tan pequeña es en sí una
 prueba. Que eso convenza o no es cosa de cada lector. Lo que nadie discute es el
 efecto que el sonido del texto produce en quien habla árabe, crea o no crea.
