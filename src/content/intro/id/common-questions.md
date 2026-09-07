@@ -59,7 +59,7 @@ seorang Muslim ketika memakai kata tersebut.
 
 ## Apakah Islam membolehkan kekerasan terhadap warga sipil?
 
-Tidak, dan sumber-sumbernya rinci, bukan samar. Nabi Muhammad melarang
+Tidak, dan sumber-sumbernya rinci, bukan samar. Nabi Muhammad shallallahu 'alaihi wasallam melarang
 pembunuhan perempuan dan anak dalam perang, melarang pengkhianatan perjanjian,
 melarang tindakan melampaui batas, dan melarang hukuman dengan api. Beliau
 menyatakan bahwa siapa yang membunuh orang yang terikat perjanjian damai dengan
@@ -75,7 +75,7 @@ perempuan, menerima balasan yang sama. Hukum Islam memberi perempuan hak
 memiliki dan mengelola harta atas namanya sendiri, berusaha, bekerja, mewaris
 dengan bagian yang ditentukan, mengajukan gugat cerai, dan tetap memakai nama
 keluarganya. Ketika ditanya siapa yang paling berhak atas perlakuan baik
-seseorang, Nabi Muhammad menjawab "ibumu" tiga kali sebelum menyebut "ayahmu".
+seseorang, Nabi Muhammad ﷺ menjawab "ibumu" tiga kali sebelum menyebut "ayahmu".
 Praktiknya di negeri-negeri berpenduduk Muslim sangat beragam, dan banyak hal
 yang dibela sebagai ajaran Islam sebenarnya adat setempat yang lebih tua atau
 justru bertentangan dengannya; kawin paksa adalah contoh yang biasa disebut, dan

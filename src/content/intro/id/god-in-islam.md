@@ -39,7 +39,7 @@ yang dibayangkan orang tentang-Nya.
 
 ## Sembilan puluh sembilan nama
 
-Nabi Muhammad diriwayatkan bersabda bahwa Allah memiliki sembilan puluh sembilan
+Nabi Muhammad shallallahu 'alaihi wasallam diriwayatkan bersabda bahwa Allah memiliki sembilan puluh sembilan
 nama, kurang satu dari seratus, dan bahwa siapa yang menghafalnya masuk surga.
 Menghafal di sini lebih dari sekadar merekam daftar. Maksudnya memahami apa yang
 digambarkan setiap nama, lalu memanggil Allah dengan nama yang sesuai keadaan.

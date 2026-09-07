@@ -32,7 +32,7 @@ bangsa sepanjang sejarah, masing-masing membawa perintah yang sama, yaitu
 menyembah Tuhan semata, dan masing-masing berbicara kepada keadaan kaumnya
 sendiri. Adam, Nuh, Ibrahim, Musa, Daud, dan Isa semuanya muncul dalam
 Al-Qur'an sebagai nabi, dan seorang Muslim wajib beriman kepada mereka semua
-tanpa mengunggulkan yang satu atas yang lain. Muhammad, yang hidup di Arab pada
+tanpa mengunggulkan yang satu atas yang lain. Muhammad shallallahu 'alaihi wasallam, yang hidup di Arab pada
 abad ketujuh, dipahami sebagai yang terakhir dalam barisan itu. Dengan cara
 pandang ini, Islam tidak dimulai pada tahun 610. Ia adalah pesan yang dibawa
 setiap nabi, yang kini diberi bentuk terakhirnya.

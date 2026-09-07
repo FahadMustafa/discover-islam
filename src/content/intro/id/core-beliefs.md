@@ -37,13 +37,13 @@ dan tidak punya bagian ketuhanan apa pun. Mereka tidak boleh dimintai doa.
 yang sama: sembahlah Allah semata. Al-Qur'an menyebut banyak nama, dan daftarnya
 akan terasa akrab bagi pembaca Yahudi dan Kristen: Adam, Nuh, Ibrahim, Musa,
 Daud, Sulaiman, Yahya, dan Isa. Umat Muslim diperintahkan beriman kepada mereka
-semua tanpa mempertentangkan yang satu dengan yang lain. Muhammad menutup
+semua tanpa mempertentangkan yang satu dengan yang lain. Muhammad shallallahu 'alaihi wasallam menutup
 barisan itu, dan umat Muslim tidak menantikan nabi sesudahnya.
 
 **Kitab-kitab yang diturunkan.** Bersama para nabi datang kitab suci. Umat
 Muslim menyebut suhuf Ibrahim, Taurat yang diberikan kepada Musa, Zabur yang
 diberikan kepada Daud, Injil yang diberikan kepada Isa, dan Al-Qur'an yang
-diberikan kepada Muhammad. Semuanya, dalam pemahaman Muslim, berasal dari sumber
+diberikan kepada Muhammad ﷺ. Semuanya, dalam pemahaman Muslim, berasal dari sumber
 yang sama dengan pesan yang sama. Umat Muslim berpendapat teks-teks terdahulu
 tidak terpelihara dalam bentuk aslinya sepanjang abad, sedangkan Al-Qur'an
 terpelihara, dan itulah sebabnya Al-Qur'an memegang otoritas terakhir bagi

@@ -1,6 +1,6 @@
 ---
-title: Nabi Muhammad
-description: Riwayat hidup Muhammad, dari masa kecil sebagai anak yatim di Mekah sampai hijrah ke Madinah, dan bagaimana umat Muslim memandangnya.
+title: Nabi Muhammad ﷺ
+description: Riwayat hidup Muhammad ﷺ, dari masa kecil sebagai anak yatim di Mekah sampai hijrah ke Madinah, dan bagaimana umat Muslim memandangnya.
 order: 4
 sources:
   - title: 'Ringkasan Sirah Nabi Muhammad (IslamHouse)'
@@ -11,7 +11,7 @@ review:
   status: draft
 ---
 
-Muhammad lahir di Mekah sekitar tahun 570, dari Bani Hasyim, bagian dari suku
+Muhammad shallallahu 'alaihi wasallam lahir di Mekah sekitar tahun 570, dari Bani Hasyim, bagian dari suku
 Quraisy yang menguasai kota itu. Mekah adalah kota dagang sekaligus tempat
 ziarah, dibangun mengelilingi sebuah bangunan suci kuno bernama Kakbah, dan
 kekuasaan ada di tangan keluarga-keluarga saudagar. Ayahnya meninggal sebelum ia
@@ -59,7 +59,7 @@ yang singkat.
 
 ## Bagaimana umat Muslim memandangnya
 
-Umat Muslim tidak menyembah Muhammad, dan sumber-sumbernya sangat tegas soal
+Umat Muslim tidak menyembah Muhammad ﷺ, dan sumber-sumbernya sangat tegas soal
 itu. Ia manusia, ia sendiri mengatakannya, dan ia melarang pengikutnya
 mengangkatnya secara berlebihan sebagaimana ia yakini pernah dilakukan umat
 terdahulu terhadap nabi mereka. Ia menyebut dirinya hamba dan utusan Allah.

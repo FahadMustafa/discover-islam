@@ -14,7 +14,7 @@ review:
 ---
 
 Umat Muslim meyakini Al-Qur'an adalah firman Allah, diberikan kata demi kata
-dalam bahasa Arab kepada Nabi Muhammad melalui malaikat Jibril selama kurang
+dalam bahasa Arab kepada Nabi Muhammad shallallahu 'alaihi wasallam melalui malaikat Jibril selama kurang
 lebih dua puluh tiga tahun, dan bahwa ia adalah kitab suci terakhir yang
 diturunkan. Kata _qur'an_ sendiri berarti bacaan, dan itu petunjuk yang berguna:
 kitab ini didengar sebelum ditulis, dan sampai sekarang umat Muslim masih
@@ -53,7 +53,7 @@ itu membentuk banyak hal dalam sejarah sastra Arab. Ia menantang siapa pun yang
 meragukan asalnya untuk membuat yang serupa, lalu mempersempit tantangan itu
 bertahap: seluruh kitab, kemudian sepuluh surah, kemudian satu surah saja,
 padahal surah terpendek hanya tiga baris pendek. Mekah abad ketujuh menghargai
-puisi di atas hampir segalanya dan punya alasan kuat untuk menjatuhkan Muhammad.
+puisi di atas hampir segalanya dan punya alasan kuat untuk menjatuhkan Muhammad ﷺ.
 Penulis Muslim berargumen bahwa kegagalan lawan-lawannya memenuhi permintaan
 sekecil itu adalah bukti tersendiri. Apakah Anda menganggapnya meyakinkan, itu
 urusan Anda. Yang tidak diperdebatkan adalah efek bunyi teks itu pada penutur
