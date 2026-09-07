@@ -31,12 +31,12 @@ kind. They are not to be prayed to.
 same instruction: worship God alone. The Quran names many of them, and the list
 will look familiar to Jewish and Christian readers: Adam, Noah, Abraham, Moses,
 David, Solomon, John the Baptist, Jesus. Muslims are told to believe in all of
-them without setting one against another. Muhammad closes the line, and Muslims
+them without setting one against another. Muhammad, peace be upon him, closes the line, and Muslims
 expect no prophet after him.
 
 **Revealed books.** Along with the prophets came scripture. Muslims name the
 scrolls of Abraham, the Torah given to Moses, the Psalms given to David, the
-Gospel given to Jesus, and the Quran given to Muhammad. All of them, in Muslim
+Gospel given to Jesus, and the Quran given to Muhammad ﷺ. All of them, in Muslim
 understanding, came from the same source with the same message. Muslims hold
 that the earlier texts were not preserved in their original form over the
 centuries, and that the Quran was, which is why it carries the final authority

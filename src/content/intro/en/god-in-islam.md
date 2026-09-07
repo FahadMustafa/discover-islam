@@ -37,7 +37,7 @@ imagine about Him.
 
 ## The ninety-nine names
 
-Muhammad is reported to have said that God has ninety-nine names, one short of a
+Muhammad, peace be upon him, is reported to have said that God has ninety-nine names, one short of a
 hundred, and that whoever learns them enters Paradise. Learning here means more
 than memorising a list. It means understanding what each name describes and
 calling on God by the name that fits the moment. Ar-Rahman, the Most Merciful.

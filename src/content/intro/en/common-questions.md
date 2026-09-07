@@ -57,8 +57,8 @@ a large subject, and not what a Muslim is thinking about when they use the word.
 
 ## Does Islam permit violence against civilians?
 
-No, and the sources are specific rather than vague about it. Muhammad forbade
-the killing of women and children in war, forbade breaking a treaty, forbade
+No, and the sources are specific rather than vague about it. Muhammad, peace be
+upon him, forbade the killing of women and children in war, forbade breaking a treaty, forbade
 excess, and forbade punishment by fire. He said that anyone who kills a person
 under a treaty with Muslims will not so much as catch the scent of Paradise, and
 he ranked murder second among the gravest sins. Bombings, hostage-taking and
@@ -71,7 +71,7 @@ The Quran says that whoever does right, male or female, receives the same
 reward. Islamic law gave women the right to own and control wealth in their own
 names, to run a business, to earn, to inherit by fixed shares, to initiate a
 divorce and to keep their own family name. Asked who most deserves a person's
-good company, Muhammad answered "your mother" three times before he said "your
+good company, Muhammad ﷺ answered "your mother" three times before he said "your
 father". Practice across Muslim-majority countries varies enormously, and things
 regularly defended as Islamic are local custom that predates or contradicts it;
 forced marriage and honour killing are the usual examples, and the sources here

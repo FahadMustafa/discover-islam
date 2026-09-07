@@ -29,7 +29,7 @@ Muslims hold that God has sent prophets to every people in history, each
 carrying the same instruction to worship God alone, each speaking to the
 particular conditions of the people he was sent to. Adam, Noah, Abraham, Moses,
 David and Jesus all appear in the Quran as prophets, and a Muslim is required to
-believe in all of them without setting one above another. Muhammad, who lived in
+believe in all of them without setting one above another. Muhammad, peace be upon him, who lived in
 Arabia in the seventh century, is understood as the last in that line. On this
 reading Islam did not begin in the year 610; it is the message every prophet
 carried, given its final and unchanging form.

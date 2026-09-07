@@ -14,7 +14,7 @@ review:
 ---
 
 Muslims believe the Quran is the speech of God, given word for word in Arabic to
-Muhammad through the angel Gabriel over roughly twenty-three years, and that it
+Muhammad, peace be upon him, through the angel Gabriel over roughly twenty-three years, and that it
 is the last scripture that will be sent. The word _quran_ means recitation,
 which is a useful clue: this is a book that was heard before it was written, and
 Muslims still learn it by ear.
@@ -33,11 +33,11 @@ and that is worth knowing in advance.
 
 Muslims hold that God undertook to preserve this text, and they point to two
 parallel chains for how that worked in practice. One is memory. Companions of
-Muhammad committed passages to heart as they were revealed, and the practice
+Muhammad ﷺ committed passages to heart as they were revealed, and the practice
 never stopped; people today still memorise the whole text, with an unbroken
 teaching lineage behind them. The other is writing. Scribes recorded revelation
 as it came, on whatever was to hand, including flat stone, bark, bone and hide,
-under Muhammad's own supervision. Within a generation the material was gathered
+under Muhammad's ﷺ own supervision. Within a generation the material was gathered
 into a single standard copy under the third caliph, Uthman ibn Affan, and copies
 were sent out across the Muslim world. Two very early manuscripts held in Turkey
 and Uzbekistan are traditionally identified with that project.
@@ -49,7 +49,7 @@ of Arabic literary history. It challenges anyone who doubts its origin to
 produce something like it, and it narrows the challenge in stages: the whole
 book, then ten chapters, then a single chapter, and the shortest chapter is
 three short lines. Seventh-century Mecca prized poetry above almost everything
-and had strong reasons to discredit Muhammad, and Muslim writers argue that the
+and had strong reasons to discredit Muhammad ﷺ, and Muslim writers argue that the
 failure of his opponents to meet so small a demand is itself evidence. Whether
 you find that persuasive is your own business. What is not in dispute is the
 effect the sound of the text has on Arabic speakers, believing or not.

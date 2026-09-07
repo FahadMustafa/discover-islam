@@ -1,6 +1,6 @@
 ---
-title: The Prophet Muhammad
-description: The life of Muhammad, from an orphaned childhood in Mecca to the migration to Medina, and how Muslims regard him.
+title: The Prophet Muhammad ﷺ
+description: The life of Muhammad ﷺ, from an orphaned childhood in Mecca to the migration to Medina, and how Muslims regard him.
 order: 4
 sources:
   - title: 'A Brief History of Islam (IslamHouse)'
@@ -11,7 +11,7 @@ review:
   status: draft
 ---
 
-Muhammad was born in Mecca around the year 570, into the Hashim clan of Quraysh,
+Muhammad, peace be upon him, was born in Mecca around the year 570, into the Hashim clan of Quraysh,
 the tribe that ran the city. Mecca was a trading town and a pilgrimage site,
 built around an ancient shrine called the Kaaba, and its merchant families held
 the power. His father died before he was born and his mother when he was six, so
@@ -55,7 +55,7 @@ illness.
 
 ## How Muslims see him
 
-Muslims do not worship Muhammad, and the sources are emphatic about it. He was a
+Muslims do not worship Muhammad ﷺ, and the sources are emphatic about it. He was a
 man, he said so, and he warned his followers not to elevate him the way he
 believed earlier communities had elevated their prophets. He called himself the
 slave and messenger of God. The affection Muslims hold for him is real and can
