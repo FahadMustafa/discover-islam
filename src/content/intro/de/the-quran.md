@@ -13,8 +13,9 @@ review:
   status: draft
 ---
 
-Muslime glauben, dass der Koran die Rede Gottes ist, Muhammad Wort für Wort auf
-Arabisch übermittelt durch den Engel Gabriel, über einen Zeitraum von etwa
+Muslime glauben, dass der Koran die Rede Gottes ist, Muhammad, Friede sei mit
+ihm, Wort für Wort auf Arabisch übermittelt durch den Engel Gabriel, über einen
+Zeitraum von etwa
 dreiundzwanzig Jahren, und dass es die letzte Schrift ist, die gesandt wird. Das
 arabische Wort _qurʾān_ bedeutet Rezitation, und das ist ein nützlicher Hinweis:
 Dieses Buch wurde gehört, bevor es geschrieben wurde, und Muslime lernen es bis
@@ -34,12 +35,13 @@ Lektüre meist verwirrend, und das ist gut zu wissen, bevor man anfängt.
 
 Muslime halten daran fest, dass Gott die Bewahrung dieses Textes selbst
 übernommen hat, und verweisen darauf, dass das praktisch über zwei parallele
-Wege lief. Der eine ist das Gedächtnis. Die Gefährten Muhammads lernten Passagen
+Wege lief. Der eine ist das Gedächtnis. Die Gefährten Muhammads ﷺ lernten
+Passagen
 auswendig, sobald sie offenbart wurden, und diese Praxis hat nie aufgehört: Auch
 heute lernen Menschen den ganzen Text auswendig, mit einer ungebrochenen
 Lehrkette hinter sich. Der zweite Weg ist die Schrift. Schreiber hielten die
 Offenbarung fest, sobald sie kam, auf allem, was zur Hand war, auf flachen
-Steinen, Rinde, Knochen und Haut, unter Muhammads eigener Aufsicht. Innerhalb
+Steinen, Rinde, Knochen und Haut, unter Muhammads ﷺ eigener Aufsicht. Innerhalb
 einer Generation wurde das Material unter dem dritten Kalifen Uthman ibn Affan zu
 einer einheitlichen Fassung zusammengeführt, und Abschriften gingen in die
 muslimische Welt hinaus. Zwei sehr frühe Handschriften in der Türkei und in
@@ -53,7 +55,8 @@ Herkunft zweifelt, auf, etwas Vergleichbares hervorzubringen, und er verkleinert
 die Aufgabe in Schritten: das ganze Buch, dann zehn Kapitel, dann ein einziges
 Kapitel, und das kürzeste Kapitel besteht aus drei kurzen Zeilen. Im Mekka des
 siebten Jahrhunderts stand Dichtung höher als fast alles andere, und man hatte
-gute Gründe, Muhammad zu widerlegen. Muslimische Autoren argumentieren, dass das
+gute Gründe, Muhammad ﷺ zu widerlegen. Muslimische Autoren argumentieren, dass
+das
 Ausbleiben einer Antwort auf so eine kleine Forderung selbst ein Beleg sei. Ob
 Sie das überzeugt, ist Ihre Sache. Unstrittig ist die Wirkung, die der Klang des
 Textes auf arabische Ohren hat, gläubige und andere.

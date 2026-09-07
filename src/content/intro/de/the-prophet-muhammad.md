@@ -1,6 +1,6 @@
 ---
-title: Der Prophet Muhammad
-description: Das Leben Muhammads, von der Kindheit als Waise in Mekka bis zur Auswanderung nach Medina, und wie Muslime ihn sehen.
+title: Der Prophet Muhammad ﷺ
+description: Das Leben Muhammads ﷺ, von der Kindheit als Waise in Mekka bis zur Auswanderung nach Medina, und wie Muslime ihn sehen.
 order: 4
 sources:
   - title: 'Wer ist der Prophet Muhammad? (IslamHouse)'
@@ -13,7 +13,8 @@ review:
   status: draft
 ---
 
-Muhammad wurde um das Jahr 570 in Mekka geboren, in den Klan Haschim des Stammes
+Muhammad, Friede sei mit ihm, wurde um das Jahr 570 in Mekka geboren, in den
+Klan Haschim des Stammes
 Quraisch, der die Stadt beherrschte. Mekka war eine Handelsstadt und ein
 Pilgerort, gebaut um ein altes Heiligtum namens Kaaba, und die Kaufmannsfamilien
 hatten die Macht in der Hand. Sein Vater starb vor seiner Geburt, seine Mutter,
@@ -61,7 +62,8 @@ nach kurzer Krankheit.
 
 ## Wie Muslime ihn sehen
 
-Muslime beten Muhammad nicht an, und die Quellen sind darin sehr deutlich. Er war
+Muslime beten Muhammad ﷺ nicht an, und die Quellen sind darin sehr deutlich. Er
+war
 ein Mensch, er sagte das selbst, und er warnte seine Anhänger davor, ihn so zu
 erhöhen, wie nach seiner Auffassung frühere Gemeinschaften ihre Propheten erhöht
 hatten. Er nannte sich Diener und Gesandter Gottes. Die Zuneigung, die Muslime für

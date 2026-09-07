@@ -36,12 +36,14 @@ Willen und keinen Anteil an Göttlichkeit. Man betet nicht zu ihnen.
 derselben Anweisung: Dient Gott allein. Der Koran nennt viele von ihnen, und die
 Reihe wird jüdischen und christlichen Lesern bekannt vorkommen: Adam, Noah,
 Abraham, Mose, David, Salomo, Johannes der Täufer, Jesus. Muslime sollen an alle
-glauben, ohne einen gegen den anderen zu stellen. Muhammad schließt die Reihe ab,
+glauben, ohne einen gegen den anderen zu stellen. Muhammad, Friede sei mit ihm,
+schließt die Reihe ab,
 und Muslime erwarten nach ihm keinen Propheten mehr.
 
 **Die offenbarten Schriften.** Mit den Propheten kam Schrift. Muslime nennen die
 Blätter Abrahams, die Tora, die Mose gegeben wurde, die Psalmen Davids, das
-Evangelium, das Jesus gegeben wurde, und den Koran, der Muhammad gegeben wurde.
+Evangelium, das Jesus gegeben wurde, und den Koran, der Muhammad ﷺ gegeben
+wurde.
 Alle stammen nach muslimischem Verständnis aus derselben Quelle und trugen
 dieselbe Botschaft. Muslime gehen davon aus, dass die früheren Texte über die
 Jahrhunderte nicht in ihrer ursprünglichen Form erhalten blieben und der Koran

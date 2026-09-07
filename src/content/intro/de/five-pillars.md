@@ -22,7 +22,8 @@ des Grundes, warum Muslime aus einander völlig fremden Kulturen die Praxis der
 anderen auf den ersten Blick erkennen.
 
 **Das Bekenntnis, _Schahada_.** Zu sagen, und es zu meinen, dass nichts der
-Anbetung wert ist außer Gott und dass Muhammad der Gesandte Gottes ist. Einmal
+Anbetung wert ist außer Gott und dass Muhammad, Friede sei mit ihm, der
+Gesandte Gottes ist. Einmal
 mit Verständnis gesprochen macht es einen Menschen zum Muslim. Es ist außerdem
 eine tägliche Gewohnheit, beim Aufwachen, vor dem Schlafen und in jedem Gebet.
 Das arabische Wort bedeutet Zeugnis ablegen, was mehr nach abgegebener Aussage

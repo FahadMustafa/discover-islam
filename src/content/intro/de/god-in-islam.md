@@ -40,7 +40,8 @@ das, was Menschen sich über Ihn ausdenken.
 
 ## Die neunundneunzig Namen
 
-Von Muhammad wird berichtet, Gott habe neunundneunzig Namen, einen weniger als
+Von Muhammad, Friede sei mit ihm, wird berichtet, Gott habe neunundneunzig
+Namen, einen weniger als
 hundert, und wer sie lernt, komme ins Paradies. Lernen heißt hier mehr als eine
 Liste auswendig zu können. Es heißt, zu verstehen, was jeder Name beschreibt, und
 Gott mit dem Namen anzurufen, der zur Lage passt. Ar-Rahman, der Erbarmer.

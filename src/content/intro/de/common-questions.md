@@ -60,7 +60,8 @@ eines großen Themas, nicht das, woran ein Muslim denkt, wenn er das Wort benutz
 
 ## Erlaubt der Islam Gewalt gegen Zivilisten?
 
-Nein, und die Quellen sind darin konkret. Muhammad verbot das Töten von Frauen
+Nein, und die Quellen sind darin konkret. Muhammad, Friede sei mit ihm, verbot
+das Töten von Frauen
 und Kindern im Krieg, den Bruch eines Vertrags, das Übermaß und die Bestrafung
 durch Feuer. Er sagte, wer einen Menschen tötet, der unter einem Vertrag mit
 Muslimen steht, werde nicht einmal den Duft des Paradieses riechen, und er zählte
@@ -77,7 +78,8 @@ erhält. Das islamische Recht gab Frauen das Recht, Vermögen im eigenen Namen z
 besitzen und darüber zu verfügen, ein Geschäft zu führen, zu verdienen, nach
 festen Anteilen zu erben, eine Scheidung einzuleiten und den eigenen Familiennamen
 zu behalten. Auf die Frage, wem die gute Gesellschaft eines Menschen am meisten
-zusteht, antwortete Muhammad dreimal „deine Mutter“, bevor er „dein Vater“ sagte.
+zusteht, antwortete Muhammad ﷺ dreimal „deine Mutter“, bevor er „dein Vater“
+sagte.
 Die Praxis in mehrheitlich muslimischen Ländern schwankt enorm, und manches, was
 als islamisch verteidigt wird, ist lokaler Brauch, der älter ist als der Islam
 oder ihm widerspricht; Zwangsheirat und sogenannter Ehrenmord sind die üblichen

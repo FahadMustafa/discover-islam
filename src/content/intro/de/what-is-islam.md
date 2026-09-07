@@ -33,7 +33,8 @@ geschickt hat, jeder mit derselben Anweisung, allein Gott zu dienen, und jeder
 zugeschnitten auf die Lage der Menschen, zu denen er kam. Adam, Noah, Abraham,
 Mose, David und Jesus kommen im Koran als Propheten vor, und ein Muslim ist
 verpflichtet, an alle zu glauben, ohne einen über den anderen zu stellen.
-Muhammad, der im siebten Jahrhundert auf der Arabischen Halbinsel lebte, gilt als
+Muhammad, Friede sei mit ihm, der im siebten Jahrhundert auf der Arabischen
+Halbinsel lebte, gilt als
 der Letzte in dieser Reihe. So gelesen beginnt der Islam nicht im Jahr 610. Er
 ist die Botschaft, die jeder Prophet trug, in ihrer letzten und unveränderlichen
 Form.
@@ -72,5 +73,5 @@ Religion an.
 
 Muslim zu werden ist kein langer Verwaltungsvorgang. Ein Mensch sagt, mit
 Verständnis und aufrichtig, dass es keinen Gott gibt außer Gott und dass
-Muhammad der Gesandte Gottes ist. Damit ist die Schwelle überschritten. Die
+Muhammad ﷺ der Gesandte Gottes ist. Damit ist die Schwelle überschritten. Die
 folgenden Seiten packen aus, was dieser Satz alles mitbringt.
