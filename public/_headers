@@ -1,0 +1,12 @@
+# Cloudflare Pages headers. Astro fingerprints everything under /_astro with a
+# content hash, and the salawat font is versioned by hand, so both can be
+# cached for a year and served from the edge on the second visit.
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
