@@ -43,4 +43,7 @@ export const fr = {
   showLicense: 'Conditions de la licence',
   quranCalloutNote: 'Toutes les traductions vers lesquelles nous renvoyons, et qui les a publiées.',
   sourcesIntroHeading: 'Cité dans les pages d’introduction',
+  artworkHeading: 'Illustrations',
+  artworkQuranNote:
+    'Marque du Coran par Viiticus, depuis Wikimedia Commons, redessinée en une seule couleur.',
 } satisfies typeof en;

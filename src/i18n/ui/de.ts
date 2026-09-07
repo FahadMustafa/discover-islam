@@ -42,4 +42,6 @@ export const de = {
   showLicense: 'Lizenzbedingungen',
   quranCalloutNote: 'Jede Übersetzung, die wir verlinken, und wer sie herausgegeben hat.',
   sourcesIntroHeading: 'Auf den Einführungsseiten zitiert',
+  artworkHeading: 'Illustrationen',
+  artworkQuranNote: 'Koran-Zeichen von Viiticus, aus Wikimedia Commons, einfarbig neu gezeichnet.',
 } satisfies typeof en;

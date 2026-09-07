@@ -43,4 +43,7 @@ export const id = {
   showLicense: 'Ketentuan lisensi',
   quranCalloutNote: 'Setiap terjemahan yang kami tautkan, dan siapa penerbitnya.',
   sourcesIntroHeading: 'Dikutip pada halaman pengantar',
+  artworkHeading: 'Ilustrasi',
+  artworkQuranNote:
+    'Tanda Al-Qur’an oleh Viiticus, dari Wikimedia Commons, digambar ulang dalam satu warna.',
 } satisfies typeof en;

@@ -42,4 +42,6 @@ export const ar = {
   showLicense: 'شروط الترخيص',
   quranCalloutNote: 'كل ترجمة نضع رابطها، ومن نشرها.',
   sourcesIntroHeading: 'مذكورة في صفحات المقدمة',
+  artworkHeading: 'الأعمال الفنية',
+  artworkQuranNote: 'رمز المصحف من تصميم Viiticus على ويكيميديا كومنز، أُعيد رسمه بلون واحد.',
 } satisfies typeof en;

@@ -6,6 +6,7 @@
 import type { GetStaticPaths } from 'astro';
 
 import Hero from '../../components/Hero.astro';
+import QuranMark from '../../components/QuranMark.astro';
 import Base from '../../layouts/Base.astro';
 import { LANGUAGES, toLangCode } from '../../i18n/languages.ts';
 import { useTranslations } from '../../i18n/ui/index.ts';
@@ -48,7 +49,7 @@ const pages = await getIntroPagesFor(lang);
     </section>
 
     <section class="home-section feature">
-      <div class="feature__art" aria-hidden="true"></div>
+      <QuranMark class="feature__art" />
       <div class="feature__body">
         <h2>{t.quranHeading}</h2>
         <p>{t.quranCalloutNote}</p>

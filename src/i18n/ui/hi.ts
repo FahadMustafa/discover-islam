@@ -42,4 +42,7 @@ export const hi = {
   showLicense: 'लाइसेंस की शर्तें',
   quranCalloutNote: 'हर वह अनुवाद जिससे हम जोड़ते हैं, और उसका प्रकाशक कौन है।',
   sourcesIntroHeading: 'परिचय के पन्नों पर उद्धृत',
+  artworkHeading: 'चित्र',
+  artworkQuranNote:
+    'क़ुरआन चिह्न Viiticus द्वारा, विकिमीडिया कॉमन्स से, एक रंग में फिर से बनाया गया।',
 } satisfies typeof en;

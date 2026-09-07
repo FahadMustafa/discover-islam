@@ -42,4 +42,6 @@ export const ru = {
   showLicense: 'Условия лицензии',
   quranCalloutNote: 'Каждый перевод, на который мы ссылаемся, и кто его издал.',
   sourcesIntroHeading: 'Цитируется на страницах введения',
+  artworkHeading: 'Иллюстрации',
+  artworkQuranNote: 'Знак Корана работы Viiticus с Викисклада, перерисован в один цвет.',
 } satisfies typeof en;

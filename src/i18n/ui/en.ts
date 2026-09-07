@@ -41,4 +41,7 @@ export const en = {
   showLicense: 'Licence terms',
   quranCalloutNote: 'Every translation we link to, and who published it.',
   sourcesIntroHeading: 'Cited on the introduction pages',
+  artworkHeading: 'Artwork',
+  artworkQuranNote:
+    'Quran mark by Viiticus, from Wikimedia Commons, restyled as a single-colour drawing.',
 };

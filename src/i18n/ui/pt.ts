@@ -42,4 +42,7 @@ export const pt = {
   showLicense: 'Termos da licença',
   quranCalloutNote: 'Todas as traduções que indicamos, e quem as publicou.',
   sourcesIntroHeading: 'Citado nas páginas de introdução',
+  artworkHeading: 'Ilustrações',
+  artworkQuranNote:
+    'Marca do Alcorão por Viiticus, do Wikimedia Commons, redesenhada em uma só cor.',
 } satisfies typeof en;

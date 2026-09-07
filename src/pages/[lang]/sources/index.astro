@@ -62,5 +62,19 @@ for (const page of pages) {
         <SourceList lang={lang} heading={t.sourcesIntroHeading} items={[...citations.values()]} />
       )
     }
+
+    <SourceList
+      lang={lang}
+      heading={t.artworkHeading}
+      items={[
+        {
+          title: 'Quran.svg (Wikimedia Commons)',
+          url: 'https://commons.wikimedia.org/wiki/File:Quran.svg',
+          note: { text: t.artworkQuranNote, lang },
+          license:
+            'Viiticus, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons. Modified: recoloured to a single fill and simplified.',
+        },
+      ]}
+    />
   </div>
 </Base>

@@ -16,6 +16,10 @@ The site itself shows a short reader-facing description of each source, taken fr
 
 The Ministry of Islamic Affairs site itself, https://www.moia.gov.sa/Pages/default.aspx, returned HTTP 200 but served an empty title and no English or other-language section that could be found in the markup. It carries no Quran translations or intro material we can link per language, so it is out of the register.
 
+## Artwork
+
+The Quran mark (`src/components/QuranMark.astro`) is derived from [Quran.svg](https://commons.wikimedia.org/wiki/File:Quran.svg) by Viiticus, CC BY-SA 4.0, recoloured to a single fill and simplified. The eight-point rosette and the hero's girih pattern are generated in code. Amiri, Literata and Tiro Devanagari Hindi are under the SIL Open Font License.
+
 ## Launch languages
 
 Intro column is IslamHouse throughout, since it is the only source in the set with a confirmed landing page in all ten languages. Quran column lists the verified deep link.

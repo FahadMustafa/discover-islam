@@ -42,4 +42,6 @@ export const zh = {
   quranCalloutNote: '我们链接的每一个译本，以及它的出版方。',
   showLicense: '授权条款',
   sourcesIntroHeading: '入门页面引用的资料',
+  artworkHeading: '图像',
+  artworkQuranNote: '古兰经标志由 Viiticus 绘制，取自维基共享资源，重绘为单色。',
 } satisfies typeof en;

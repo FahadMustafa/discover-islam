@@ -5,6 +5,7 @@
  */
 import type { GetStaticPaths } from 'astro';
 
+import QuranMark from '../../../components/QuranMark.astro';
 import SourceList from '../../../components/SourceList.astro';
 import Base from '../../../layouts/Base.astro';
 import { LANGUAGES, toLangCode } from '../../../i18n/languages.ts';
@@ -28,8 +29,13 @@ const items = sources.map(({ source, url }) => ({
 
 <Base lang={lang} title={t.quranHeading} description={t.quranIntro}>
   <div class="shell folio">
-    <h1>{t.quranHeading}</h1>
-    <p class="lede">{t.quranIntro}</p>
+    <header class="page-header page-header--marked">
+      <QuranMark class="page-header__mark" />
+      <div>
+        <h1>{t.quranHeading}</h1>
+        <p class="lede">{t.quranIntro}</p>
+      </div>
+    </header>
 
     {sources.length === 0 && <p class="note measure">{t.quranEmpty}</p>}
     {sources.length > 0 && <SourceList lang={lang} items={items} />}
