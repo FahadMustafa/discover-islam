@@ -14,7 +14,9 @@ sources:
   - title: 'हज्ज और उम्रा की अनिवार्यता (इस्लाम हाउस)'
     url: https://islamhouse.com/hi/articles/184878/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 ईमान के छह स्तंभ वह हैं जो एक मुसलमान मानता है। पाँच स्तंभ वह हैं जो वह करता है।

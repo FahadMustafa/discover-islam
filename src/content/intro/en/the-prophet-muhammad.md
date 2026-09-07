@@ -8,7 +8,9 @@ sources:
   - title: 'Who is Prophet Muhammad? (IslamHouse)'
     url: https://islamhouse.com/en/articles/430768/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Muhammad, peace be upon him, was born in Mecca around the year 570, into the Hashim clan of Quraysh,

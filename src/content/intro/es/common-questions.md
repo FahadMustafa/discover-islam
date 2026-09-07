@@ -18,7 +18,9 @@ sources:
   - title: 'Traducción del Corán al español, Montada (QuranEnc)'
     url: https://quranenc.com/en/browse/spanish_montada_eu
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Estas son las que más se repiten, así que van con respuesta directa.

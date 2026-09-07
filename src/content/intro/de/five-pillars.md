@@ -12,7 +12,9 @@ sources:
   - title: 'Hadsch: Ein Fest des Friedens (IslamHouse)'
     url: https://islamhouse.com/de/articles/813874/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Wenn die sechs Glaubensartikel das sind, was ein Muslim für wahr hält, dann sind

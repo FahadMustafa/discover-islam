@@ -8,7 +8,9 @@ sources:
   - title: 'Seven Common Questions about Islam (IslamHouse)'
     url: https://islamhouse.com/en/articles/426150/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Start with the word. _Islam_ is Arabic, and it means submission: handing your

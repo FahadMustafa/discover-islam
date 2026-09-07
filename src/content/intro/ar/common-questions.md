@@ -18,7 +18,9 @@ sources:
   - title: 'التفسير الميسر، موسوعة ترجمات القرآن الكريم'
     url: https://quranenc.com/en/browse/arabic_moyassar
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 هذه الأسئلة تتكرر أكثر من غيرها، فلها هنا أجوبة مباشرة.

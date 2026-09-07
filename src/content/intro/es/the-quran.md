@@ -10,7 +10,9 @@ sources:
   - title: 'Traducción del Corán al español, Montada (QuranEnc)'
     url: https://quranenc.com/en/browse/spanish_montada_eu
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Los musulmanes creen que el Corán es la palabra de Dios, entregada literalmente

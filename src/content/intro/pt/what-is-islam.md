@@ -8,7 +8,9 @@ sources:
   - title: '7 Respostas sobre o Islam (IslamHouse)'
     url: https://islamhouse.com/pt/articles/334295/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Comece pela palavra. _Islã_ vem do árabe e quer dizer submissão: entregar a

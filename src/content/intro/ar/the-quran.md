@@ -12,7 +12,9 @@ sources:
   - title: 'التفسير الميسر، موسوعة ترجمات القرآن الكريم'
     url: https://quranenc.com/en/browse/arabic_moyassar
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 يؤمن المسلمون أن القرآن كلام الله، نزل بالعربية لفظًا ومعنى على النبي محمد ﷺ

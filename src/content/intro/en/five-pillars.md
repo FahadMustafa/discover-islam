@@ -8,7 +8,9 @@ sources:
   - title: 'What is Islam? (IslamHouse)'
     url: https://islamhouse.com/en/articles/426142/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 If the six articles of faith are what a Muslim holds, the five pillars are what a

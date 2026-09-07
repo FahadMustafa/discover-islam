@@ -10,7 +10,9 @@ sources:
   - title: 'Los nombres bellos y los atributos sublimes de Al-láh (IslamHouse)'
     url: https://islamhouse.com/es/books/2837268/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Los musulmanes llaman a Dios _Alá_. La palabra no nombra a una divinidad aparte

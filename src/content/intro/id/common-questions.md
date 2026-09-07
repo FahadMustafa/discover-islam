@@ -14,7 +14,9 @@ sources:
   - title: "Terjemahan makna Al-Qur'an bahasa Indonesia, Kementerian Agama RI (QuranEnc)"
     url: https://quranenc.com/en/browse/indonesian_affairs
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Pertanyaan-pertanyaan ini muncul lebih sering daripada yang lain, jadi

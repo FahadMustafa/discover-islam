@@ -12,7 +12,9 @@ sources:
   - title: وجوب اتباع سنة النبي صلى الله عليه وسلم (دار الإسلام)
     url: https://islamhouse.com/ar/articles/276633/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 وُلد محمد ﷺ في مكة نحو سنة 570 للميلاد، في بني هاشم من قريش، وهي القبيلة التي كانت

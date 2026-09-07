@@ -8,7 +8,9 @@ sources:
   - title: 'The Names of God (IslamHouse)'
     url: https://islamhouse.com/en/articles/426576/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Muslims call God _Allah_. The word is not a name for a separate or tribal deity;

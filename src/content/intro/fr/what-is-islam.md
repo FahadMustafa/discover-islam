@@ -10,7 +10,9 @@ sources:
   - title: 'Une religion universelle (IslamHouse)'
     url: https://islamhouse.com/fr/articles/2837527/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Commençons par le mot. _Islam_ est un mot arabe et il signifie soumission :

@@ -10,7 +10,9 @@ sources:
   - title: '¿Qué es el Islam? (IslamHouse)'
     url: https://islamhouse.com/es/articles/254/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Los maestros musulmanes suelen presentar la creencia en seis puntos. No son un

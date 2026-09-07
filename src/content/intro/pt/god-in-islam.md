@@ -10,7 +10,9 @@ sources:
   - title: 'SEUS BELOS NOMES (IslamHouse)'
     url: https://islamhouse.com/pt/books/2836432/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Os muçulmanos chamam Deus de _Allah_. A palavra não nomeia uma divindade

@@ -12,7 +12,9 @@ sources:
   - title: 'Перевод смыслов Корана на русский язык, Абу Адель (QuranEnc)'
     url: https://quranenc.com/en/browse/russian_aboadel
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Мусульмане верят, что Коран есть речь Бога, переданная слово в слово по-арабски

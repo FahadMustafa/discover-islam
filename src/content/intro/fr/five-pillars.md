@@ -12,7 +12,9 @@ sources:
   - title: 'Le pèlerinage : Cinquième pilier de l’Islam (IslamHouse)'
     url: https://islamhouse.com/fr/articles/185627/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Si les six articles de foi sont ce qu’un musulman tient, les cinq piliers sont ce

@@ -10,7 +10,9 @@ sources:
   - title: 'Ramos de Crença na Lei do Islam (IslamHouse)'
     url: https://islamhouse.com/pt/articles/2836851/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Os professores muçulmanos costumam apresentar a crença em seis itens. Não são um

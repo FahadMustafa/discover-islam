@@ -16,7 +16,9 @@ sources:
   - title: 伊斯兰是通过宝剑传播的吗（伊斯兰之家）
     url: https://islamhouse.com/zh/articles/720472/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 下面这几个问题问得最多，所以给出直白的回答。

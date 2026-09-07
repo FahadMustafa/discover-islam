@@ -10,7 +10,9 @@ sources:
   - title: 'इस्लाम के सिद्धांत (इस्लाम हाउस)'
     url: https://islamhouse.com/hi/books/337620/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 मुसलमान शिक्षक आस्था को आम तौर पर छह बातों में रखकर बताते हैं। ये कोई सदस्यता

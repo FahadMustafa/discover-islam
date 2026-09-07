@@ -10,7 +10,9 @@ sources:
   - title: 'इस्लाम का संक्षिप्त परिचय (इस्लाम हाउस)'
     url: https://islamhouse.com/hi/books/581/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 शुरुआत शब्द से कीजिए। "इस्लाम" अरबी का शब्द है और इसका अर्थ है समर्पण, यानी

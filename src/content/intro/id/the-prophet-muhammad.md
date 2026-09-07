@@ -8,7 +8,9 @@ sources:
   - title: 'Nabi Islam Muhammad: biografi dan panduan bergambar (IslamHouse)'
     url: https://islamhouse.com/id/books/2836158/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Muhammad shallallahu 'alaihi wasallam lahir di Mekah sekitar tahun 570, dari Bani Hasyim, bagian dari suku

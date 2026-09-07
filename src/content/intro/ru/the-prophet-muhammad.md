@@ -10,7 +10,9 @@ sources:
   - title: 'Посланник ислама Мухаммад (IslamHouse)'
     url: https://islamhouse.com/ru/books/2837875/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Мухаммад, мир ему и благословение, родился в Мекке около 570 года, в роду

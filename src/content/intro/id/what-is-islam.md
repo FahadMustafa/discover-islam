@@ -8,7 +8,9 @@ sources:
   - title: 'Mengenal Islam (IslamHouse)'
     url: https://islamhouse.com/id/books/207784/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Mulailah dari katanya. _Islam_ berasal dari bahasa Arab dan berarti berserah

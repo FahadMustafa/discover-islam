@@ -12,7 +12,9 @@ sources:
   - title: 'क़ुरआन के अर्थों का हिंदी अनुवाद, अज़ीज़ुल हक़ अल-उमरी (क़ुरआन-एन्साइक्लोपीडिया)'
     url: https://quranenc.com/en/browse/hindi_omari
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 मुसलमानों का ईमान है कि क़ुरआन अल्लाह का कलाम है, जो लगभग तेईस साल में फ़रिश्ते

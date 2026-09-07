@@ -12,7 +12,9 @@ sources:
   - title: 《古兰经》中文译解，马坚译（古兰经百科）
     url: https://quranenc.com/en/browse/chinese_makin
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 穆斯林相信，《古兰经》是真主的话语，由天使吉卜利勒用阿拉伯语一字一句传给穆罕默德（愿主福安之），前后约二十三年，并且是最后一部降示的经典。“古兰”这个词本身的意思是诵读，这是个有用的线索：它先是被听见的，然后才被写下来，今天的穆斯林仍然靠耳朵学它。

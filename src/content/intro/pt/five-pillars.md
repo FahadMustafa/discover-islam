@@ -10,7 +10,9 @@ sources:
   - title: 'LIÇÕES SOBRE O JEJUM, O TARAWIH E O ZAKAT (IslamHouse)'
     url: https://islamhouse.com/pt/books/2834122/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Se os seis artigos de fé são o que o muçulmano sustenta, os cinco pilares são o

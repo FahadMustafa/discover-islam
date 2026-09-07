@@ -12,7 +12,9 @@ sources:
   - title: 'Кто твой Господь? Послание для тех, кто хочет узнать о Боге (IslamHouse)'
     url: https://islamhouse.com/ru/books/232329/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Мусульмане называют Бога Аллахом. Это не имя отдельного или племенного божества,

@@ -8,7 +8,9 @@ sources:
   - title: 'Risalah Pilihan Seputar Akidah, Salat, Zakat, Puasa, Haji, dan Zikir (IslamHouse)'
     url: https://islamhouse.com/id/books/412847/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Kalau enam rukun iman adalah apa yang dipegang seorang Muslim, lima rukun Islam

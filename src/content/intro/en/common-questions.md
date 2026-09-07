@@ -16,7 +16,9 @@ sources:
   - title: 'English translation of the meanings of the Quran, Saheeh International (QuranEnc)'
     url: https://quranenc.com/en/browse/english_saheeh
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 These come up more than any others, so they get plain answers.

@@ -12,7 +12,9 @@ sources:
   - title: 'Preuves de l’existence de Dieu (IslamHouse)'
     url: https://islamhouse.com/fr/articles/2837529/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Les musulmans appellent Dieu _Allah_. Le mot ne désigne pas une divinité à part

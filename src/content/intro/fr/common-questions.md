@@ -16,7 +16,9 @@ sources:
   - title: 'Le Coran, traduction du sens de ses versets, Al-Mountada Al-Islâmî (QuranEnc)'
     url: https://quranenc.com/fr/browse/french_montada
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Ces questions reviennent plus que les autres. Voici des réponses simples.

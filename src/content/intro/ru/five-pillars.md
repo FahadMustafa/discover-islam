@@ -14,7 +14,9 @@ sources:
   - title: 'История Хаджа (IslamHouse)'
     url: https://islamhouse.com/ru/articles/325312/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Если шесть столпов веры это то, чего мусульманин держится, то пять столпов ислама

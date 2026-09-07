@@ -16,7 +16,9 @@ sources:
   - title: 'क़ुरआन के अर्थों का हिंदी अनुवाद, अज़ीज़ुल हक़ अल-उमरी (क़ुरआन-एन्साइक्लोपीडिया)'
     url: https://quranenc.com/en/browse/hindi_omari
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 ये सवाल सबसे ज़्यादा पूछे जाते हैं, इसलिए इनके जवाब सीधे दिए जा रहे हैं।

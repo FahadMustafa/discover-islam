@@ -10,7 +10,9 @@ sources:
   - title: 'Das ist der Islam kurzgefasst (IslamHouse)'
     url: https://islamhouse.com/de/articles/340569/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Muhammad, Friede sei mit ihm, wurde um das Jahr 570 in Mekka geboren, in den

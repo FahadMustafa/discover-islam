@@ -10,7 +10,9 @@ sources:
   - title: 'Uma Breve História do Islã (IslamHouse)'
     url: https://islamhouse.com/pt/articles/448146/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Muhammad, que a paz esteja com ele, nome que a tradição portuguesa também

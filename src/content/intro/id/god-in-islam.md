@@ -8,7 +8,9 @@ sources:
   - title: 'Nama-Nama dan Sifat-Sifat Allah (IslamHouse)'
     url: https://islamhouse.com/id/books/2837763/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Umat Muslim menyebut Tuhan dengan nama _Allah_. Kata itu bukan nama bagi sesembahan

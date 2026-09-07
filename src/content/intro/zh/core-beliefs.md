@@ -18,7 +18,9 @@ sources:
   - title: 相信前定（伊斯兰之家）
     url: https://islamhouse.com/zh/articles/80132/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 穆斯林的老师通常把信仰列成六条。它不是一份签一次字就完事的表格，而是要一直持守、反复琢磨、活在里面的东西。这六条合称信仰纲领，阿拉伯语叫“伊玛尼”。

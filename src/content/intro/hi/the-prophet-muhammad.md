@@ -10,7 +10,9 @@ sources:
   - title: 'इस्लाम का इतिहास (इस्लाम हाउस)'
     url: https://islamhouse.com/hi/articles/439178/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 मुहम्मद (सल्लल्लाहु अलैहि व सल्लम) का जन्म मक्का में लगभग सन् 570 में हुआ, क़ुरैश क़बीले के हाशिम कुल में,

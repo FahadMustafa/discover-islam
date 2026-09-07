@@ -12,7 +12,9 @@ sources:
   - title: 'Вера в предопределение, одна из основ веры (IslamHouse)'
     url: https://islamhouse.com/ru/articles/185857/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Мусульманские наставники обычно излагают вероучение шестью пунктами. Это не

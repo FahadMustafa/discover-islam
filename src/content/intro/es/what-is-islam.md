@@ -8,7 +8,9 @@ sources:
   - title: 'Una breve introducción al Islam (IslamHouse)'
     url: https://islamhouse.com/es/articles/431378/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Empecemos por la palabra. _Islam_ es árabe y significa sometimiento: entregar la

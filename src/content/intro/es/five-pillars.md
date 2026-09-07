@@ -14,7 +14,9 @@ sources:
   - title: 'El Quinto Pilar del Islam: La Peregrinación (IslamHouse)'
     url: https://islamhouse.com/es/articles/433904/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Si los seis artículos de fe son lo que un musulmán sostiene, los cinco pilares

@@ -10,7 +10,9 @@ sources:
   - title: 'La tolerancia del Profeta hacia otras religiones (IslamHouse)'
     url: https://islamhouse.com/es/articles/439536/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Muhámmad, la paz sea con él, a quien el español tradicional llama Mahoma, nació en La Meca hacia el

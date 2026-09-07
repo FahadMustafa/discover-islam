@@ -8,7 +8,9 @@ sources:
   - title: 'Belief in God (IslamHouse)'
     url: https://islamhouse.com/en/articles/426240/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Muslim teachers usually set out belief as six items. They are not a membership

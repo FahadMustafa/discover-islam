@@ -10,7 +10,9 @@ sources:
   - title: 'Wie können wir wissen, dass Gott Einer ist? (IslamHouse)'
     url: https://islamhouse.com/de/articles/826647/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Muslime nennen Gott _Allah_. Das Wort ist kein Name für eine eigene oder eine

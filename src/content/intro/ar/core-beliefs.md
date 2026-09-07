@@ -16,7 +16,9 @@ sources:
   - title: 'من أركان الإيمان: الإيمان بالقدر (دار الإسلام)'
     url: https://islamhouse.com/ar/articles/639620/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 يعرض المعلّمون المسلمون الاعتقاد في ستة أركان. وهي ليست استمارة عضوية تُوقَّع

@@ -10,7 +10,9 @@ sources:
   - title: 简明伊斯兰（伊斯兰之家）
     url: https://islamhouse.com/zh/articles/206764/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 先从这个词本身说起。“伊斯兰”是阿拉伯语音译，意思是顺从：自愿把自己的一生交给造物主，而不是被谁逼着交。同一个三字母词根还生出阿拉伯语里表示和平的词“赛俩目”。处在这种顺从状态里的人，叫“穆斯林”。所以这个宗教的名字描述的是一个动作，既不是创始人的姓名，也不是某个地方，这大概是最先值得知道的一件事。

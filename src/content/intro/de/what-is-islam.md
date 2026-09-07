@@ -10,7 +10,9 @@ sources:
   - title: 'Das ist der Islam kurzgefasst (IslamHouse)'
     url: https://islamhouse.com/de/articles/340569/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Fangen wir beim Wort an. _Islam_ ist arabisch und bedeutet Hingabe: das eigene

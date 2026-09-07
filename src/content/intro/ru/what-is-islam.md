@@ -10,7 +10,9 @@ sources:
   - title: 'Ислам: коротко об исламе на основе Корана и Сунны (IslamHouse)'
     url: https://islamhouse.com/ru/books/2830460/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Начнём со слова. «Ислам» по-арабски означает предание себя Богу: человек

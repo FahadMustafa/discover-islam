@@ -18,7 +18,9 @@ sources:
   - title: 'Deutsche Übersetzung der Bedeutungen des Korans, Frank Bubenheim (QuranEnc)'
     url: https://quranenc.com/de/browse/german_bubenheim
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Diese Fragen kommen häufiger als alle anderen. Deshalb hier klare Antworten.

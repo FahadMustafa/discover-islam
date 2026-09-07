@@ -10,7 +10,9 @@ sources:
   - title: 'الإسلام: نبذة موجزة كما جاء في القرآن الكريم والسنة النبوية (دار الإسلام)'
     url: https://islamhouse.com/ar/books/2830073/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 ابدأ بالكلمة نفسها. «الإسلام» في العربية مصدر يدل على الاستسلام والانقياد: أن

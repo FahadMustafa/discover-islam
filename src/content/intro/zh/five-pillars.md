@@ -16,7 +16,9 @@ sources:
   - title: 正朝的意义、断法与贵重（伊斯兰之家）
     url: https://islamhouse.com/zh/articles/84076/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 如果说六大信条是穆斯林所信的，五功就是穆斯林所做的。它们是义务而不是建议，而且在雅加达和在卡萨布兰卡是同一个样子，这也是为什么来自毫不相干的文化的穆斯林，一照面就认得出彼此的做法。

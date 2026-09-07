@@ -10,7 +10,9 @@ sources:
   - title: 'Bref aperçu de la Croyance Islamique (IslamHouse)'
     url: https://islamhouse.com/fr/books/2846278/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Les enseignants musulmans présentent d’ordinaire la croyance en six points. Ce

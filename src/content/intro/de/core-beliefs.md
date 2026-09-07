@@ -12,7 +12,9 @@ sources:
   - title: 'Die Vorherbestimmung und das beschlossene Urteil Allahs (IslamHouse)'
     url: https://islamhouse.com/de/books/2831127/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Muslimische Lehrer stellen den Glauben meist in sechs Punkten dar. Sie sind kein

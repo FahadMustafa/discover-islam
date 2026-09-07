@@ -12,7 +12,9 @@ sources:
   - title: أدلة إثبات وجود الله تعالى ووسائل ثبات الإيمان في النفوس (دار الإسلام)
     url: https://islamhouse.com/ar/articles/2832712/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 يسمي المسلمون ربَّهم «الله». والكلمة ليست اسمًا لإله قبيلة ولا لإله محلي؛ هي

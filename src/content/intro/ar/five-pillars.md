@@ -16,7 +16,9 @@ sources:
   - title: من أسرار الحج ومنافعه (دار الإسلام)
     url: https://islamhouse.com/ar/articles/2825647/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 إن كانت أركان الإيمان الستة هي ما يحمله المسلم، فأركان الإسلام الخمسة هي ما

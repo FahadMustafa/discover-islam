@@ -16,7 +16,9 @@ sources:
   - title: 'Tradução dos significados do Nobre Alcorão para o português, Helmi Nasr (QuranEnc)'
     url: https://quranenc.com/en/browse/portuguese_nasr
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 São as perguntas que mais aparecem. Respostas diretas.

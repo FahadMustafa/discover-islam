@@ -10,7 +10,9 @@ sources:
   - title: 'Beriman kepada Kitab-Kitab Allah (IslamHouse)'
     url: https://islamhouse.com/id/articles/469074/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Guru-guru Muslim biasanya menyusun keyakinan menjadi enam butir. Butir-butir itu

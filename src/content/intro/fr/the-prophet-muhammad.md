@@ -10,7 +10,9 @@ sources:
   - title: '12 preuves que Muhammad est un véritable prophète (IslamHouse)'
     url: https://islamhouse.com/fr/articles/171567/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 Un mot d’abord sur le nom. Le français a longtemps dit Mahomet, forme héritée de

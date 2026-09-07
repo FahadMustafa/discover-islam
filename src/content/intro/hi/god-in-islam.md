@@ -10,7 +10,9 @@ sources:
   - title: 'उसकी रचनाएँ उसका पता देती हैं (इस्लाम हाउस)'
     url: https://islamhouse.com/hi/articles/2779922/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-09-07'
 ---
 
 मुसलमान ईश्वर को अल्लाह कहते हैं। यह किसी अलग या क़बीलाई देवता का नाम नहीं है।
