@@ -50,20 +50,75 @@ bd close <id>         # Complete work
 <!-- END BEADS INTEGRATION -->
 
 
+## What this is
+
+discover-islam.com: a static Astro site introducing Islam in ten languages and
+linking to trusted Quran translations. Live at https://discover-islam.com,
+deployed from the private repo `FahadMustafa/discover-islam` to Cloudflare Pages
+by `.github/workflows/deploy.yml` on every push to `main`. README.md is the only
+documentation and holds the sources register, deployment and publishing flow.
+
 ## Build & Test
 
-_Add your build and test commands here_
+Node 22.12+ (`.nvmrc`), npm. In this shell: `source ~/.nvm/nvm.sh && nvm use 22`.
 
 ```bash
-# Example:
-# npm install
-# npm test
+npm run check   # astro check + eslint + prettier + content completeness gate
+npm test        # vitest, pure logic only
+npm run build   # static build to dist/; drafts excluded
+npm run dev     # drafts visible with a badge
 ```
 
-## Architecture Overview
+All three must be green before a push; the workflow runs the same gate. Verify
+visual changes with a real render (puppeteer-core against the cached Chrome at
+`~/.cache/puppeteer/chrome/*/chrome-linux64/chrome`), not by reading CSS.
 
-_Add a brief overview of your project architecture_
+## Architecture
 
-## Conventions & Patterns
+- `src/i18n/languages.ts` is the single source of truth: code, endonym, dir,
+  locale, font stack, og:locale. Routes, sitemap, fonts, hreflang all derive
+  from it. Adding a language = one entry + `src/i18n/ui/<code>.ts` + content.
+- Content: `src/content/intro/{lang}/{slug}.md`, seven fixed slugs per language,
+  zod-validated (`src/content.config.ts`). `scripts/check-content.ts` fails the
+  gate if any language lacks a slug that `en` has. `review` is a discriminated
+  union; `reviewed` needs `reviewer` and `date` or the build fails.
+- Quran sources: `src/content/quran-sources/sources.yaml`, with `perLanguage`
+  deep links and `publisherByLang`/`notesByLang` translations.
+- SEO in `src/components/Seo.astro` + `src/lib/seo.ts`; sitemap root patched by
+  `src/lib/sitemap-root.ts`. Home cluster x-default is `/`, all others `en`.
+- Styling: `src/styles/tokens.css` (palette, scale) and `base.css` (everything,
+  no scoped styles). Per-language font metrics are injected on `<html style>`
+  by `Base.astro`; never move them to a `:root` rule. Logical CSS properties
+  only, so RTL needs no overrides.
+- Fonts: Literata (Latin/Cyrillic), Amiri (Arabic), Tiro Devanagari Hindi,
+  system CJK. `public/fonts/amiri-salawat.woff` holds only U+FDFA and sits
+  first in every stack so ﷺ renders everywhere.
+- Client JS: only the inline theme-toggle bootstrap in `Base.astro` and
+  `src/pages/index.astro`. Keep it that way.
 
-_Add your project-specific conventions here_
+## Conventions
+
+- Design direction is fixed in `.superpowers/discover-islam-plan.md` (git-
+  ignored, local): manuscript layout, lapis + gold, one rosette ornament,
+  girih hero art. Do not reintroduce cards-with-shadows, eyebrow labels or a
+  display/body font pair.
+- Every mention of the Prophet Muhammad by name carries the salutation: the
+  language's phrase on first mention, ﷺ after; Arabic always ﷺ. Exceptions:
+  the shahada wording, publishers' source titles, other people named Muhammad.
+- Content voice: plain, warm, factual, no polemics, no ranking other faiths.
+  Own-words summaries with exact source URLs in frontmatter; never cite from
+  memory, verify every URL by fetching (IslamHouse needs a browser User-Agent
+  and returns 200 with its home page for bad paths, so check the title too).
+- Commits: Conventional Commits, author Fahad, no trailers, no emojis. Stage
+  files explicitly; the beads hook stages `.beads/issues.jsonl` on its own.
+- Artwork attribution: the Quran mark derives from Commons `Quran.svg`
+  (Viiticus, CC BY-SA 4.0); keep the credit on the Sources page and README.
+
+## Deploy notes
+
+- Secrets on the repo: `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_API_TOKEN`,
+  `PUBLIC_CF_BEACON_TOKEN`. The beacon token must be a repo secret because the
+  build runs in Actions; Pages env vars never reach it.
+- `public/_headers` sets immutable caching on `/_astro/*` and `/fonts/*`.
+- Lighthouse on the live domain scores lower on performance than locally
+  (simulated slow network); CLS should stay 0. Local scores are 100.

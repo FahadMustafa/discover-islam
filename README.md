@@ -67,8 +67,9 @@ the bundled stylesheet link.
 ## Deployment
 
 Cloudflare Pages project `discover-islam`, from the private GitHub repo
-`FahadMustafa/discover-islam`. Live at
-[discover-islam-c7z.pages.dev](https://discover-islam-c7z.pages.dev).
+`FahadMustafa/discover-islam`. Live at [discover-islam.com](https://discover-islam.com)
+(and `www`), with [discover-islam-c7z.pages.dev](https://discover-islam-c7z.pages.dev)
+as the Pages origin.
 
 `.github/workflows/deploy.yml` is the deploy path: every push to `main` runs
 `npm ci`, `npm run check`, `npm test`, `npm run build`, then uploads `dist` with
@@ -76,29 +77,33 @@ Cloudflare Pages project `discover-islam`, from the private GitHub repo
 workflow is the only thing that ships — a green build that never reaches
 Cloudflare means the deploy step, not Astro.
 
-Two repository secrets feed it:
+Three repository secrets feed it:
 
-| Secret                  | Value                                                       |
-| ----------------------- | ----------------------------------------------------------- |
-| `CLOUDFLARE_ACCOUNT_ID` | `dfca004c03bb747007e31787d76bea11`                          |
-| `CLOUDFLARE_API_TOKEN`  | A **Cloudflare Pages: Edit** token, minted in the dashboard |
+| Secret                   | Value                                                       |
+| ------------------------ | ----------------------------------------------------------- |
+| `CLOUDFLARE_ACCOUNT_ID`  | `dfca004c03bb747007e31787d76bea11`                          |
+| `CLOUDFLARE_API_TOKEN`   | A **Cloudflare Pages: Edit** token, minted in the dashboard |
+| `PUBLIC_CF_BEACON_TOKEN` | The Web Analytics site token (public; ships in the HTML)    |
+
+The workflow also has a manual trigger in the Actions tab. `public/_headers`
+gives hashed assets and fonts a year-long immutable cache at the edge.
 
 CI installs Node from `.nvmrc`, so there is no second version to keep in step.
 
 ### Analytics
 
-`PUBLIC_CF_BEACON_TOKEN` (set as a GitHub repository secret, since the build runs in Actions; the same value on the Pages project has no effect) carries the Cloudflare Web Analytics beacon token. It
-is public — it is served in the HTML — so it belongs in the Pages project's
-environment variables, not its secrets. A production build without it ships no
-beacon and warns; one with a value that is not 32 hex characters fails outright,
-because a wrong token collects nothing while looking perfectly healthy. See
-`src/lib/analytics.ts` and `.env.example`.
+Cloudflare Web Analytics runs from a beacon rendered by `src/components/Analytics.astro`
+when `PUBLIC_CF_BEACON_TOKEN` is set at build time. The build runs in GitHub
+Actions, so the token lives as a repository secret; setting it on the Pages
+project does nothing. A production build without it ships no beacon and warns;
+a value that is not 32 hex characters fails the build, since a wrong token
+collects nothing while looking healthy. See `src/lib/analytics.ts`.
 
 ### Custom domain
 
 `discover-islam.com` and `www.discover-islam.com` are attached to the Pages
-project and the zone is on Cloudflare, but both are `pending`: each needs a
-proxied CNAME to `discover-islam-c7z.pages.dev` before the certificate issues.
+project as proxied CNAMEs to `discover-islam-c7z.pages.dev`; the zone is on
+Cloudflare in the same account.
 
 ## Publishing a page
 
@@ -123,6 +128,5 @@ signed. Publishing is that flip and nothing else.
 
 `astro dev` shows drafts with a badge. `astro build` drops them from the routes,
 the sitemap and the hreflang sets, so a draft translation is never advertised as
-existing. Every intro page is currently a draft, which means production ships
-the language homes, the Quran pages and the sources pages, and no intro articles
-at all until someone reviews them.
+existing. All seventy intro pages were published on 2026-09-07; set a page back
+to `draft` to pull it from production while it is reworked.
