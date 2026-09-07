@@ -54,7 +54,7 @@ sujet, et ce n’est pas à cela qu’un musulman pense en employant le mot.
 
 ## L’islam permet-il la violence contre des civils ?
 
-Non, et les sources sont précises plutôt que vagues. Muhammad a interdit de tuer
+Non, et les sources sont précises plutôt que vagues. Muhammad, paix et salut sur lui, a interdit de tuer
 les femmes et les enfants à la guerre, de rompre un traité, de commettre des excès,
 de punir par le feu. Il a dit que celui qui tue une personne liée aux musulmans par
 un pacte ne sentira même pas le parfum du Paradis, et il plaçait le meurtre au
@@ -75,7 +75,7 @@ Le Coran dit que quiconque fait le bien, homme ou femme, reçoit la même
 récompense. La loi islamique a donné aux femmes le droit de posséder et de gérer
 des biens en leur nom, de tenir un commerce, d’hériter selon des parts fixées,
 d’engager un divorce et de garder leur nom de famille. Interrogé
-sur qui mérite le plus la bonne compagnie d’une personne, Muhammad a répondu « ta
+sur qui mérite le plus la bonne compagnie d’une personne, Muhammad ﷺ a répondu « ta
 mère » trois fois avant de dire « ton père ». Les pratiques varient énormément d’un
 pays à l’autre, et bien des choses défendues comme islamiques relèvent de coutumes
 locales : mariage forcé et crime d’honneur en sont les exemples courants, et les

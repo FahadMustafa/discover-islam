@@ -32,7 +32,7 @@ tout cela. Les musulmans tiennent que Dieu a envoyé des prophètes à chaque
 peuple, chacun porteur de la même consigne, n’adorer que Dieu, chacun parlant
 aux conditions particulières de ceux vers qui il était envoyé. Adam, Noé,
 Abraham, Moïse, David et Jésus figurent tous dans le Coran comme prophètes, et un
-musulman doit croire en eux tous sans en dresser un contre l’autre. Muhammad, qui
+musulman doit croire en eux tous sans en dresser un contre l’autre. Muhammad, paix et salut sur lui, qui
 a vécu en Arabie au VIIᵉ siècle, est compris comme le dernier de cette lignée.
 Ainsi lu, l’islam n’a pas commencé en 610 : il est le message que portait chaque
 prophète, sous sa forme dernière et définitive.

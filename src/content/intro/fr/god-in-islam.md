@@ -41,7 +41,7 @@ Lui.
 
 ## Les quatre-vingt-dix-neuf noms
 
-On rapporte de Muhammad que Dieu possède quatre-vingt-dix-neuf noms, un de moins
+On rapporte de Muhammad, paix et salut sur lui, que Dieu possède quatre-vingt-dix-neuf noms, un de moins
 que cent, et que celui qui les apprend entre au Paradis. Apprendre, ici, va plus
 loin que retenir une liste. Il s’agit de comprendre ce que chaque nom décrit et
 d’appeler Dieu par le nom qui convient au moment. Ar-Rahmân, le Tout

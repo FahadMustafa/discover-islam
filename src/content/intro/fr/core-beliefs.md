@@ -36,12 +36,12 @@ propre et aucune part de divinité. On ne les prie pas.
 nation avec la même consigne : n’adorer que Dieu. Le Coran en nomme beaucoup, et
 la liste paraîtra familière à des lecteurs juifs ou chrétiens : Adam, Noé,
 Abraham, Moïse, David, Salomon, Jean-Baptiste, Jésus. Les musulmans doivent croire
-en eux tous sans en opposer un à l’autre. Muhammad clôt la lignée, et les
+en eux tous sans en opposer un à l’autre. Muhammad, paix et salut sur lui, clôt la lignée, et les
 musulmans n’attendent aucun prophète après lui.
 
 **Les livres révélés.** Avec les prophètes vint l’Écriture. Les musulmans citent
 les feuillets d’Abraham, la Torah donnée à Moïse, les Psaumes donnés à David,
-l’Évangile donné à Jésus, et le Coran donné à Muhammad. Tous, dans la
+l’Évangile donné à Jésus, et le Coran donné à Muhammad ﷺ. Tous, dans la
 compréhension musulmane, viennent de la même source avec le même message. Les
 musulmans tiennent que les textes antérieurs n’ont pas été conservés dans leur
 forme d’origine au fil des siècles, et que le Coran l’a été, ce qui explique

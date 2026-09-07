@@ -1,6 +1,6 @@
 ---
-title: 'Le prophète Muhammad'
-description: 'La vie de Muhammad, d’une enfance orpheline à La Mecque jusqu’à l’exil vers Médine, et le regard que les musulmans portent sur lui.'
+title: 'Le prophète Muhammad ﷺ'
+description: 'La vie de Muhammad ﷺ, d’une enfance orpheline à La Mecque jusqu’à l’exil vers Médine, et le regard que les musulmans portent sur lui.'
 order: 4
 sources:
   - title: 'La Biographie du Prophète Muhammad (IslamHouse)'
@@ -17,7 +17,7 @@ Un mot d’abord sur le nom. Le français a longtemps dit Mahomet, forme hérit�
 l’italien et du turc ; les musulmans francophones et les ouvrages récents écrivent
 Muhammad, plus proche de l’arabe. C’est la forme retenue ici.
 
-Muhammad naît à La Mecque vers 570, dans le clan hachémite de Quraych, la tribu
+Muhammad, paix et salut sur lui, naît à La Mecque vers 570, dans le clan hachémite de Quraych, la tribu
 qui tient la ville. La Mecque est alors une ville de commerce et un lieu de
 pèlerinage, bâtie autour d’un sanctuaire ancien appelé la Kaaba, et les familles
 marchandes y détiennent le pouvoir. Son père meurt avant sa naissance, sa mère
@@ -63,7 +63,7 @@ courte maladie.
 
 ## Comment les musulmans le voient
 
-Les musulmans n’adorent pas Muhammad, et les sources y insistent. C’était un
+Les musulmans n’adorent pas Muhammad ﷺ, et les sources y insistent. C’était un
 homme, il le disait, et il mit en garde les siens contre la tentation de l’élever
 comme il pensait que des communautés antérieures avaient élevé leurs prophètes. Il
 se nommait serviteur et messager de Dieu. L’affection que les musulmans lui
