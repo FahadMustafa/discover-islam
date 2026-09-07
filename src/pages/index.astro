@@ -7,6 +7,7 @@
 import literataUrl from '@fontsource-variable/literata/index.css?url';
 import literataFile from '@fontsource-variable/literata/files/literata-latin-wght-normal.woff2?url';
 
+import Analytics from '../components/Analytics.astro';
 import { DEFAULT_LANG, LANGUAGES, LANG_CODES } from '../i18n/languages.ts';
 import { en } from '../i18n/ui/en.ts';
 import { SITE_URL, buildAlternates, ogLocale, organizationSchema } from '../lib/seo.ts';
@@ -69,6 +70,7 @@ const alternates = buildAlternates({ path: '', availableIn: LANG_CODES, xDefault
     <meta property="og:locale" content={ogLocale(DEFAULT_LANG)} />
     <meta name="twitter:card" content="summary" />
     <script is:inline type="application/ld+json" set:html={JSON.stringify(organizationSchema())} />
+    <Analytics />
   </head>
   <body class="page">
     <main class="shell chooser">

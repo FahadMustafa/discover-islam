@@ -1,0 +1,18 @@
+---
+/**
+ * Cloudflare Web Analytics beacon. Renders nothing outside production builds,
+ * and nothing at all when no token is configured.
+ */
+import { BEACON_TOKEN } from '../lib/analytics.ts';
+---
+
+{
+  BEACON_TOKEN && (
+    <script
+      is:inline
+      defer
+      src="https://static.cloudflareinsights.com/beacon.min.js"
+      data-cf-beacon={JSON.stringify({ token: BEACON_TOKEN })}
+    />
+  )
+}

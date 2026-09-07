@@ -22,6 +22,7 @@ import literataCyrillicFile from '@fontsource-variable/literata/files/literata-c
 import literataFile from '@fontsource-variable/literata/files/literata-latin-wght-normal.woff2?url';
 import tiroFile from '@fontsource/tiro-devanagari-hindi/files/tiro-devanagari-hindi-devanagari-400-normal.woff2?url';
 
+import Analytics from '../components/Analytics.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import Seo from '../components/Seo.astro';
@@ -219,6 +220,7 @@ const metrics = [
       ))
     }
     {fonts.hrefs.map((href) => <link rel="stylesheet" href={href} />)}
+    <Analytics />
   </head>
   <body class="page">
     <a class="skip-link" href="#main">{t.skipToContent}</a>
