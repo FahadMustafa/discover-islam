@@ -87,7 +87,7 @@ CI installs Node from `.nvmrc`, so there is no second version to keep in step.
 
 ### Analytics
 
-`PUBLIC_CF_BEACON_TOKEN` carries the Cloudflare Web Analytics beacon token. It
+`PUBLIC_CF_BEACON_TOKEN` (set as a GitHub repository secret, since the build runs in Actions; the same value on the Pages project has no effect) carries the Cloudflare Web Analytics beacon token. It
 is public — it is served in the HTML — so it belongs in the Pages project's
 environment variables, not its secrets. A production build without it ships no
 beacon and warns; one with a value that is not 32 hex characters fails outright,

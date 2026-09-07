@@ -21,7 +21,12 @@ jobs:
       - run: npm ci
       - run: npm run check
       - run: npm test
+      # The site is built here, not on Cloudflare, so the Pages project's own
+      # env vars never reach the build. The beacon token is mirrored as a repo
+      # secret; it is public in the served HTML anyway.
       - run: npm run build
+        env:
+          PUBLIC_CF_BEACON_TOKEN: ${{ secrets.PUBLIC_CF_BEACON_TOKEN }}
 
       - uses: cloudflare/wrangler-action@v3
         with:
