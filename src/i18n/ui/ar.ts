@@ -38,6 +38,7 @@ export const ar = {
   skipToContent: 'تخطَّ إلى المحتوى',
   languageLabel: 'اللغة',
   themeToggle: 'التبديل بين الوضع الفاتح والداكن',
+  darkTheme: 'المظهر الداكن',
   readMore: 'اقرأ المزيد',
   showLicense: 'شروط الترخيص',
   quranCalloutNote: 'كل ترجمة نضع رابطها، ومن نشرها.',

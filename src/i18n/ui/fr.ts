@@ -39,6 +39,7 @@ export const fr = {
   skipToContent: 'Aller au contenu',
   languageLabel: 'Langue',
   themeToggle: 'Basculer entre le mode clair et le mode sombre',
+  darkTheme: 'Thème sombre',
   readMore: 'Lire la suite',
   showLicense: 'Conditions de la licence',
   quranCalloutNote: 'Toutes les traductions vers lesquelles nous renvoyons, et qui les a publiées.',

@@ -13,14 +13,14 @@
  * screen readers switch voice and an English sentence dropped into an Arabic
  * page renders left to right instead of shattering.
  */
-import type { LangCode } from '../i18n/languages.ts';
+import { type LangCode, getLanguage } from '../i18n/languages.ts';
 import { useTranslations } from '../i18n/ui/index.ts';
 import type { LocalisedText } from '../lib/content-data.ts';
 
 /** A short fact under the title: a translated label and a possibly-English value. */
 export interface SourceMeta {
   readonly label: string;
-  readonly value: LocalisedText;
+  readonly value: LocalisedText | readonly LocalisedText[];
 }
 
 export interface SourceItem {
@@ -60,7 +60,19 @@ const foreign = (text: LocalisedText) =>
           </ItemHeading>
           {item.meta?.map((line) => (
             <p class="source-list__meta">
-              {line.label}: <span {...foreign(line.value)}>{line.value.text}</span>
+              {line.label}:{' '}
+              {'text' in line.value ? (
+                <span {...foreign(line.value)}>{line.value.text}</span>
+              ) : (
+                line.value.map((value, index) => (
+                  <Fragment>
+                    {index > 0 && ', '}
+                    <bdi lang={getLanguage(value.lang).locale} dir={getLanguage(value.lang).dir}>
+                      {value.text}
+                    </bdi>
+                  </Fragment>
+                ))
+              )}
             </p>
           ))}
           {item.note !== undefined && (

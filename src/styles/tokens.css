@@ -19,6 +19,7 @@
   --lapis: #23459a;
   --lapis-ink: #172f6d;
   --gold: #a9832f;
+  --gold-text: #80611f;
   --draft: #a8410b;
 
   /* Typography. Family and metrics are injected per language by Base.astro as a
@@ -69,9 +70,62 @@
    page's script. */
 @font-face {
   font-family: 'Salawat';
-  src: url('/fonts/amiri-salawat.woff') format('woff');
+  src: url('/fonts/amiri-salawat.533f8c5529d8.woff') format('woff');
   unicode-range: U+FDFA;
   font-display: swap;
+}
+
+/* Local fallbacks keep the line box at the webfont's metrics while it loads.
+   Size adjustment approximates text advance widths; ascent/descent come from
+   the fonts' hhea tables, divided by that adjustment (units per em: 1000).
+   Literata: 1177/308; Amiri: 1124/634. Separate local families cover Linux /
+   Android and Windows / macOS without downloading another font. */
+@font-face {
+  font-family: 'Literata Fallback';
+  src: local('Noto Serif Regular'), local('NotoSerif-Regular');
+  size-adjust: 98.8%;
+  ascent-override: 119.1296%;
+  descent-override: 31.1741%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Literata Times Fallback';
+  src: local('Times New Roman'), local('Liberation Serif');
+  size-adjust: 117%;
+  ascent-override: 100.5983%;
+  descent-override: 26.3248%;
+  line-gap-override: 0%;
+}
+
+/* Restrict these adjusted faces to Arabic: Latin endonyms and source titles
+   must keep the unscaled system face, even after Amiri has loaded. */
+@font-face {
+  font-family: 'Amiri Fallback';
+  /* Amiri keeps the same advances at 400 and 700; Noto's bold face widens
+     them. Use the width-compatible regular fallback for both weights. */
+  font-weight: 400 700;
+  src: local('Noto Naskh Arabic Regular'), local('NotoNaskhArabic-Regular');
+  size-adjust: 93.3%;
+  ascent-override: 120.4716%;
+  descent-override: 67.9528%;
+  line-gap-override: 0%;
+  unicode-range:
+    U+0020, U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41,
+    U+FB50-FDFF, U+FE70-FEFC, U+102E0-102FF, U+10E60-10EFF, U+1EE00-1EEFF;
+}
+
+@font-face {
+  font-family: 'Amiri Arial Fallback';
+  font-weight: 400 700;
+  src: local('Arial'), local('DejaVu Sans');
+  size-adjust: 78%;
+  ascent-override: 144.1026%;
+  descent-override: 81.2821%;
+  line-gap-override: 0%;
+  unicode-range:
+    U+0020, U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41,
+    U+FB50-FDFF, U+FE70-FEFC, U+102E0-102FF, U+10E60-10EFF, U+1EE00-1EEFF;
 }
 
 /* Dark palette. Applies when the reader's system asks for it and they have
@@ -86,6 +140,7 @@
     --lapis: #8fa9f0;
     --lapis-ink: #b3c4f5;
     --gold: #c9a85a;
+    --gold-text: #c9a85a;
     --draft: #e39b6d;
   }
 }
@@ -99,6 +154,7 @@
   --lapis: #8fa9f0;
   --lapis-ink: #b3c4f5;
   --gold: #c9a85a;
+  --gold-text: #c9a85a;
   --draft: #e39b6d;
 }
 

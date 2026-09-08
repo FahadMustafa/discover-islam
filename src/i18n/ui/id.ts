@@ -39,6 +39,7 @@ export const id = {
   skipToContent: 'Lompat ke konten',
   languageLabel: 'Bahasa',
   themeToggle: 'Beralih antara mode terang dan gelap',
+  darkTheme: 'Tema gelap',
   readMore: 'Selengkapnya',
   showLicense: 'Ketentuan lisensi',
   quranCalloutNote: 'Setiap terjemahan yang kami tautkan, dan siapa penerbitnya.',

@@ -8,23 +8,30 @@
  * activating the summary again. A <select> would have looked tidier and done
  * nothing at all without JavaScript, which this site does not ship.
  *
- * Its links point at each language's home page rather than the translation of
- * the current page. Drafts are dropped from production builds, so a
- * same-page-in-another-language link would 404 whenever that translation is
- * still in draft. The home page always exists.
+ * The switcher uses the same published-page alternates as SEO. If a
+ * translation is not published, its language home is the safe fallback.
  */
-import { LANGUAGES, type LangCode, getLanguage } from '../i18n/languages.ts';
+import { LANGUAGES, LANG_CODES, type LangCode, getLanguage } from '../i18n/languages.ts';
 import { useTranslations } from '../i18n/ui/index.ts';
+import { buildAlternates } from '../lib/seo.ts';
 
 interface Props {
   readonly lang: LangCode;
   /** Current pathname, used to mark the active nav item. */
   readonly path: string;
+  /** The same publication set supplied to Seo.astro. */
+  readonly availableIn?: readonly LangCode[] | undefined;
 }
 
-const { lang, path } = Astro.props;
+const { lang, path, availableIn = LANG_CODES } = Astro.props;
 const t = useTranslations(lang);
 const current = getLanguage(lang);
+const prefix = `/${lang}/`;
+const alternates = buildAlternates({
+  path: path.startsWith(prefix) ? path.slice(prefix.length) : '',
+  availableIn,
+  xDefault: 'root',
+});
 
 const links = [
   { href: `/${lang}/`, label: t.navHome },
@@ -59,24 +66,33 @@ const links = [
       }
       <ul class="langswitch__menu">
         {
-          LANGUAGES.map((language) => (
-            <li>
-              <a
-                href={`/${language.code}/`}
-                hreflang={language.locale}
-                lang={language.locale}
-                dir={language.dir}
-                aria-current={language.code === lang ? 'true' : undefined}
-              >
-                {language.name}
-              </a>
-            </li>
-          ))
+          LANGUAGES.map((language) => {
+            const alternate = alternates.find((entry) => entry.hreflang === language.locale);
+            return (
+              <li>
+                <a
+                  href={alternate ? new URL(alternate.href).pathname : `/${language.code}/`}
+                  hreflang={language.locale}
+                  lang={language.locale}
+                  dir={language.dir}
+                  aria-current={language.code === lang ? 'true' : undefined}
+                >
+                  {language.name}
+                </a>
+              </li>
+            );
+          })
         }
       </ul>
     </details>
 
-    <button class="theme-toggle" type="button" aria-label={t.themeToggle} data-theme-toggle>
+    <button
+      class="theme-toggle"
+      type="button"
+      aria-label={t.darkTheme}
+      aria-pressed="false"
+      data-theme-toggle
+    >
       <svg class="theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
         <circle cx="12" cy="12" r="4"></circle>
         <path

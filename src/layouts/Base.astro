@@ -18,6 +18,7 @@ import tiroItalicUrl from '@fontsource/tiro-devanagari-hindi/devanagari-400-ital
 // stylesheet, paints in the fallback, then reflows when the real face lands:
 // measured as 0.20 cumulative layout shift before preloading was added.
 import amiriFile from '@fontsource/amiri/files/amiri-arabic-400-normal.woff2?url';
+import amiriBoldFile from '@fontsource/amiri/files/amiri-arabic-700-normal.woff2?url';
 import literataCyrillicFile from '@fontsource-variable/literata/files/literata-cyrillic-wght-normal.woff2?url';
 import literataFile from '@fontsource-variable/literata/files/literata-latin-wght-normal.woff2?url';
 import tiroFile from '@fontsource/tiro-devanagari-hindi/files/tiro-devanagari-hindi-devanagari-400-normal.woff2?url';
@@ -49,7 +50,7 @@ interface FontChoice {
 const SYSTEM_SERIF = 'Georgia, serif';
 /** One family for everything Latin and Cyrillic: Literata carries body, headings
     and UI, with weight and optical size doing the differentiating. */
-const LITERATA = `'Salawat', 'Literata Variable', ${SYSTEM_SERIF}`;
+const LITERATA = `'Salawat', 'Literata Variable', 'Literata Fallback', 'Literata Times Fallback', ${SYSTEM_SERIF}`;
 const LITERATA_URLS = [literataUrl, literataItalicUrl];
 // No system-ui: these four families cover macOS, Windows, Android and Linux
 // between them, and `sans-serif` is the last resort rather than whatever the
@@ -85,9 +86,9 @@ const FONTS: Record<FontStack, FontChoice> = {
   // descenders: the size bump and open leading are readability, not taste.
   arabic: {
     hrefs: [amiri400Url, amiri700Url],
-    preload: [amiriFile],
-    body: `'Salawat', 'Amiri', ${SYSTEM_SERIF}`,
-    heading: `'Salawat', 'Amiri', ${SYSTEM_SERIF}`,
+    preload: [amiriFile, amiriBoldFile],
+    body: `'Salawat', 'Amiri', 'Amiri Fallback', 'Amiri Arial Fallback', ${SYSTEM_SERIF}`,
+    heading: `'Salawat', 'Amiri', 'Amiri Fallback', 'Amiri Arial Fallback', ${SYSTEM_SERIF}`,
     size: '1.1',
     bodyLeading: '2',
     headingLeading: '1.6',
@@ -189,8 +190,11 @@ const metrics = [
         function reflect() {
           var dark = root.dataset.theme === 'dark' || (!root.dataset.theme && media.matches);
           root.classList.toggle('is-dark', dark);
+          var button = document.querySelector('[data-theme-toggle]');
+          if (button) button.setAttribute('aria-pressed', String(dark));
         }
         reflect();
+        document.addEventListener('DOMContentLoaded', reflect, { once: true });
         media.addEventListener('change', reflect);
         document.addEventListener('click', function (event) {
           var button = event.target.closest('[data-theme-toggle]');
@@ -224,7 +228,7 @@ const metrics = [
   </head>
   <body class="page">
     <a class="skip-link" href="#main">{t.skipToContent}</a>
-    <Header lang={lang} path={Astro.url.pathname} />
+    <Header lang={lang} path={Astro.url.pathname} availableIn={availableIn} />
     <!-- tabindex so the skip link moves keyboard focus, not just the scroll position. -->
     <main id="main" tabindex="-1">
       <slot />

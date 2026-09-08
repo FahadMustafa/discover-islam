@@ -38,6 +38,7 @@ export const de = {
   skipToContent: 'Zum Inhalt springen',
   languageLabel: 'Sprache',
   themeToggle: 'Zwischen hellem und dunklem Modus wechseln',
+  darkTheme: 'Dunkles Design',
   readMore: 'Weiterlesen',
   showLicense: 'Lizenzbedingungen',
   quranCalloutNote: 'Jede Übersetzung, die wir verlinken, und wer sie herausgegeben hat.',

@@ -38,6 +38,7 @@ export const zh = {
   skipToContent: '跳到正文',
   languageLabel: '语言',
   themeToggle: '切换浅色和深色模式',
+  darkTheme: '深色主题',
   readMore: '阅读全文',
   quranCalloutNote: '我们链接的每一个译本，以及它的出版方。',
   showLicense: '授权条款',

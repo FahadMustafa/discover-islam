@@ -38,6 +38,7 @@ export const pt = {
   skipToContent: 'Ir para o conteúdo',
   languageLabel: 'Idioma',
   themeToggle: 'Alternar entre modo claro e escuro',
+  darkTheme: 'Tema escuro',
   readMore: 'Leia mais',
   showLicense: 'Termos da licença',
   quranCalloutNote: 'Todas as traduções que indicamos, e quem as publicou.',

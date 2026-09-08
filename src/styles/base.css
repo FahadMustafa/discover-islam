@@ -221,6 +221,7 @@ em {
 /* No rule under the header. The home page draws its gold line lower down,
    and an article page divides with white space alone. */
 .site-header__inner {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -332,8 +333,10 @@ html.is-dark .theme-toggle__moon {
 
 /* Language switcher: a native <details>, so it opens with the keyboard and
    without a byte of JavaScript. */
+/* Anchor the popup to the shell, not a summary whose position changes as
+   the header wraps. The shell always fits inside the viewport. */
 .langswitch {
-  position: relative;
+  position: static;
 }
 
 .langswitch > summary {
@@ -364,10 +367,12 @@ html.is-dark .theme-toggle__moon {
 .langswitch__menu {
   position: absolute;
   inset-block-start: calc(100% + var(--space-2xs));
-  inset-inline-end: 0;
+  inset-inline-end: var(--gutter);
   z-index: 3;
+  inline-size: 21rem;
+  max-inline-size: calc(100% - 2 * var(--gutter));
   display: grid;
-  grid-template-columns: repeat(2, minmax(7rem, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-3xs) var(--space-m);
   margin: 0;
   padding: var(--space-s) var(--space-m);
@@ -393,6 +398,48 @@ html.is-dark .theme-toggle__moon {
 
 .langswitch__menu [aria-current='true'] {
   color: var(--muted);
+}
+
+/* Mobile rows are allocated before fonts arrive. Neither the wordmark nor
+   the controls compete with the navigation for the same flex line. Equal nav
+   columns also keep later links from moving when glyph widths change. */
+@media (max-width: 47.99rem) {
+  .site-header__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 2rem;
+    grid-template-rows: minmax(2.5rem, auto) minmax(2rem, auto) 2rem;
+    align-items: center;
+    gap: var(--space-2xs);
+  }
+
+  .wordmark,
+  .site-nav {
+    grid-column: 1 / -1;
+  }
+
+  .wordmark {
+    margin-inline-end: 0;
+  }
+
+  .site-nav ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-2xs);
+  }
+
+  .langswitch {
+    grid-column: 1;
+  }
+
+  .theme-toggle {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 24rem) {
+  .langswitch__menu {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 /* --- Hero (language home opening) ----------------------------------------- */
@@ -512,7 +559,7 @@ html.is-dark .theme-toggle__moon {
   font-size: var(--step-1);
   font-variant-numeric: oldstyle-nums;
   line-height: var(--heading-leading);
-  color: var(--gold);
+  color: var(--gold-text);
 }
 
 .card__link:hover {
@@ -585,7 +632,7 @@ html.is-dark .theme-toggle__moon {
   text-wrap: pretty;
 }
 
-.feature__cta {
+.feature__body > .feature__cta {
   margin-block-start: var(--space-m);
 }
 

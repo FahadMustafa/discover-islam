@@ -32,7 +32,7 @@ const quranItems = quranSources.map((source) => ({
     {
       label: t.labelLanguages,
       // Endonyms: already in their own language, whatever page they sit on.
-      value: { text: source.data.languages.map((code) => getLanguage(code).name).join(', '), lang },
+      value: source.data.languages.map((code) => ({ text: getLanguage(code).name, lang: code })),
     },
   ],
   note: localisedField(source.data, 'notes', lang),

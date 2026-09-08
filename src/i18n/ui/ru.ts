@@ -38,6 +38,7 @@ export const ru = {
   skipToContent: 'Перейти к содержанию',
   languageLabel: 'Язык',
   themeToggle: 'Переключить светлую и тёмную тему',
+  darkTheme: 'Тёмная тема',
   readMore: 'Читать дальше',
   showLicense: 'Условия лицензии',
   quranCalloutNote: 'Каждый перевод, на который мы ссылаемся, и кто его издал.',

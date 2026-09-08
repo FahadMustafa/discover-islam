@@ -37,6 +37,7 @@ export const en = {
   skipToContent: 'Skip to content',
   languageLabel: 'Language',
   themeToggle: 'Switch between light and dark',
+  darkTheme: 'Dark theme',
   readMore: 'Read more',
   showLicense: 'Licence terms',
   quranCalloutNote: 'Every translation we link to, and who published it.',
