@@ -1,5 +1,6 @@
 # Quran and intro-to-Islam source register for discover-islam.com
-# Every URL below was fetched over HTTP during research on 2026-09-06.
+# Initial URL checks: 2026-09-06. Quran.com German/Hindi links, IslamHouse
+# homepages and KFGQPC catalogue/PDFs rechecked on 2026-09-08.
 #
 # `notes` is reader-facing prose that appears on the site. Verification detail —
 # what was fetched, what 404'd, which translator sits behind a link — belongs in
@@ -29,8 +30,7 @@
     displaying translations of the meanings of the Noble Quran."
   notes: >-
     A library of Quran translations published by the Noor International Center in
-    Riyadh. It is the only source here that carries a translation in every language
-    this site is published in, each at its own address.
+    Riyadh. It has a reading link for every language this site covers.
   publisherByLang:
     ar: 'مركز نور الدولي، الرياض، المملكة العربية السعودية'
     es: 'Centro Internacional Noor, Riad, Arabia Saudí'
@@ -42,15 +42,15 @@
     hi: 'नूर इंटरनेशनल सेंटर, रियाद, सऊदी अरब'
     id: 'Pusat Internasional Noor, Riyadh, Arab Saudi'
   notesByLang:
-    ar: 'مكتبة لترجمات معاني القرآن الكريم يصدرها مركز نور الدولي في الرياض. وهو المصدر الوحيد هنا الذي يوفر ترجمة بكل لغة يصدر بها هذا الموقع، ولكل ترجمة عنوانها الخاص.'
-    es: 'Una biblioteca de traducciones del Corán publicada por el Centro Internacional Noor, en Riad. Es la única fuente de esta lista con una traducción en todos los idiomas en que se publica este sitio, cada una en su propia dirección.'
-    fr: "Une bibliothèque de traductions du Coran publiée par le Centre international Noor, à Riyad. C'est la seule source de cette liste à proposer une traduction dans chacune des langues de ce site, chacune à sa propre adresse."
-    pt: 'Uma biblioteca de traduções do Alcorão publicada pelo Centro Internacional Noor, em Riade. É a única fonte desta lista com tradução em todos os idiomas em que este site é publicado, cada uma no seu próprio endereço.'
-    de: 'Eine Bibliothek von Koranübersetzungen, herausgegeben vom Internationalen Noor-Zentrum in Riad. Sie ist die einzige Quelle hier, die eine Übersetzung in jeder Sprache dieser Website führt, jede unter eigener Adresse.'
-    ru: 'Библиотека переводов Корана, которую издаёт Международный центр «Нур» в Эр-Рияде. Это единственный источник в списке, где есть перевод на каждый язык этого сайта, и у каждого свой адрес.'
-    zh: '由利雅得努尔国际中心发布的《古兰经》译文库。这是本站列出的来源中唯一一个涵盖本站全部语言的，每种语言都有各自的网址。'
-    hi: 'रियाद के नूर इंटरनेशनल सेंटर द्वारा प्रकाशित क़ुरआन अनुवादों का संग्रह। यह इस सूची का इकलौता स्रोत है जिसमें इस साइट की हर भाषा में अनुवाद मौजूद है, और हर एक का अपना पता है।'
-    id: "Perpustakaan terjemahan Al-Qur'an yang diterbitkan Pusat Internasional Noor di Riyadh. Inilah satu-satunya sumber di sini yang memuat terjemahan dalam setiap bahasa yang dipakai situs ini, masing-masing pada alamatnya sendiri."
+    ar: 'مكتبة لترجمات معاني القرآن الكريم يصدرها مركز نور الدولي في الرياض. وتوفر رابطًا للقراءة بكل لغة يغطيها هذا الموقع.'
+    es: 'Una biblioteca de traducciones del Corán publicada por el Centro Internacional Noor, en Riad. Ofrece un enlace de lectura para cada idioma de este sitio.'
+    fr: 'Une bibliothèque de traductions du Coran publiée par le Centre international Noor, à Riyad. Elle propose un lien de lecture pour chaque langue de ce site.'
+    pt: 'Uma biblioteca de traduções do Alcorão publicada pelo Centro Internacional Noor, em Riade. Oferece um link de leitura para cada idioma deste site.'
+    de: 'Eine Bibliothek von Koranübersetzungen, herausgegeben vom Internationalen Noor-Zentrum in Riad. Für jede Sprache dieser Website gibt es einen eigenen Link zum Lesen.'
+    ru: 'Библиотека переводов Корана, которую издаёт Международный центр «Нур» в Эр-Рияде. Для каждого языка этого сайта есть отдельная ссылка для чтения.'
+    zh: '由利雅得努尔国际中心发布的《古兰经》译文库，为本站涵盖的每种语言提供独立的阅读链接。'
+    hi: 'रियाद के नूर इंटरनेशनल सेंटर द्वारा प्रकाशित क़ुरआन अनुवादों का संग्रह। इस साइट की हर भाषा के लिए इसमें पढ़ने का अलग लिंक है।'
+    id: "Perpustakaan terjemahan Al-Qur'an yang diterbitkan Pusat Internasional Noor di Riyadh. Tersedia tautan bacaan untuk setiap bahasa di situs ini."
   perLanguage:
     en: https://quranenc.com/en/browse/english_saheeh
     ar: https://quranenc.com/en/browse/arabic_moyassar
@@ -100,17 +100,6 @@
     zh: '一个介绍伊斯兰的大型资料库，收有书籍、文章和音频，由利雅得的一家宣教办公室在沙特伊斯兰事务部监管下运营。本站涵盖的每种语言，它都有出版。'
     hi: 'इस्लाम का परिचय देने वाली किताबों, लेखों और ऑडियो का बड़ा संग्रह, जिसे रियाद का एक दावा कार्यालय सऊदी इस्लामी मामलों के मंत्रालय की देखरेख में चलाता है। यह इस साइट की हर भाषा में प्रकाशित करता है।'
     id: 'Perpustakaan besar berisi buku, artikel, dan audio yang memperkenalkan Islam, dikelola kantor dakwah di Riyadh di bawah pengawasan Kementerian Urusan Islam Arab Saudi. Ia menerbitkan dalam setiap bahasa yang dicakup situs ini.'
-  perLanguage:
-    en: https://islamhouse.com/en/
-    ar: https://islamhouse.com/ar/
-    es: https://islamhouse.com/es/
-    fr: https://islamhouse.com/fr/
-    pt: https://islamhouse.com/pt/
-    de: https://islamhouse.com/de/
-    ru: https://islamhouse.com/ru/
-    zh: https://islamhouse.com/zh/
-    hi: https://islamhouse.com/hi/
-    id: https://islamhouse.com/id/
 
 - id: ksu-electronic-mosaf
   name: Electronic Mosaf Project (Ayat)
@@ -166,7 +155,7 @@
   name: Quran.com
   url: https://quran.com/
   publisher: Quran Foundation
-  languages: [en, ar, es, fr, pt, ru, zh, id]
+  languages: [en, ar, es, fr, pt, de, ru, zh, hi, id]
   license: >-
     Full terms at https://quran.com/terms-and-conditions (fetched, HTTP 200), titled
     "END USER SOFTWARE LICENSE AND TERMS OF SERVICE AGREEMENT". It governs use of the
@@ -174,9 +163,9 @@
     linking only. Privacy policy at https://quran.com/privacy, organisation background
     at https://quran.com/about-us, both HTTP 200.
   notes: >-
-    A widely used Quran reader from the Quran Foundation, an independent non-profit
-    rather than a government body. Each language it supports has its own edition of
-    the reader.
+    A Quran reader from the Quran Foundation, an independent nonprofit.
+    Translation language and interface language are separate choices; the German
+    and Hindi links open translated text in the English interface.
   publisherByLang:
     ar: 'مؤسسة القرآن'
     es: 'Quran Foundation'
@@ -188,23 +177,25 @@
     hi: 'क़ुरआन फ़ाउंडेशन'
     id: 'Quran Foundation'
   notesByLang:
-    ar: 'مصحف إلكتروني واسع الانتشار تصدره مؤسسة القرآن، وهي منظمة مستقلة غير ربحية لا جهة حكومية. ولكل لغة يدعمها نسخته الخاصة منها.'
-    es: 'Un lector del Corán muy utilizado, de la Quran Foundation, una entidad sin ánimo de lucro independiente y no gubernamental. Cada idioma que admite tiene su propia edición del lector.'
-    fr: 'Un lecteur du Coran très utilisé, publié par la Quran Foundation, une organisation à but non lucratif indépendante et non gouvernementale. Chaque langue prise en charge a sa propre édition du lecteur.'
-    pt: 'Um leitor do Alcorão muito usado, da Quran Foundation, uma organização sem fins lucrativos independente, e não um órgão de governo. Cada idioma que ele oferece tem a sua própria edição.'
-    de: 'Ein weit verbreiteter Koran-Leser der Quran Foundation, einer unabhängigen gemeinnützigen Organisation, keiner Behörde. Jede unterstützte Sprache hat eine eigene Ausgabe des Lesers.'
-    ru: 'Широко используемый электронный Коран от фонда «Коран» — независимой некоммерческой организации, а не государственного органа. Для каждого поддерживаемого языка есть своя версия.'
-    zh: '古兰经基金会推出的一款广泛使用的《古兰经》阅读器；该基金会是独立的非营利组织，并非政府机构。它支持的每种语言都有各自的版本。'
-    hi: 'क़ुरआन फ़ाउंडेशन का व्यापक रूप से इस्तेमाल होने वाला क़ुरआन रीडर। यह फ़ाउंडेशन कोई सरकारी संस्था नहीं, बल्कि एक स्वतंत्र ग़ैर-लाभकारी संगठन है। यह जिन भाषाओं में उपलब्ध है, हर एक का अपना संस्करण है।'
-    id: "Pembaca Al-Qur'an yang banyak dipakai, dari Quran Foundation, lembaga nirlaba independen, bukan badan pemerintah. Setiap bahasa yang didukung punya edisinya sendiri."
+    ar: 'مصحف إلكتروني من مؤسسة القرآن، وهي منظمة مستقلة غير ربحية. لغة الترجمة ولغة الواجهة خياران منفصلان؛ فرابطا الألمانية والهندية يعرضان الترجمة بواجهة إنجليزية.'
+    es: 'Un lector del Corán de la Quran Foundation, una organización independiente sin ánimo de lucro. El idioma de la traducción y el de la interfaz se eligen por separado; los enlaces de alemán e hindi muestran el texto traducido en una interfaz en inglés.'
+    fr: "Un lecteur du Coran de la Quran Foundation, une organisation indépendante à but non lucratif. La langue de traduction et celle de l'interface se choisissent séparément ; les liens en allemand et en hindi affichent le texte traduit dans une interface en anglais."
+    pt: 'Um leitor do Alcorão da Quran Foundation, uma organização independente sem fins lucrativos. O idioma da tradução e o da interface são escolhas separadas; os links em alemão e hindi mostram o texto traduzido em uma interface em inglês.'
+    de: 'Ein Koran-Leser der Quran Foundation, einer unabhängigen gemeinnützigen Organisation. Übersetzungssprache und Sprache der Benutzeroberfläche lassen sich getrennt wählen; die Links für Deutsch und Hindi zeigen den übersetzten Text in einer englischen Benutzeroberfläche.'
+    ru: 'Электронный Коран от фонда «Коран», независимой некоммерческой организации. Язык перевода и язык интерфейса выбираются отдельно; ссылки для немецкого и хинди открывают перевод в английском интерфейсе.'
+    zh: '独立非营利组织古兰经基金会推出的《古兰经》阅读器。译文语言和界面语言可分别选择；德语和印地语链接会在英文界面中显示相应译文。'
+    hi: 'स्वतंत्र ग़ैर-लाभकारी संस्था क़ुरआन फ़ाउंडेशन का क़ुरआन रीडर। अनुवाद और इंटरफ़ेस की भाषा अलग-अलग चुनी जा सकती है; जर्मन और हिंदी के लिंक अंग्रेज़ी इंटरफ़ेस में अनुवाद दिखाते हैं।'
+    id: "Pembaca Al-Qur'an dari Quran Foundation, lembaga nirlaba independen. Bahasa terjemahan dan bahasa antarmuka dapat dipilih secara terpisah; tautan bahasa Jerman dan Hindi menampilkan terjemahan dalam antarmuka berbahasa Inggris."
   perLanguage:
     en: https://quran.com/en
     ar: https://quran.com/ar
     es: https://quran.com/es
     fr: https://quran.com/fr
     pt: https://quran.com/pt
+    de: https://quran.com/1?translations=27
     ru: https://quran.com/ru
     zh: https://quran.com/zh
+    hi: https://quran.com/1?translations=122
     id: https://quran.com/id
 
 - id: kfgqpc
@@ -218,10 +209,10 @@
     policy for the Complex's websites and is silent on republishing. Treat as: no
     explicit terms found; linking only.
   notes: >-
-    The Saudi state publisher of the printed mushaf and of official translations of
-    its meanings, part of the Ministry of Islamic Affairs in Madinah. It is listed
-    here for the record: its catalogue offers no per-language address to send a
-    reader to.
+    The Saudi state publisher of the printed mushaf and official translations of
+    its meanings, part of the Ministry of Islamic Affairs in Madinah. Its
+    catalogue offers per-language PDF downloads. These can be large files,
+    sometimes over 500 MB.
   publisherByLang:
     ar: 'مجمع الملك فهد لطباعة المصحف الشريف بالمدينة المنورة (وزارة الشؤون الإسلامية السعودية)'
     es: 'Complejo Rey Fahd para la Impresión del Noble Corán, Medina (Ministerio saudí de Asuntos Islámicos)'
@@ -233,12 +224,18 @@
     hi: 'किंग फ़हद क़ुरआन मुद्रण परिसर, मदीना (सऊदी इस्लामी मामलों का मंत्रालय)'
     id: "Kompleks Percetakan Al-Qur'an Raja Fahd, Madinah (Kementerian Urusan Islam Arab Saudi)"
   notesByLang:
-    ar: 'الناشر الحكومي السعودي للمصحف المطبوع ولترجمات معانيه الرسمية، تابع لوزارة الشؤون الإسلامية في المدينة المنورة. وهو مذكور هنا للعلم فحسب، إذ لا يتيح فهرسه عنوانًا مستقلًا لكل لغة نُحيل القارئ إليه.'
-    es: 'El editor estatal saudí del mushaf impreso y de las traducciones oficiales de sus significados, dependiente del Ministerio de Asuntos Islámicos en Medina. Figura aquí solo para dejar constancia: su catálogo no ofrece una dirección por idioma a la que enviar al lector.'
-    fr: "L'éditeur d'État saoudien du mushaf imprimé et des traductions officielles de ses sens, rattaché au ministère des Affaires islamiques à Médine. Il figure ici pour mémoire : son catalogue n'offre aucune adresse par langue vers laquelle orienter le lecteur."
-    pt: 'A editora estatal saudita do mushaf impresso e das traduções oficiais de seus significados, ligada ao Ministério dos Assuntos Islâmicos em Medina. Está aqui apenas para registro: seu catálogo não oferece um endereço por idioma para onde enviar o leitor.'
-    de: 'Der saudische Staatsverlag des gedruckten Mushafs und der offiziellen Übersetzungen seiner Bedeutungen, Teil des Ministeriums für Islamische Angelegenheiten in Medina. Er steht hier nur der Vollständigkeit halber: Sein Katalog bietet keine Adresse je Sprache, auf die sich Lesende schicken ließen.'
-    ru: 'Государственное саудовское издательство печатного мусхафа и официальных переводов его смыслов, входит в Министерство по делам ислама в Медине. Здесь оно указано для полноты: в его каталоге нет отдельного адреса для каждого языка, куда можно было бы направить читателя.'
-    zh: '沙特官方的印本《古兰经》及其经义官方译本的出版机构，隶属麦地那的伊斯兰事务部。此处仅作记录列出：其目录没有可供分语言跳转的网址。'
-    hi: 'छपे हुए मुसहफ़ और उसके अर्थों के आधिकारिक अनुवादों का सऊदी सरकारी प्रकाशक, जो मदीना में इस्लामी मामलों के मंत्रालय का हिस्सा है। इसे यहाँ केवल दर्ज करने के लिए रखा गया है: इसकी सूची में हर भाषा के लिए अलग पता नहीं है जहाँ पाठक को भेजा जा सके।'
-    id: 'Penerbit negara Arab Saudi untuk mushaf cetak dan terjemahan resmi maknanya, bagian dari Kementerian Urusan Islam di Madinah. Dicantumkan di sini sebagai catatan saja: katalognya tidak menyediakan alamat per bahasa untuk dituju pembaca.'
+    ar: 'الناشر الحكومي السعودي للمصحف المطبوع ولترجمات معانيه الرسمية، تابع لوزارة الشؤون الإسلامية في المدينة المنورة. يتيح فهرسه تنزيل الترجمات بحسب اللغة بصيغة PDF. وقد تكون هذه الملفات كبيرة الحجم، إذ يتجاوز بعضها 500 ميغابايت.'
+    es: 'El editor estatal saudí del mushaf impreso y de las traducciones oficiales de sus significados, dependiente del Ministerio de Asuntos Islámicos en Medina. Su catálogo ofrece descargas en PDF por idioma. La traducción al español es una descarga PDF de gran tamaño, de unos 59 MB.'
+    fr: "L'éditeur d'État saoudien du mushaf imprimé et des traductions officielles de ses sens, rattaché au ministère des Affaires islamiques à Médine. Son catalogue propose des PDF à télécharger par langue. Ces fichiers peuvent être volumineux, certains dépassant 500 Mo."
+    pt: 'A editora estatal saudita do mushaf impresso e das traduções oficiais de seus significados, ligada ao Ministério dos Assuntos Islâmicos em Medina. Seu catálogo oferece PDFs para baixar por idioma. Os arquivos podem ser grandes, alguns com mais de 500 MB.'
+    de: 'Der saudische Staatsverlag des gedruckten Mushafs und der offiziellen Übersetzungen seiner Bedeutungen, Teil des Ministeriums für Islamische Angelegenheiten in Medina. Sein Katalog bietet PDF-Downloads nach Sprache. Die deutsche Übersetzung steht als große PDF-Datei zum Herunterladen bereit, etwa 444 MB.'
+    ru: 'Государственное саудовское издательство печатного мусхафа и официальных переводов его смыслов, входит в Министерство по делам ислама в Медине. В каталоге можно скачать переводы по языкам в формате PDF. Файлы бывают большими, иногда более 500 МБ.'
+    zh: '沙特官方的印本《古兰经》及其经义官方译本的出版机构，隶属沙特伊斯兰事务部，位于麦地那。目录按语言提供 PDF 下载。中文译本可下载为大型 PDF 文件，约 15 MB。'
+    hi: 'छपे हुए मुसहफ़ और उसके अर्थों के आधिकारिक अनुवादों का सऊदी सरकारी प्रकाशक, जो मदीना में इस्लामी मामलों के मंत्रालय का हिस्सा है। इसकी सूची में भाषा के अनुसार PDF डाउनलोड उपलब्ध हैं। हिंदी अनुवाद लगभग 230 MB की बड़ी PDF फ़ाइल के रूप में डाउनलोड किया जा सकता है।'
+    id: 'Penerbit negara Arab Saudi untuk mushaf cetak dan terjemahan resmi maknanya, bagian dari Kementerian Urusan Islam di Madinah. Katalognya menyediakan unduhan PDF menurut bahasa. Terjemahan bahasa Indonesia tersedia sebagai unduhan PDF besar, sekitar 584 MB.'
+  perLanguage:
+    es: https://qurancomplex.gov.sa/wp-content/uploads/isdarat/translations/spanish_nqt.pdf
+    de: https://qurancomplex.gov.sa/wp-content/uploads/isdarat/translations/german.pdf
+    zh: https://qurancomplex.gov.sa/wp-content/uploads/isdarat/translations/chinese-nqt-1.pdf
+    hi: https://qurancomplex.gov.sa/wp-content/uploads/isdarat/translations/hindi-1.pdf
+    id: https://qurancomplex.gov.sa/wp-content/uploads/isdarat/translations/indonesian-1.pdf
