@@ -32,7 +32,7 @@ um com a mesma instrução, adorar só a Deus, e cada um falando às condições
 concretas de quem o ouvia. Adão, Noé, Abraão, Moisés, Davi e Jesus aparecem no
 Alcorão como profetas, e o muçulmano é obrigado a crer em todos eles sem colocar
 um acima do outro. Muhammad, que a paz esteja com ele, e que em português
-também aparece como Maomé, viveu
+também aparece como Maomé ﷺ, viveu
 na Arábia do século VII e é entendido como o último dessa linhagem. Lida assim,
 a religião não começou no ano 610: é a mensagem que todo profeta carregou, agora
 em forma final e definitiva.

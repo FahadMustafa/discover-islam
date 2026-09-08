@@ -16,7 +16,7 @@ review:
 ---
 
 Muhammad, que a paz esteja com ele, nome que a tradição portuguesa também
-verteu como Maomé, nasceu em
+verteu como Maomé ﷺ, nasceu em
 Meca por volta do ano 570, no clã Hachim da tribo dos coraixitas, que mandava na
 cidade. Meca era uma praça de comércio e um lugar de peregrinação, construída em
 torno de um santuário antigo chamado Caaba, e as famílias de mercadores

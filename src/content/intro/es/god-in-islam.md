@@ -23,12 +23,14 @@ el propio idioma le cierra la puerta al panteón y a la consorte divina. Él, su
 y los demás masculinos aparecen en las traducciones por razones gramaticales, y
 los musulmanes no leen en ellos ningún género.
 
-El credo cabe en cuatro palabras árabes: _la ilaha illa Allah_, no hay más dios que
-Dios. A esto lo llaman _tawhid_, unicidad, y lo tratan como el eje sobre el que
-gira toda la religión. Decirlo con conciencia es lo que hace musulmana a una
-persona. Negarlo, o colocar algo junto a Dios como objeto de adoración, es lo
-único que el Corán describe como fuera del perdón para quien muere aferrado a
-ello.
+Las palabras _la ilaha illa Allah_, nada merece adoración salvo Dios, expresan
+el _tawhid_, la unicidad de Dios, la creencia central del islam. Son la primera
+mitad de la _shahada_, la declaración de fe. Una persona se hace musulmana al
+afirmar ambas partes con sinceridad y comprensión: «Doy testimonio de que nada
+merece adoración salvo Dios y doy testimonio de que Muhámmad es el mensajero de
+Dios». Negar la unicidad de Dios, o colocar algo junto a Él como objeto de
+adoración, es lo único que el Corán describe como fuera del perdón para quien
+muere aferrado a ello.
 
 La unicidad, aquí, va bastante más allá de contar hasta uno. Tiene varias caras.
 Dios existe. Es el único Señor, o sea el único creador, dueño y sostenedor de

@@ -25,12 +25,14 @@ langue elle-même refuse l’idée d’un panthéon ou d’une épouse divine. L
 apparaît en traduction pour des raisons grammaticales seulement, et les musulmans
 n’y lisent aucun genre.
 
-Le credo tient en quatre mots arabes : _lâ ilâha illâ Allâh_, il n’y a de dieu que
-Dieu. Les musulmans nomment cela _tawhîd_, l’unicité, et le traitent comme l’axe
-autour duquel tourne toute la religion. Le dire en le comprenant, c’est devenir
-musulman. Le nier, ou dresser quoi que ce soit à côté de Dieu comme objet
-d’adoration, est la seule chose que le Coran décrit comme hors de pardon pour qui
-meurt en s’y tenant.
+Les mots _lâ ilâha illâ Allâh_, rien ne mérite l’adoration sinon Dieu, expriment
+le _tawhîd_, l’unicité de Dieu, la croyance centrale de l’islam. Ils constituent
+la première moitié de la _chahâda_, l’attestation de foi. Une personne devient
+musulmane en affirmant les deux parties avec sincérité et compréhension :
+« J’atteste que rien ne mérite l’adoration sinon Dieu et j’atteste que Muhammad
+est le messager de Dieu. » Nier l’unicité de Dieu, ou placer quoi que ce soit
+à côté de Lui comme objet d’adoration, est la seule chose que le Coran décrit
+comme hors de pardon pour qui meurt en s’y tenant.
 
 L’unicité, ici, ne se réduit pas à compter jusqu’à un. Elle a plusieurs faces.
 Dieu existe. Il est le seul Seigneur, c’est-à-dire le seul créateur, propriétaire

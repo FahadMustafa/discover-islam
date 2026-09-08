@@ -21,10 +21,12 @@ refuses the idea of a pantheon or a divine consort. He, Him and His appear in
 translation for grammatical reasons only, and Muslims do not read gender into
 them.
 
-The creed is compressed into four Arabic words: _la ilaha illa Allah_, there is
-no god but God. Muslims call this _tawhid_, oneness, and treat it as the axis the
-whole religion turns on. Saying it with understanding is what makes a person a
-Muslim. Denying it, or setting anything alongside God as an object of worship,
+The words _la ilaha illa Allah_, nothing deserves worship except God, express
+_tawhid_, God's oneness, the central belief of Islam. They form the first half of
+the _shahadah_, the declaration of faith. A person becomes a Muslim by sincerely
+affirming both parts with understanding: "I bear witness that nothing deserves
+worship except God, and I bear witness that Muhammad is the messenger of God."
+Denying God's oneness, or setting anything alongside Him as an object of worship,
 is the one thing the Quran describes as beyond forgiveness for a person who dies
 holding to it.
 

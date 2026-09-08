@@ -78,7 +78,7 @@ defendida como islâmica é costume local que contraria a religião; casamento
 forçado e crime de honra são os exemplos de sempre, e as fontes citadas aqui os
 nomeiam assim. Cobrir a cabeça, o hijab, é obrigação religiosa no entendimento
 majoritário, e as mulheres ouvidas nessas fontes descrevem usá-lo como decisão
-que tomaram, não como decisão tomada por elas.
+que tomaram, não como uma decisão tomada por outras pessoas em seu lugar.
 
 ## Existem muçulmanos no Brasil e em Portugal?
 

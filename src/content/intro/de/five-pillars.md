@@ -40,10 +40,14 @@ Gemeinsam zu beten ist vorzuziehen, und alle wenden sich nach Mekka, wo die Kaab
 steht. Praktisch heißt das, dass der Arbeitstag von etwas zerschnitten wird, das
 mit Arbeit nichts zu tun hat, und das kommt dem Sinn der Sache nahe.
 
-**Die Pflichtabgabe, _Zakah_.** Einmal im Jahr gibt ein Muslim 2,5 Prozent des
-Vermögens ab, das er ein volles Jahr gehalten hat: Erspartes, Gold, Vieh,
-Ernteerträge, Handelsware. Es geht dabei um Vermögen und nicht um Einkommen.
-Empfänger sind die Armen, die Bedürftigen und die Verschuldeten. Muslimische
+**Die Pflichtabgabe, _Zakah_.** Muslime geben 2,5 Prozent des zakahpflichtigen
+Geldvermögens ab, etwa Bargeld, Gold, Silber und Handelsware, wenn es den
+Mindestwert (_Nisab_) erreicht und ein volles Mondjahr in ihrem Besitz bleibt.
+Es geht dabei um Vermögen und nicht um Einkommen. Für Feldfrüchte gelten andere
+Regeln: Die Abgabe wird bei der Ernte fällig und beträgt bei natürlicher
+Bewässerung 10 Prozent, bei kostenpflichtiger Bewässerung 5 Prozent. Für Vieh
+gelten eigene Mindestbestände und Abgabemengen. Die Zakah geht an Arme,
+Bedürftige und Verschuldete. Muslimische
 Autoren bestehen darauf, dass das keine Wohltätigkeit im Sinne einer freundlichen
 Gebärde ist. Der Gedanke darunter lautet, dass Vermögen Gott gehört und nur
 treuhänderisch gehalten wird, der Anteil ist also geschuldet. Was darüber
@@ -63,18 +67,17 @@ erheblicher Erleichterung.
 **Die Pilgerfahrt, _Hadsch_.** Einmal im Leben reist jeder erwachsene Muslim, der
 körperlich und finanziell dazu in der Lage ist, nach Mekka und verrichtet über
 mehrere Tage eine festgelegte Reihe von Riten. Jedes Jahr kommen Millionen aus
-allen Gegenden, die der Islam erreicht hat. Sie tragen einfaches, ungenähtes Tuch, was den
-sichtbaren Unterschied zwischen einem Bauarbeiter und einem Minister einebnet, und
-sie gehen Handlungen nach, die mit Abraham und seinem Sohn Ismael verbunden sind,
-die die Kaaba gemeinsam errichteten. Wer sich die Reise nicht leisten oder sie
+allen Gegenden, die der Islam erreicht hat. Männliche Pilger tragen einfache,
+ungenähte Tücher, wodurch der sichtbare Unterschied zwischen einem Bauarbeiter
+und einem Minister zurücktritt. Alle Pilger vollziehen Handlungen, die auf
+Abraham und seinen Sohn Ismael zurückgehen, die gemeinsam die Kaaba errichteten. Wer sich die Reise nicht leisten oder sie
 nicht sicher unternehmen kann, ist zu nichts verpflichtet, und es hängt keine
 Strafe daran.
 
 ## Was die fünf gemeinsam haben
 
 Jede kostet etwas Wirkliches: Zeit, Geld, Appetit, Bequemlichkeit, eine Reise um
-die halbe Welt. Keine kann jemand anderes für einen erledigen, und keine braucht
-eine Geistlichkeit zur Verwaltung, denn der Islam kennt keinen Priesterstand
+die halbe Welt. Keine braucht eine Geistlichkeit zur Verwaltung, denn der Islam kennt keinen Priesterstand
 zwischen einem Menschen und Gott. Ein Imam leitet ein Gebet und unterrichtet oft,
 aber er hat kein sakramentales Amt und kann niemanden von Sünden freisprechen.
 

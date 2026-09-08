@@ -15,11 +15,11 @@ review:
   date: '2026-09-07'
 ---
 
-Un mot d’abord sur le nom. Le français a longtemps dit Mahomet, forme héritée de
+Un mot d’abord sur le nom. Le français a longtemps dit Mahomet, paix et salut sur lui, forme héritée de
 l’italien et du turc ; les musulmans francophones et les ouvrages récents écrivent
-Muhammad, plus proche de l’arabe. C’est la forme retenue ici.
+Muhammad ﷺ, plus proche de l’arabe. C’est la forme retenue ici.
 
-Muhammad, paix et salut sur lui, naît à La Mecque vers 570, dans le clan hachémite de Quraych, la tribu
+Muhammad ﷺ naît à La Mecque vers 570, dans le clan hachémite de Quraych, la tribu
 qui tient la ville. La Mecque est alors une ville de commerce et un lieu de
 pèlerinage, bâtie autour d’un sanctuaire ancien appelé la Kaaba, et les familles
 marchandes y détiennent le pouvoir. Son père meurt avant sa naissance, sa mère

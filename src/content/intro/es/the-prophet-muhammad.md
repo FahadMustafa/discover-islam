@@ -15,7 +15,7 @@ review:
   date: '2026-09-07'
 ---
 
-Muhámmad, la paz sea con él, a quien el español tradicional llama Mahoma, nació en La Meca hacia el
+Muhámmad, la paz sea con él, a quien el español tradicional llama Mahoma ﷺ, nació en La Meca hacia el
 año 570, en el clan Hashim de los Quraish, la tribu que dirigía la ciudad. La
 Meca era plaza de comercio y sitio de peregrinación, levantada alrededor de un
 santuario antiguo llamado la Kaaba, y el poder estaba en manos de las familias de

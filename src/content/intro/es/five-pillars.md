@@ -42,10 +42,14 @@ El efecto práctico es que la jornada laboral queda partida en trozos por algo q
 no tiene ninguna relación con el trabajo, y eso se acerca bastante a la
 intención.
 
-**La parte obligatoria, _zakat_.** Una vez al año el musulmán entrega el 2,5 por
-ciento de la riqueza que ha tenido durante un año completo: ahorros, oro, ganado,
-cosechas, mercancías. Conviene fijarse en que se trata de riqueza y no de
-ingreso. Va a los pobres, a los necesitados y a los endeudados. Los autores
+**La parte obligatoria, _zakat_.** El musulmán entrega el 2,5 por ciento del
+patrimonio sujeto al zakat, como dinero, oro, plata y mercancías, cuando alcanza
+el umbral mínimo (_nisab_) y lo ha conservado durante un año lunar completo.
+Se calcula sobre el patrimonio, no sobre los ingresos. Las cosechas tienen
+otras reglas: se paga al recogerlas, un 10 por ciento si reciben agua de forma
+natural o un 5 por ciento si el riego tiene un coste. El ganado tiene sus
+propios umbrales y cantidades que entregar. El zakat va a los pobres, a los
+necesitados y a los endeudados. Los autores
 musulmanes insisten en que esto no es caridad en el sentido de un gesto amable.
 Debajo está la idea de que la riqueza es de Dios y se tiene en depósito, así que
 esa parte se debe. Dar por encima tiene otro nombre, _sádaqa_, y es voluntario.
@@ -62,16 +66,15 @@ mes cierra con el Eid al-Fitr, un día de visitas, regalos y alivio considerable
 **La peregrinación, _hayy_.** Una vez en la vida, todo musulmán adulto que pueda
 física y económicamente viaja a La Meca y cumple un conjunto fijo de ritos a lo
 largo de varios días. Cada año llegan millones desde todos los lugares a los que
-llegó el islam. Visten telas sencillas sin costura, lo que aplana la diferencia
-visible entre un peón y un ministro, y repiten actos asociados a Abraham y a su
-hijo Ismael, que levantaron juntos la Kaaba. Quien no pueda costear el viaje o
+llegó el islam. Los hombres visten telas sencillas sin costura, lo que reduce
+la diferencia visible entre un peón y un ministro. Todos los peregrinos repiten
+actos asociados a Abraham y a su hijo Ismael, que levantaron juntos la Kaaba. Quien no pueda costear el viaje o
 hacerlo con seguridad no tiene obligación ninguna, y no hay penalización.
 
 ## Qué tienen en común los cinco
 
 Cada uno cuesta algo real: tiempo, dinero, apetito, comodidad, un viaje al otro
-lado del mundo. Ninguno se puede cumplir por delegación y ninguno necesita un
-clero que lo administre, porque en el islam no hay sacerdocio entre la persona y
+lado del mundo. Ninguno necesita un clero que lo administre, porque en el islam no hay sacerdocio entre la persona y
 Dios. Un imán dirige la oración y a menudo enseña, pero no ocupa cargo
 sacramental ni puede absolver a nadie.
 

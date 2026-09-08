@@ -22,13 +22,14 @@ sebagian dari argumennya sendiri. Dalam bahasa Arab, _Allah_ tidak punya bentuk
 jamak dan tidak punya bentuk perempuan, sehingga bahasanya sendiri menolak
 gagasan tentang banyak tuhan atau tentang pendamping ilahi.
 
-Akidahnya dipadatkan dalam empat kata Arab: _la ilaha illa Allah_, tiada tuhan
-selain Allah. Umat Muslim menyebut hal ini _tauhid_, keesaan, dan
-memperlakukannya sebagai poros yang menjadi tumpuan seluruh agama.
-Mengucapkannya dengan paham itulah yang menjadikan seseorang Muslim.
-Mengingkarinya, atau menempatkan sesuatu di samping Allah sebagai sasaran
-ibadah, adalah satu-satunya hal yang disebut Al-Qur'an tidak diampuni bagi orang
-yang mati dalam keadaan itu.
+Kalimat _la ilaha illa Allah_, tidak ada yang berhak disembah selain Allah,
+menyatakan _tauhid_, keesaan Allah, pokok akidah Islam. Kalimat ini merupakan
+bagian pertama dari dua kalimat syahadat. Seseorang menjadi Muslim dengan
+mengucapkan keduanya secara tulus serta memahami dan meyakini maknanya:
+"Aku bersaksi bahwa tidak ada yang berhak disembah selain Allah, dan aku
+bersaksi bahwa Muhammad adalah utusan Allah." Mengingkari keesaan Allah atau
+menyembah sesuatu selain-Nya adalah satu-satunya hal yang disebut Al-Qur'an
+tidak diampuni bagi orang yang meninggal dalam keadaan itu.
 
 Keesaan di sini berarti lebih dari sekadar berhitung sampai satu. Ia punya
 beberapa sisi. Allah ada. Dia satu-satunya Tuhan, artinya satu-satunya pencipta,

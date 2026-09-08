@@ -38,10 +38,14 @@ preferível, e todos se voltam para Meca, onde fica a Caaba. O efeito prático �
 que o dia de trabalho fica cortado em pedaços por algo que não tem relação
 nenhuma com o trabalho, o que é bem perto do objetivo.
 
-**A parcela obrigatória, _zakat_.** Uma vez por ano o muçulmano entrega 2,5 por
-cento do patrimônio que manteve por um ano completo: poupança, ouro, rebanho,
-produção agrícola, mercadorias. Repare que é patrimônio, não renda. Vai para os
-pobres, os necessitados e os endividados. Os autores muçulmanos insistem que isso
+**A parcela obrigatória, _zakat_.** O muçulmano entrega 2,5 por cento dos bens
+sujeitos ao zakat, como dinheiro, ouro, prata e mercadorias, quando atingem o
+limite mínimo (_nisab_) e permanecem em sua posse por um ano lunar completo.
+O cálculo é sobre o patrimônio, não sobre a renda. A produção agrícola segue
+outras regras: a parcela é devida na colheita, à taxa de 10 por cento quando a
+água vem de fontes naturais, como a chuva, ou de 5 por cento quando a irrigação
+tem custo. Os rebanhos têm seus próprios limites e quantidades a entregar.
+O zakat vai para os pobres, os necessitados e os endividados. Os autores muçulmanos insistem que isso
 não é caridade no sentido de um gesto bondoso. A ideia por baixo é que a riqueza
 pertence a Deus e está em confiança com quem a detém, então a parcela é devida.
 Dar além disso tem outro nome, _sadaqa_, e é voluntário.
@@ -58,16 +62,15 @@ Eid al-Fitr, um dia de visitas, presentes e alívio considerável.
 **A peregrinação, _hajj_.** Uma vez na vida, todo muçulmano adulto que tenha
 condições físicas e financeiras viaja a Meca e cumpre um conjunto fixo de ritos
 ao longo de vários dias. Milhões chegam a cada ano, de todo lugar aonde o islã
-chegou. Vestem panos simples e sem costura, o que apaga a diferença visível entre
-um trabalhador braçal e um ministro, e refazem atos associados a Abraão e a seu
-filho Ismael, que construíram a Caaba juntos. Quem não pode pagar a viagem nem
+chegou. Os homens vestem panos simples e sem costura, o que reduz a diferença
+visível entre um trabalhador braçal e um ministro. Todos os peregrinos refazem
+atos associados a Abraão e a seu filho Ismael, que construíram a Caaba juntos. Quem não pode pagar a viagem nem
 fazê-la com segurança não tem obrigação nenhuma, e não há penalidade associada.
 
 ## O que os cinco têm em comum
 
 Cada um custa algo de verdade: tempo, dinheiro, apetite, conforto, uma viagem
-até o outro lado do mundo. Nenhum pode ser cumprido por procuração, e nenhum
-exige um clero para administrá-lo, porque o islã não tem sacerdócio entre a
+até o outro lado do mundo. Nenhum exige um clero para administrá-lo, porque o islã não tem sacerdócio entre a
 pessoa e Deus. O imame conduz a oração e muitas vezes ensina, mas não ocupa
 cargo sacramental e não pode absolver ninguém.
 

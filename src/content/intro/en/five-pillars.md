@@ -7,6 +7,10 @@ sources:
     url: https://islamhouse.com/en/articles/427555/
   - title: 'What is Islam? (IslamHouse)'
     url: https://islamhouse.com/en/articles/426142/
+  - title: 'La zakat, detailed rules in French (IslamHouse)'
+    url: https://islamhouse.com/fr/articles/77277/
+  - title: 'Quran 6:141: dues at harvest (QuranEnc)'
+    url: https://quranenc.com/en/browse/english_saheeh/6/141
 review:
   status: reviewed
   reviewer: Fahad Mustafa
@@ -33,10 +37,13 @@ and everyone faces Mecca, where the Kaaba stands. The practical effect is that
 the working day gets cut into pieces by something with no relation to work, which
 is close to the point.
 
-**The obligatory share, _zakah_.** Once a year a Muslim gives away 2.5 percent
-of the wealth they have held for a full year: savings, gold, livestock,
-agricultural produce, trade goods. Note that this is wealth rather than income.
-It goes to the poor, the needy and the indebted. Muslim writers are firm that
+**The obligatory share, _zakah_.** Muslims pay 2.5 percent on qualifying monetary
+wealth, including cash, gold, silver and trade goods, once it reaches the minimum
+threshold (_nisab_) and has been held for a full lunar year. This is a share of
+wealth rather than income. Crops have different rules: payment is due at harvest,
+at 10 percent for naturally watered crops or 5 percent for crops irrigated at a
+cost. Livestock has its own thresholds and amounts due. Zakah goes to the poor,
+the needy and the indebted. Muslim writers are firm that
 this is not charity in the sense of a kind gesture. The idea underneath it is
 that wealth belongs to God and is held in trust, so the share is owed. Giving
 beyond it has its own name, _sadaqah_, and is voluntary.
@@ -53,18 +60,17 @@ visiting, gifts and considerable relief.
 **The pilgrimage, _hajj_.** Once in a lifetime, every adult Muslim who is
 physically and financially able travels to Mecca and performs a fixed set of
 rites over several days. Millions come each year from everywhere Islam has
-reached. They wear plain unstitched cloth, which flattens the visible difference
-between a labourer and a minister, and they retrace acts associated with
-Abraham and his son Ishmael, who built the Kaaba together. Anyone who cannot
+reached. Male pilgrims wear plain unstitched cloth, which reduces the visible
+difference between a labourer and a minister. All pilgrims retrace acts associated
+with Abraham and his son Ishmael, who built the Kaaba together. Anyone who cannot
 afford or safely make the journey is under no obligation, and there is no
 penalty attached.
 
 ## What the five have in common
 
 Each one costs something real: time, money, appetite, comfort, a journey across
-the world. None can be performed by proxy, and none requires a clergy to
-administer it, because Islam has no priesthood standing between a person and
-God. An imam leads a prayer and often teaches, but he holds no sacramental
+the world. None requires a clergy to administer it, because Islam has no
+priesthood standing between a person and God. An imam leads a prayer and often teaches, but he holds no sacramental
 office and cannot absolve anyone.
 
 Muslims usually learn the pillars alongside the six articles of faith, and the

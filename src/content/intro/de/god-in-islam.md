@@ -24,12 +24,14 @@ mehreren Göttern oder einer göttlichen Gefährtin. Dass in Übersetzungen Er, 
 und Sein erscheinen, hat rein grammatische Gründe. Muslime lesen kein Geschlecht
 hinein.
 
-Das Bekenntnis passt in vier arabische Wörter: _lā ilāha illā llāh_, es gibt
-keinen Gott außer Gott. Muslime nennen das _Tauhid_, Einheit, und behandeln es
-als die Achse, um die sich die ganze Religion dreht. Diesen Satz mit Verständnis
-zu sprechen macht einen Menschen zum Muslim. Ihn zu leugnen oder etwas anderes
-neben Gott als Gegenstand der Anbetung zu setzen, ist das Einzige, was der Koran
-für einen Menschen, der daran festhält, als unverzeihlich beschreibt.
+Die Worte _lā ilāha illā llāh_, niemandem außer Gott gebührt Anbetung, drücken
+den _Tauhid_ aus, die Einheit Gottes, den zentralen Glauben des Islams. Sie
+bilden die erste Hälfte der _Schahada_, des Glaubensbekenntnisses. Ein Mensch
+wird Muslim, indem er beide Teile aufrichtig und mit Verständnis bezeugt:
+„Ich bezeuge, dass niemandem außer Gott Anbetung gebührt, und ich bezeuge,
+dass Muhammad der Gesandte Gottes ist.“ Gottes Einheit zu leugnen oder etwas
+anderes neben Ihm anzubeten, ist das Einzige, was der Koran für jemanden,
+der daran bis zum Tod festhält, als unverzeihlich beschreibt.
 
 Einheit bedeutet in dieser Tradition mehr als bis eins zu zählen. Sie hat mehrere
 Seiten. Gott ist. Er ist der einzige Herr, also der einzige Schöpfer, Eigentümer

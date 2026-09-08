@@ -24,12 +24,14 @@ que a própria língua recusa a ideia de um panteão ou de uma consorte divina. 
 pronomes masculinos aparecem nas traduções por razões gramaticais, e os
 muçulmanos não leem gênero neles.
 
-O credo cabe em poucas palavras: _la ilaha illa Allah_, não há divindade além de
-Deus. Os muçulmanos chamam isso de _tawhid_, unicidade, e o tratam como o eixo em
-torno do qual a religião inteira gira. Dizer essa frase com entendimento é o que
-faz de alguém um muçulmano. Negá-la, ou colocar algo ao lado de Deus como objeto
-de adoração, é a única coisa que o Alcorão descreve como fora do perdão para
-quem morre nessa condição.
+As palavras _la ilaha illa Allah_, nada merece adoração além de Deus, expressam
+o _tawhid_, a unicidade de Deus, a crença central do islã. Elas formam a primeira
+metade da _chahada_, o testemunho de fé. Uma pessoa se torna muçulmana ao afirmar
+as duas partes com sinceridade e entendimento: "Testemunho que nada merece
+adoração além de Deus e testemunho que Muhammad é o mensageiro de Deus."
+Negar a unicidade de Deus, ou colocar algo ao lado d’Ele como objeto de adoração,
+é a única coisa que o Alcorão descreve como fora do perdão para quem morre nessa
+condição.
 
 Unicidade, aqui, é mais do que contar até um. Tem vários lados. Deus existe. Ele
 é o único Senhor, quer dizer, o único criador, dono e sustentador de tudo, e não

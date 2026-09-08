@@ -43,9 +43,13 @@ ce qui est à peu près le but.
 
 ## Donner, jeûner, partir
 
-**La part obligatoire, _zakât_.** Une fois l’an, un musulman donne 2,5 % de la
-richesse qu’il détient depuis une année pleine : épargne, or, bétail, récoltes,
-marchandises. Notez qu’il s’agit de richesse et non de revenu. Elle va aux pauvres,
+**La part obligatoire, _zakât_.** Un musulman verse 2,5 % du patrimoine soumis
+à la zakât, notamment l’argent, l’or, l’argent métal et les marchandises, lorsque
+ce patrimoine atteint le seuil minimum (_nissâb_) et qu’il le détient depuis une
+année lunaire entière. Le calcul porte sur le patrimoine, non sur le revenu.
+Les cultures suivent d’autres règles : la part est due à la récolte, à hauteur
+de 10 % si l’eau vient naturellement ou de 5 % si l’irrigation entraîne des frais.
+Le bétail a ses propres seuils et quantités à donner. La zakât va aux pauvres,
 aux nécessiteux et aux endettés. Les auteurs musulmans sont fermes : ce n’est pas
 de la charité au sens d’un geste aimable. L’idée en dessous est que la richesse
 appartient à Dieu et n’est détenue qu’en dépôt, si bien que cette part est due. Ce
@@ -64,17 +68,18 @@ cadeaux et d’un soulagement considérable.
 **Le pèlerinage, _hajj_.** Une fois dans la vie, tout musulman adulte physiquement
 et financièrement capable se rend à La Mecque et accomplit une série de rites fixés
 sur plusieurs jours. Des millions de personnes viennent chaque année de partout où
-l’islam est parvenu. Ils portent un tissu simple et non cousu, ce qui aplatit la
-différence visible entre un ouvrier et un ministre, et ils refont des gestes
-associés à Abraham et à son fils Ismaël, qui bâtirent la Kaaba ensemble. Qui ne
+l’islam est parvenu. Les hommes portent de simples pièces de tissu non cousues,
+ce qui réduit la différence visible entre un ouvrier et un ministre. Tous les
+pèlerins refont des gestes associés à Abraham et à son fils Ismaël, qui bâtirent
+la Kaaba ensemble. Qui ne
 peut ni payer le voyage ni le faire en sécurité n’y est pas tenu, et aucune peine
 n’y est attachée.
 
 ## Ce que les cinq ont en commun
 
 Chacun coûte quelque chose de réel : du temps, de l’argent, de l’appétit, du
-confort, un voyage à l’autre bout du monde. Aucun ne peut être accompli par
-procuration, et aucun n’exige un clergé pour l’administrer, car l’islam n’a pas de
+confort, un voyage à l’autre bout du monde. Aucun n’exige un clergé pour
+l’administrer, car l’islam n’a pas de
 sacerdoce entre une personne et Dieu. Un imam conduit la prière et enseigne
 souvent, mais il ne détient aucune charge sacramentelle et ne peut absoudre
 personne.
