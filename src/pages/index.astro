@@ -18,7 +18,11 @@ import '../styles/global.css';
 const alternates = buildAlternates({ path: '', availableIn: LANG_CODES, xDefault: 'root' });
 ---
 
-<html lang="en" dir="ltr" style="--font-body:'Salawat', 'Literata Variable', Georgia, serif">
+<html
+  lang="en"
+  dir="ltr"
+  style="--font-body:'Salawat', 'Literata Variable', 'Literata Fallback', 'Literata Times Fallback', Georgia, serif"
+>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -37,8 +41,11 @@ const alternates = buildAlternates({ path: '', availableIn: LANG_CODES, xDefault
         function reflect() {
           var dark = root.dataset.theme === 'dark' || (!root.dataset.theme && media.matches);
           root.classList.toggle('is-dark', dark);
+          var button = document.querySelector('[data-theme-toggle]');
+          if (button) button.setAttribute('aria-pressed', String(dark));
         }
         reflect();
+        document.addEventListener('DOMContentLoaded', reflect, { once: true });
         media.addEventListener('change', reflect);
         document.addEventListener('click', function (event) {
           var button = event.target.closest('[data-theme-toggle]');
@@ -68,7 +75,11 @@ const alternates = buildAlternates({ path: '', availableIn: LANG_CODES, xDefault
     <meta property="og:url" content={`${SITE_URL}/`} />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content={ogLocale(DEFAULT_LANG)} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={`${SITE_URL}/og-image.png`} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="discover-islam.com in gold on a lapis blue background" />
+    <meta name="twitter:card" content="summary_large_image" />
     <script is:inline type="application/ld+json" set:html={JSON.stringify(organizationSchema())} />
     <Analytics />
   </head>

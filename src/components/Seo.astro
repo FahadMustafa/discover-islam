@@ -10,7 +10,14 @@
  */
 import type { LangCode } from '../i18n/languages.ts';
 import { useTranslations } from '../i18n/ui/index.ts';
-import { type JsonLd, type XDefault, buildAlternates, ogLocale, pageUrl } from '../lib/seo.ts';
+import {
+  type JsonLd,
+  type XDefault,
+  SITE_URL,
+  buildAlternates,
+  ogLocale,
+  pageUrl,
+} from '../lib/seo.ts';
 
 interface Props {
   readonly lang: LangCode;
@@ -78,7 +85,11 @@ const alternates = buildAlternates({ path, availableIn, xDefault });
 {!noindex && <meta property="og:url" content={canonical} />}
 <meta property="og:type" content={ogType} />
 <meta property="og:locale" content={ogLocale(lang)} />
-<meta name="twitter:card" content="summary" />
+<meta property="og:image" content={`${SITE_URL}/og-image.png`} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="discover-islam.com in gold on a lapis blue background" />
+<meta name="twitter:card" content="summary_large_image" />
 
 {
   // Structured data, not client JavaScript: no code runs from these blocks.

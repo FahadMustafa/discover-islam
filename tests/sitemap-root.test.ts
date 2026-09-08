@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { SITE_URL } from '../src/lib/seo.ts';
+import { buildAlternates, SITE_URL } from '../src/lib/seo.ts';
 import { addRootToSitemap } from '../src/lib/sitemap-root.ts';
 
 const URLSET =
@@ -29,11 +29,46 @@ describe('addRootToSitemap', () => {
     expect(arHome?.[2]).toContain(`hreflang="x-default" href="${SITE_URL}/"`);
   });
 
-  it('leaves pages outside the home cluster alone', () => {
-    const quran = /<url><loc>https:\/\/discover-islam\.com\/en\/quran\/<\/loc>(.*?)<\/url>/.exec(
-      addRootToSitemap(URLSET),
+  it('adds English x-default to every non-home cluster, matching HTML alternates', () => {
+    const input = URLSET.replace(
+      '</urlset>',
+      `<url><loc>${SITE_URL}/ar/quran/</loc></url></urlset>`,
     );
-    expect(quran?.[1]).toBe('');
+    const xml = addRootToSitemap(input);
+    const expected = buildAlternates({ path: 'quran/', availableIn: ['en', 'ar'], xDefault: 'en' });
+    for (const lang of ['en', 'ar']) {
+      const node = xml.split(`<loc>${SITE_URL}/${lang}/quran/</loc>`)[1]?.split('</url>')[0];
+      for (const { hreflang, href } of expected) {
+        expect(node).toContain(`hreflang="${hreflang}" href="${href}"`);
+      }
+    }
+  });
+
+  it('does not invent an English alternate for a cluster without an English page', () => {
+    const input = URLSET.replace(
+      '</urlset>',
+      `<url><loc>${SITE_URL}/ar/intro/faith/</loc></url></urlset>`,
+    );
+    const node = addRootToSitemap(input)
+      .split(`<loc>${SITE_URL}/ar/intro/faith/</loc>`)[1]
+      ?.split('</url>')[0];
+    expect(node).toContain(`hreflang="ar" href="${SITE_URL}/ar/intro/faith/"`);
+    expect(node).not.toContain('x-default');
+    expect(node).not.toContain('hreflang="en"');
+  });
+
+  it('repairs alternates even when the root chooser already exists, preserving other metadata', () => {
+    const input = URLSET.replace(
+      '</urlset>',
+      `<url><loc>${SITE_URL}/</loc></url></urlset>`,
+    ).replace(
+      `<loc>${SITE_URL}/en/quran/</loc>`,
+      `<loc>${SITE_URL}/en/quran/</loc><lastmod>2026-09-08</lastmod>`,
+    );
+    const output = addRootToSitemap(input);
+    expect(output).toContain(`hreflang="x-default" href="${SITE_URL}/en/quran/"`);
+    expect(output).toContain('<lastmod>2026-09-08</lastmod>');
+    expect(addRootToSitemap(output)).toBe(output);
   });
 
   it('is idempotent, so a re-run never duplicates the root entry', () => {

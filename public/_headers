@@ -1,12 +1,20 @@
 # Cloudflare Pages headers. Astro fingerprints everything under /_astro with a
-# content hash, and the salawat font is versioned by hand, so both can be
-# cached for a year and served from the edge on the second visit.
+# content hash. The salawat font and Quran mark also have content hashes in
+# their filenames; keep those hashes in sync when replacing the assets.
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
 
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
 
+/quran-mark.9a661f97e0d6.svg
+  Cache-Control: public, max-age=31536000, immutable
+
+# Hash of the exact built theme bootstrap, identical on every page. Recompute
+# from dist HTML after changing the inline script in Base.astro or index.astro.
 /*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-9Xmsq3nyGFB7f0s4/3OlmXNZuqyiVhR0ZQVNEdWgB3o=' https://static.cloudflareinsights.com; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Frame-Options: DENY
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin

@@ -91,7 +91,7 @@ visual changes with a real render (puppeteer-core against the cached Chrome at
   by `Base.astro`; never move them to a `:root` rule. Logical CSS properties
   only, so RTL needs no overrides.
 - Fonts: Literata (Latin/Cyrillic), Amiri (Arabic), Tiro Devanagari Hindi,
-  system CJK. `public/fonts/amiri-salawat.woff` holds only U+FDFA and sits
+  system CJK. `public/fonts/amiri-salawat.<hash>.woff` (content-hashed, rename on change) holds only U+FDFA and sits
   first in every stack so ﷺ renders everywhere.
 - Client JS: only the inline theme-toggle bootstrap in `Base.astro` and
   `src/pages/index.astro`. Keep it that way.

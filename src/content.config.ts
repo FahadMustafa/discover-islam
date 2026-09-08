@@ -24,7 +24,7 @@ const review = z.discriminatedUnion('status', [
     status: z.literal('reviewed'),
     reviewer: z.string().min(1),
     /** ISO calendar date, e.g. '2026-09-06'. */
-    date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'must be a date in YYYY-MM-DD form'),
+    date: z.iso.date('must be a valid calendar date in YYYY-MM-DD form'),
   }),
 ]);
 
