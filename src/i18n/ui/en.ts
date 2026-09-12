@@ -40,7 +40,10 @@ export const en = {
   darkTheme: 'Dark theme',
   readMore: 'Read more',
   showLicense: 'Licence terms',
-  quranCalloutNote: 'Every translation we link to, and who published it.',
+  quranMoreLanguages:
+    'The Quran Encyclopedia publishes translations in many more languages than this site covers.',
+  quranMoreLanguagesLink: 'See all languages',
+  quranCta: 'Choose a translation',
   sourcesIntroHeading: 'Cited on the introduction pages',
   artworkHeading: 'Artwork',
   artworkQuranNote:

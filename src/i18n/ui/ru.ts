@@ -41,7 +41,10 @@ export const ru = {
   darkTheme: 'Тёмная тема',
   readMore: 'Читать дальше',
   showLicense: 'Условия лицензии',
-  quranCalloutNote: 'Каждый перевод, на который мы ссылаемся, и кто его издал.',
+  quranMoreLanguages:
+    'Энциклопедия Священного Корана публикует переводы на гораздо большее число языков, чем охватывает этот сайт.',
+  quranMoreLanguagesLink: 'Все языки',
+  quranCta: 'Выбрать перевод',
   sourcesIntroHeading: 'Цитируется на страницах введения',
   artworkHeading: 'Иллюстрации',
   artworkQuranNote: 'Знак Корана работы Viiticus с Викисклада, перерисован в один цвет.',

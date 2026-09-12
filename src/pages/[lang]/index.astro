@@ -1,16 +1,21 @@
 ---
 /**
- * Language home: the hero, then the introduction in reading order, then a
- * pointer to the Quran page — which is the thing most people arrive wanting.
+ * Language home: the Quran first, as the hero, because that is the thing most
+ * people arrive wanting; then the introduction in reading order.
  */
 import type { GetStaticPaths } from 'astro';
 
 import Hero from '../../components/Hero.astro';
-import QuranMark from '../../components/QuranMark.astro';
 import Base from '../../layouts/Base.astro';
 import { LANGUAGES, toLangCode } from '../../i18n/languages.ts';
 import { useTranslations } from '../../i18n/ui/index.ts';
-import { SHOW_DRAFTS, getIntroPagesFor, isDraft, parseIntroId } from '../../lib/content.ts';
+import {
+  SHOW_DRAFTS,
+  getIntroPagesFor,
+  getQuranCatalogueUrl,
+  isDraft,
+  parseIntroId,
+} from '../../lib/content.ts';
 import { organizationSchema } from '../../lib/seo.ts';
 
 export const getStaticPaths = (() =>
@@ -19,13 +24,20 @@ export const getStaticPaths = (() =>
 const lang = toLangCode(Astro.params.lang);
 const t = useTranslations(lang);
 const pages = await getIntroPagesFor(lang);
+const catalogueUrl = await getQuranCatalogueUrl(lang);
 // No `title` below: a language home is titled with the wordmark alone, not
 // "Home · Discover Islam".
 ---
 
 <Base lang={lang} description={t.siteTagline} xDefault="root" jsonLd={[organizationSchema()]}>
   <div class="shell">
-    <Hero title={t.siteTitle} tagline={t.siteTagline} />
+    <Hero title={t.quranHeading} tagline={t.quranIntro}>
+      <p class="hero__cta"><a href={`/${lang}/quran/`}>{t.quranCta}</a></p>
+      <p class="hero__more">
+        {t.quranMoreLanguages}{' '}
+        <a href={catalogueUrl} rel="external">{t.quranMoreLanguagesLink}</a>
+      </p>
+    </Hero>
 
     <section class="home-section">
       <h2 class="rosette">{t.introHeading}</h2>
@@ -46,15 +58,6 @@ const pages = await getIntroPagesFor(lang);
           </ol>
         )
       }
-    </section>
-
-    <section class="home-section feature">
-      <QuranMark class="feature__art" />
-      <div class="feature__body">
-        <h2>{t.quranHeading}</h2>
-        <p>{t.quranCalloutNote}</p>
-        <p class="feature__cta"><a href={`/${lang}/quran/`}>{t.navQuran}</a></p>
-      </div>
     </section>
   </div>
 </Base>

@@ -78,3 +78,17 @@ export async function getQuranSourcesFor(
     return url === undefined ? [] : [{ source, url }];
   });
 }
+
+/** The source id whose catalogue covers far more languages than this site. */
+const CATALOGUE_SOURCE_ID = 'quran-encyclopedia-noor';
+
+/**
+ * Where to send a reader whose language we do not cover: the QuranEnc home
+ * page in the reader's language when one exists, otherwise its English home.
+ */
+export async function getQuranCatalogueUrl(lang: LangCode): Promise<string> {
+  const sources = await getAllQuranSources();
+  const source = sources.find((entry) => entry.id === CATALOGUE_SOURCE_ID);
+  if (source === undefined) throw new Error(`Quran source ${CATALOGUE_SOURCE_ID} is missing`);
+  return source.data.catalogueByLang?.[lang] ?? source.data.url;
+}

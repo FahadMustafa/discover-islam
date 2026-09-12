@@ -41,7 +41,10 @@ export const hi = {
   darkTheme: 'गहरी थीम',
   readMore: 'और पढ़िए',
   showLicense: 'लाइसेंस की शर्तें',
-  quranCalloutNote: 'हर वह अनुवाद जिससे हम जोड़ते हैं, और उसका प्रकाशक कौन है।',
+  quranMoreLanguages:
+    'पवित्र क़ुरआन विश्वकोश इस साइट से कहीं अधिक भाषाओं में अनुवाद प्रकाशित करता है।',
+  quranMoreLanguagesLink: 'सभी भाषाएँ देखें',
+  quranCta: 'अनुवाद चुनें',
   sourcesIntroHeading: 'परिचय के पन्नों पर उद्धृत',
   artworkHeading: 'चित्र',
   artworkQuranNote:

@@ -1,7 +1,8 @@
 ---
 /**
- * The language home's opening: the site name and one line of orientation,
- * with a band of geometric art beside them.
+ * The language home's opening: the Quran, the thing most people came for,
+ * with a band of geometric art beside it. Callers pass the heading and the
+ * line beneath it and slot in the call to action.
  *
  * The art is the classic eight-fold pattern found on Quran frontispieces and
  * mosque tilework: eight-point stars (khatim) whose points extend into a
@@ -85,6 +86,7 @@ const { title, tagline } = Astro.props;
   <div class="hero__text">
     <h1>{title}</h1>
     <p>{tagline}</p>
+    <slot />
   </div>
 
   <div class="hero__art" aria-hidden="true">

@@ -42,7 +42,10 @@ export const id = {
   darkTheme: 'Tema gelap',
   readMore: 'Selengkapnya',
   showLicense: 'Ketentuan lisensi',
-  quranCalloutNote: 'Setiap terjemahan yang kami tautkan, dan siapa penerbitnya.',
+  quranMoreLanguages:
+    "Ensiklopedia Al-Qur'an menerbitkan terjemahan dalam jauh lebih banyak bahasa daripada yang tersedia di situs ini.",
+  quranMoreLanguagesLink: 'Lihat semua bahasa',
+  quranCta: 'Pilih terjemahan',
   sourcesIntroHeading: 'Dikutip pada halaman pengantar',
   artworkHeading: 'Ilustrasi',
   artworkQuranNote:

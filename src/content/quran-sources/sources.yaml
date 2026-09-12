@@ -62,6 +62,17 @@
     zh: https://quranenc.com/en/browse/chinese_makin
     hi: https://quranenc.com/en/browse/hindi_omari
     id: https://quranenc.com/en/browse/indonesian_affairs
+  # Localised home pages, checked 2026-09-12. No /ru/home (404), so Russian
+  # falls back to `url`.
+  catalogueByLang:
+    ar: https://quranenc.com/ar/home
+    es: https://quranenc.com/es/home
+    fr: https://quranenc.com/fr/home
+    pt: https://quranenc.com/pt/home
+    de: https://quranenc.com/de/home
+    zh: https://quranenc.com/zh/home
+    hi: https://quranenc.com/hi/home
+    id: https://quranenc.com/id/home
 
 - id: islamhouse
   name: IslamHouse

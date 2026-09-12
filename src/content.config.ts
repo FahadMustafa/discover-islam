@@ -74,6 +74,11 @@ const quranSources = defineCollection({
      * URLs were never confirmed simply omits it and stays on the Sources page.
      */
     perLanguage: z.partialRecord(z.enum(LANG_CODES), z.url()).optional(),
+    /**
+     * The source's own localised catalogue page, for readers whose language
+     * this site does not cover. Falls back to `url` when a language is missing.
+     */
+    catalogueByLang: z.partialRecord(z.enum(LANG_CODES), z.url()).optional(),
   }),
 });
 

@@ -41,7 +41,10 @@ export const pt = {
   darkTheme: 'Tema escuro',
   readMore: 'Leia mais',
   showLicense: 'Termos da licença',
-  quranCalloutNote: 'Todas as traduções que indicamos, e quem as publicou.',
+  quranMoreLanguages:
+    'A Enciclopédia do Nobre Alcorão publica traduções em muitos mais idiomas do que este site abrange.',
+  quranMoreLanguagesLink: 'Ver todos os idiomas',
+  quranCta: 'Escolha uma tradução',
   sourcesIntroHeading: 'Citado nas páginas de introdução',
   artworkHeading: 'Ilustrações',
   artworkQuranNote:

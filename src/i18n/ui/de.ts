@@ -41,7 +41,10 @@ export const de = {
   darkTheme: 'Dunkles Design',
   readMore: 'Weiterlesen',
   showLicense: 'Lizenzbedingungen',
-  quranCalloutNote: 'Jede Übersetzung, die wir verlinken, und wer sie herausgegeben hat.',
+  quranMoreLanguages:
+    'Die Enzyklopädie des edlen Korans veröffentlicht Übersetzungen in weit mehr Sprachen, als diese Website abdeckt.',
+  quranMoreLanguagesLink: 'Alle Sprachen ansehen',
+  quranCta: 'Übersetzung wählen',
   sourcesIntroHeading: 'Auf den Einführungsseiten zitiert',
   artworkHeading: 'Illustrationen',
   artworkQuranNote: 'Koran-Zeichen von Viiticus, aus Wikimedia Commons, einfarbig neu gezeichnet.',
