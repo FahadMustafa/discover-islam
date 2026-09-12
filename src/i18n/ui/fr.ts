@@ -23,6 +23,9 @@ export const fr = {
   quranHeading: 'Lire le Coran',
   quranIntro: 'Traductions et récitations disponibles dans cette langue.',
   quranEmpty: 'Aucune traduction n’a encore été répertoriée pour cette langue.',
+  quranTitle: 'Le Coran en français',
+  quranDescription:
+    'Lisez le Coran en français : traductions de ses sens publiées par Noor International, Quran.com et d’autres éditeurs de confiance, avec récitation en arabe.',
 
   sourcesHeading: 'Sources et attribution',
   sourcesIntro:

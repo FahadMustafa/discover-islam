@@ -155,3 +155,57 @@ export function breadcrumbSchema(crumbs: readonly Crumb[]): JsonLd {
     })),
   };
 }
+
+export interface ListedItem {
+  readonly name: string;
+  readonly url: string;
+}
+
+export interface CollectionPageInput {
+  readonly name: string;
+  readonly description: string;
+  readonly inLanguage: string;
+  readonly url: string;
+  /** The outbound links the page exists to offer, in page order. */
+  readonly items: readonly ListedItem[];
+}
+
+/**
+ * A page whose point is a list of links elsewhere: the Quran translations page
+ * and the per-language QuranEnc pages. `ItemList` names each target so a
+ * crawler can tell "Quran in Swahili" is about translations, not a blog post.
+ */
+export function collectionPageSchema({
+  name,
+  description,
+  inLanguage,
+  url,
+  items,
+}: CollectionPageInput): JsonLd {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name,
+    description,
+    inLanguage,
+    url,
+    publisher: { '@id': ORGANIZATION_ID },
+    mainEntity: {
+      '@type': 'ItemList',
+      itemListElement: items.map((item, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: item.name,
+        url: item.url,
+      })),
+    },
+  };
+}
+
+/** Open Graph locales of every other language, for `og:locale:alternate`. */
+export function ogLocaleAlternates(lang: LangCode, availableIn: readonly LangCode[]): string[] {
+  const published = new Set(availableIn);
+  return LANGUAGES.filter((language) => language.code !== lang && published.has(language.code)).map(
+    (language) => language.ogLocale,
+  );
+}

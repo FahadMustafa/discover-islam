@@ -23,6 +23,9 @@ export const de = {
   quranHeading: 'Den Koran lesen',
   quranIntro: 'Übersetzungen und Rezitationen, die in dieser Sprache vorliegen.',
   quranEmpty: 'Für diese Sprache ist noch keine Übersetzung eingetragen.',
+  quranTitle: 'Der Koran auf Deutsch',
+  quranDescription:
+    'Lesen Sie den Koran auf Deutsch: Übersetzungen seiner Bedeutungen von Noor International, dem König-Fahd-Komplex, Quran.com und weiteren vertrauenswürdigen Herausgebern, mit arabischer Rezitation.',
 
   sourcesHeading: 'Quellen und Nachweise',
   sourcesIntro: 'Alles, worauf sich diese Seite stützt, mit Herausgeber und Nutzungsbedingungen.',

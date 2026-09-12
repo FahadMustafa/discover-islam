@@ -960,3 +960,8 @@ a.lang-index__name:hover {
 .chooser .note {
   margin-block-start: var(--space-l);
 }
+
+.page-header__endonym {
+  font-weight: 400;
+  color: var(--muted);
+}

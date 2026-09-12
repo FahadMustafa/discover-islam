@@ -22,6 +22,9 @@ export const en = {
   quranHeading: 'Read the Quran',
   quranIntro: 'Translations and recitations available in this language.',
   quranEmpty: 'No translations have been listed for this language yet.',
+  quranTitle: 'The Quran in English',
+  quranDescription:
+    'Read the Quran in English: translations of its meanings from Noor International, Quran.com and other trusted publishers, with Arabic recitation.',
 
   sourcesHeading: 'Sources and attribution',
   sourcesIntro: 'Everything this site draws on, with its publisher and terms of use.',

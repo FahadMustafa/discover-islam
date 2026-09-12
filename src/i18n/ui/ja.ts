@@ -23,6 +23,9 @@ export const ja = {
   quranHeading: 'クルアーンを読む',
   quranIntro: 'この言語で読める翻訳と朗誦。',
   quranEmpty: 'この言語の翻訳はまだ掲載していません。',
+  quranTitle: '日本語のクルアーン',
+  quranDescription:
+    '日本語でクルアーンを読む：Noor International、ファハド国王クルアーン印刷所、Quran.com など信頼できる発行元による翻訳と、アラビア語の朗誦。',
 
   sourcesHeading: '出典と表示',
   sourcesIntro: 'このサイトが依拠した資料の一覧と、その発行元および利用条件。',

@@ -23,6 +23,9 @@ export const ko = {
   quranHeading: '꾸란 읽기',
   quranIntro: '이 언어로 이용할 수 있는 번역본과 낭송입니다.',
   quranEmpty: '이 언어로 등록된 번역본이 아직 없습니다.',
+  quranTitle: '한국어 꾸란',
+  quranDescription:
+    '한국어로 꾸란 읽기: Noor International, 파흐드 국왕 꾸란 인쇄소, Quran.com 등 신뢰할 수 있는 발행처의 번역본과 아랍어 낭송.',
 
   sourcesHeading: '출처와 저작권',
   sourcesIntro: '이 사이트가 참고한 모든 자료와 그 발행처, 이용 조건입니다.',

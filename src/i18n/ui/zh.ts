@@ -23,6 +23,9 @@ export const zh = {
   quranHeading: '阅读《古兰经》',
   quranIntro: '这种语言可用的译本和诵读。',
   quranEmpty: '还没有为这种语言列出任何译本。',
+  quranTitle: '中文《古兰经》译本',
+  quranDescription:
+    '阅读中文《古兰经》：来自 Noor International、法赫德国王古兰经印刷厂、Quran.com 等可信出版机构的译本，并附阿拉伯语诵读。',
 
   sourcesHeading: '来源与出处',
   sourcesIntro: '本站所依据的全部资料，附出版方和使用条款。',

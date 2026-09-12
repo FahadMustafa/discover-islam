@@ -8,11 +8,11 @@ import type { GetStaticPaths } from 'astro';
 import QuranMark from '../../../components/QuranMark.astro';
 import SourceList from '../../../components/SourceList.astro';
 import Base from '../../../layouts/Base.astro';
-import { LANGUAGES, toLangCode } from '../../../i18n/languages.ts';
+import { LANGUAGES, LANG_CODES, getLanguage, toLangCode } from '../../../i18n/languages.ts';
 import { useTranslations } from '../../../i18n/ui/index.ts';
 import { getQuranEncCatalogue, getQuranSourcesFor, localisedField } from '../../../lib/content.ts';
-import { LANG_CODES } from '../../../i18n/languages.ts';
 import { buildLanguageIndex } from '../../../lib/quranenc.ts';
+import { SITE_URL, breadcrumbSchema, collectionPageSchema, pageUrl } from '../../../lib/seo.ts';
 
 export const getStaticPaths = (() =>
   LANGUAGES.map((language) => ({ params: { lang: language.code } }))) satisfies GetStaticPaths;
@@ -33,9 +33,27 @@ const items = sources.map(({ source, url }) => ({
   meta: [{ label: t.labelPublisher, value: localisedField(source.data, 'publisher', lang) }],
   note: localisedField(source.data, 'notes', lang),
 }));
+
+// The <title> names the language ("The Quran in Spanish") because that is
+// what people type into a search box; the h1 keeps the shorter invitation.
+const url = pageUrl(lang, 'quran');
+const jsonLd = [
+  collectionPageSchema({
+    name: t.quranTitle,
+    description: t.quranDescription,
+    inLanguage: getLanguage(lang).locale,
+    url,
+    items: items.map((item) => ({ name: item.title, url: item.url })),
+  }),
+  breadcrumbSchema([
+    { name: t.navHome, url: `${SITE_URL}/` },
+    { name: t.siteTitle, url: pageUrl(lang, '') },
+    { name: t.quranTitle, url },
+  ]),
+];
 ---
 
-<Base lang={lang} title={t.quranHeading} description={t.quranIntro}>
+<Base lang={lang} title={t.quranTitle} description={t.quranDescription} jsonLd={jsonLd}>
   <div class="shell folio">
     <header class="page-header page-header--marked">
       <QuranMark class="page-header__mark" />
@@ -55,24 +73,11 @@ const items = sources.map(({ source, url }) => ({
         {
           index.map((entry) => (
             <li class="lang-index__entry">
-              {entry.translations.length === 1 ? (
-                <a
-                  class="lang-index__name"
-                  href={entry.translations[0]?.url}
-                  hreflang={entry.id}
-                  rel="external"
-                >
-                  <bdi lang={entry.id} dir={entry.dir}>
-                    {entry.endonym}
-                  </bdi>
-                </a>
-              ) : (
-                <span class="lang-index__name">
-                  <bdi lang={entry.id} dir={entry.dir}>
-                    {entry.endonym}
-                  </bdi>
-                </span>
-              )}
+              <a class="lang-index__name" href={`/en/quran/${entry.id}/`} hreflang="en">
+                <bdi lang={entry.id} dir={entry.dir}>
+                  {entry.endonym}
+                </bdi>
+              </a>
               {entry.localName !== undefined && (
                 <span class="lang-index__local">{entry.localName}</span>
               )}

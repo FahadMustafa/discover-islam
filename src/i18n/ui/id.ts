@@ -23,6 +23,9 @@ export const id = {
   quranHeading: "Membaca Al-Qur'an",
   quranIntro: 'Terjemahan dan bacaan yang tersedia dalam bahasa ini.',
   quranEmpty: 'Belum ada terjemahan yang terdaftar untuk bahasa ini.',
+  quranTitle: "Al-Qur'an dalam bahasa Indonesia",
+  quranDescription:
+    "Baca Al-Qur'an dalam bahasa Indonesia: terjemahan maknanya dari Noor International, Kompleks Raja Fahd, Quran.com, dan penerbit tepercaya lainnya, disertai bacaan dalam bahasa Arab.",
 
   sourcesHeading: 'Sumber dan atribusi',
   sourcesIntro:

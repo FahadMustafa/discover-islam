@@ -1,0 +1,101 @@
+---
+/**
+ * One page per QuranEnc language the site does not cover itself, so that
+ * "Quran in Swahili" has a URL of its own rather than an anchor inside a
+ * 70-entry list. English only: QuranEnc's own interface is English, and
+ * twelve near-identical copies of each page would be thin content.
+ */
+import type { GetStaticPaths } from 'astro';
+
+import QuranMark from '../../../components/QuranMark.astro';
+import SourceList from '../../../components/SourceList.astro';
+import Base from '../../../layouts/Base.astro';
+import { DEFAULT_LANG, LANG_CODES, type LangCode, getLanguage } from '../../../i18n/languages.ts';
+import { useTranslations } from '../../../i18n/ui/index.ts';
+import { getQuranEncCatalogue } from '../../../lib/content.ts';
+import { browseUrl, translatorFromTitle } from '../../../lib/quranenc.ts';
+import { SITE_URL, breadcrumbSchema, collectionPageSchema, pageUrl } from '../../../lib/seo.ts';
+
+export const getStaticPaths = (async () => {
+  const covered = new Set<string>(LANG_CODES);
+  const catalogue = await getQuranEncCatalogue();
+  return catalogue
+    .filter((entry) => !covered.has(entry.id))
+    .map((entry) => ({ params: { lang: DEFAULT_LANG, code: entry.id }, props: { entry } }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  readonly entry: Awaited<ReturnType<typeof getQuranEncCatalogue>>[number];
+}
+
+const { entry } = Astro.props;
+const lang: LangCode = DEFAULT_LANG;
+const t = useTranslations(lang);
+const { english, endonym, dir, translations } = entry.data;
+
+const title = `The Quran in ${english}`;
+const description =
+  translations.length === 1
+    ? `Read the Quran in ${english} (${endonym}): a translation of its meanings published by the Encyclopedia of the Noble Quran (QuranEnc), Noor International Center, Riyadh.`
+    : `Read the Quran in ${english} (${endonym}): ${translations.length} translations of its meanings published by the Encyclopedia of the Noble Quran (QuranEnc), Noor International Center, Riyadh.`;
+
+const items = translations.map((translation) => ({
+  title: translation.title,
+  url: browseUrl(translation.key),
+  meta: [
+    { label: t.labelPublisher, value: { text: 'Noor International Center, Riyadh', lang } },
+    { label: 'Translator', value: { text: translatorFromTitle(translation.title), lang } },
+  ],
+}));
+
+const url = pageUrl(lang, `quran/${entry.id}`);
+const quranUrl = pageUrl(lang, 'quran');
+const jsonLd = [
+  collectionPageSchema({
+    name: title,
+    description,
+    inLanguage: getLanguage(lang).locale,
+    url,
+    items: items.map((item) => ({ name: item.title, url: item.url })),
+  }),
+  breadcrumbSchema([
+    { name: t.navHome, url: `${SITE_URL}/` },
+    { name: t.quranTitle, url: quranUrl },
+    { name: title, url },
+  ]),
+];
+---
+
+<Base lang={lang} title={title} description={description} availableIn={[lang]} jsonLd={jsonLd}>
+  <div class="shell folio">
+    <header class="page-header page-header--marked">
+      <QuranMark class="page-header__mark" />
+      <div>
+        <h1>
+          {title}
+          {
+            endonym.toLocaleLowerCase() !== english.toLocaleLowerCase() && (
+              <Fragment>
+                {' '}
+                <bdi lang={entry.id} dir={dir} class="page-header__endonym">
+                  ({endonym})
+                </bdi>
+              </Fragment>
+            )
+          }
+        </h1>
+        <p class="lede">
+          {translations.length === 1 ? 'A translation' : `${translations.length} translations`} of the
+          meanings of the Quran in {english}, published by the Encyclopedia of the Noble Quran and
+          read on quranenc.com.
+        </p>
+      </div>
+    </header>
+
+    <SourceList lang={lang} items={items} />
+
+    <p class="note measure">
+      <a href={`${quranUrl.replace(SITE_URL, '')}#other-languages`}>{t.quranIndexHeading}</a>
+    </p>
+  </div>
+</Base>

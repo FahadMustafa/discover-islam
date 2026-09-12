@@ -23,6 +23,9 @@ export const pt = {
   quranHeading: 'Leia o Alcorão',
   quranIntro: 'Traduções e recitações disponíveis neste idioma.',
   quranEmpty: 'Ainda não há traduções listadas para este idioma.',
+  quranTitle: 'O Alcorão em português',
+  quranDescription:
+    'Leia o Alcorão em português: traduções dos seus significados publicadas por Noor International, Quran.com e outras fontes confiáveis, com recitação em árabe.',
 
   sourcesHeading: 'Fontes e créditos',
   sourcesIntro: 'Tudo em que este site se apoia, com quem publicou e as condições de uso.',

@@ -23,6 +23,9 @@ export const es = {
   quranHeading: 'Leer el Corán',
   quranIntro: 'Traducciones y recitaciones disponibles en este idioma.',
   quranEmpty: 'Todavía no hay traducciones listadas para este idioma.',
+  quranTitle: 'El Corán en español',
+  quranDescription:
+    'Lee el Corán en español: traducciones de sus significados publicadas por Noor International, el Complejo Rey Fahd, Quran.com y otras fuentes fiables, con recitación en árabe.',
 
   sourcesHeading: 'Fuentes y atribución',
   sourcesIntro:

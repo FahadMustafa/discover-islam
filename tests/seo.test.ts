@@ -1,7 +1,14 @@
 import { describe, expect, it } from 'vitest';
 
 import { LANGUAGES, LANG_CODES } from '../src/i18n/languages.ts';
-import { SITE_URL, buildAlternates, ogLocale, pageUrl } from '../src/lib/seo.ts';
+import {
+  SITE_URL,
+  buildAlternates,
+  collectionPageSchema,
+  ogLocale,
+  ogLocaleAlternates,
+  pageUrl,
+} from '../src/lib/seo.ts';
 
 describe('buildAlternates', () => {
   it('lists only the languages an article is published in, plus x-default on English', () => {
@@ -104,5 +111,35 @@ describe('ogLocale', () => {
     expect(ogLocale('pt')).toBe('pt_BR');
     expect(ogLocale('zh')).toBe('zh_CN');
     expect(ogLocale('hi')).toBe('hi_IN');
+  });
+});
+
+describe('collectionPageSchema', () => {
+  it('lists every item in order with a 1-indexed position', () => {
+    const graph = collectionPageSchema({
+      name: 'The Quran in Swahili',
+      description: 'd',
+      inLanguage: 'en',
+      url: `${SITE_URL}/en/quran/sw/`,
+      items: [
+        { name: 'A', url: 'https://quranenc.com/en/browse/a' },
+        { name: 'B', url: 'https://quranenc.com/en/browse/b' },
+      ],
+    });
+    expect(graph['@type']).toBe('CollectionPage');
+    expect(graph.mainEntity).toEqual({
+      '@type': 'ItemList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'A', url: 'https://quranenc.com/en/browse/a' },
+        { '@type': 'ListItem', position: 2, name: 'B', url: 'https://quranenc.com/en/browse/b' },
+      ],
+    });
+  });
+});
+
+describe('ogLocaleAlternates', () => {
+  it('excludes the page language and unpublished languages, in registry order', () => {
+    expect(ogLocaleAlternates('ar', ['ar', 'en', 'zh'])).toEqual(['en_US', 'zh_CN']);
+    expect(ogLocaleAlternates('en', ['en'])).toEqual([]);
   });
 });
