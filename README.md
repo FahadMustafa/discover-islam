@@ -28,7 +28,11 @@ The Ministry of Islamic Affairs site itself, https://www.moia.gov.sa/Pages/defau
 
 ### QuranEnc language index
 
-`src/content/quran-sources/quranenc-catalogue.yaml` lists every language QuranEnc publishes (83 languages, 161 translations on 2026-09-12) and feeds the "Other languages" index at the foot of each `/{lang}/quran/` page. It is generated, not hand-edited: run `npx tsx scripts/fetch-quranenc-catalogue.ts` to refresh it from the QuranEnc home page and commit the result. Language names in the reader's language come from ICU at build time; a few codes ICU lacks are named in `src/lib/quranenc.ts`.
+`src/content/quran-sources/quranenc-catalogue.yaml` lists every language QuranEnc publishes (83 languages, 161 translations on 2026-09-12) and feeds the "Other languages" index at the foot of each `/{lang}/quran/` page. It is generated, not hand-edited: run `npx tsx scripts/fetch-quranenc-catalogue.ts` to refresh it from the QuranEnc home page and commit the result. Language names in the reader's language come from ICU at build time; a few codes ICU lacks are named in `src/lib/quranenc.ts`. Each catalogue language the site does not cover also gets its own English page at `/en/quran/{code}/` (built by `src/pages/[lang]/quran/[code].astro`), so "Quran in Swahili" has a URL to rank, not just a list item.
+
+### Search and crawlers
+
+Every page emits canonical, hreflang for the languages it is published in, Open Graph with `og:locale:alternate`, and JSON-LD (`Organization` on homes, `Article` + `BreadcrumbList` on intro pages, `CollectionPage` with an `ItemList` + `BreadcrumbList` on Quran pages). Quran page titles and descriptions name the language (`quranTitle`, `quranDescription` in `src/i18n/ui/`). `public/robots.txt` points at `/sitemap-index.xml`; `/llms.txt` is built from the registry and content collections by `src/pages/llms.txt.ts` for language models and answer engines. After a deploy, submit `https://discover-islam.com/sitemap-index.xml` in Google Search Console.
 
 ## Artwork
 

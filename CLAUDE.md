@@ -91,6 +91,10 @@ visual changes with a real render (puppeteer-core against the cached Chrome at
   the per-page index; languages in the registry are filtered out of it.
 - SEO in `src/components/Seo.astro` + `src/lib/seo.ts`; sitemap root patched by
   `src/lib/sitemap-root.ts`. Home cluster x-default is `/`, all others `en`.
+  Quran pages use `quranTitle`/`quranDescription` (language-named) for
+  `<title>` and description; `/en/quran/{code}/` exists for every catalogue
+  language not on the site (English only, by decision). `/llms.txt` is built
+  by `src/pages/llms.txt.ts` from `src/lib/llms.ts`.
 - Styling: `src/styles/tokens.css` (palette, scale) and `base.css` (everything,
   no scoped styles). Per-language font metrics are injected on `<html style>`
   by `Base.astro`; never move them to a `:root` rule. Logical CSS properties
