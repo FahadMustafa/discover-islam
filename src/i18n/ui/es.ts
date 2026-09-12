@@ -44,7 +44,10 @@ export const es = {
   showLicense: 'Condiciones de la licencia',
   quranMoreLanguages:
     'La Enciclopedia del Noble Corán publica traducciones en muchos más idiomas de los que cubre este sitio.',
-  quranMoreLanguagesLink: 'Ver todos los idiomas',
+  quranMoreLanguagesLink: 'Ver la lista',
+  quranIndexHeading: 'Otros idiomas',
+  quranIndexIntro:
+    'La Enciclopedia del Noble Corán publica traducciones también en estos idiomas. Cada enlace abre la traducción en quranenc.com.',
   quranCta: 'Elige una traducción',
   sourcesIntroHeading: 'Citado en las páginas de introducción',
   artworkHeading: 'Ilustraciones',

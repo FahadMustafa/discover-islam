@@ -74,12 +74,24 @@ const quranSources = defineCollection({
      * URLs were never confirmed simply omits it and stays on the Sources page.
      */
     perLanguage: z.partialRecord(z.enum(LANG_CODES), z.url()).optional(),
-    /**
-     * The source's own localised catalogue page, for readers whose language
-     * this site does not cover. Falls back to `url` when a language is missing.
-     */
-    catalogueByLang: z.partialRecord(z.enum(LANG_CODES), z.url()).optional(),
   }),
 });
 
-export const collections = { intro, quranSources };
+/**
+ * Every language QuranEnc publishes, scraped into YAML by
+ * `scripts/fetch-quranenc-catalogue.ts`. Drives the language index on the
+ * Quran page. Entry ids are QuranEnc's own ISO-ish codes, not `LangCode`.
+ */
+const quranEncCatalogue = defineCollection({
+  loader: file('./src/content/quran-sources/quranenc-catalogue.yaml'),
+  schema: z.object({
+    endonym: z.string().min(1),
+    english: z.string().min(1),
+    dir: z.enum(['ltr', 'rtl']),
+    translations: z
+      .array(z.object({ key: z.string().regex(/^[a-z_]+$/), title: z.string().min(1) }))
+      .min(1),
+  }),
+});
+
+export const collections = { intro, quranSources, quranEncCatalogue };

@@ -43,7 +43,10 @@ export const hi = {
   showLicense: 'लाइसेंस की शर्तें',
   quranMoreLanguages:
     'पवित्र क़ुरआन विश्वकोश इस साइट से कहीं अधिक भाषाओं में अनुवाद प्रकाशित करता है।',
-  quranMoreLanguagesLink: 'सभी भाषाएँ देखें',
+  quranMoreLanguagesLink: 'सूची देखें',
+  quranIndexHeading: 'अन्य भाषाएँ',
+  quranIndexIntro:
+    'पवित्र क़ुरआन विश्वकोश इन भाषाओं में भी अनुवाद प्रकाशित करता है। हर लिंक quranenc.com पर अनुवाद खोलता है।',
   quranCta: 'अनुवाद चुनें',
   sourcesIntroHeading: 'परिचय के पन्नों पर उद्धृत',
   artworkHeading: 'चित्र',

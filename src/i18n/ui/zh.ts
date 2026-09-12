@@ -41,7 +41,10 @@ export const zh = {
   darkTheme: '深色主题',
   readMore: '阅读全文',
   quranMoreLanguages: '《古兰经》百科提供的译本语言远多于本站涵盖的语言。',
-  quranMoreLanguagesLink: '查看全部语言',
+  quranMoreLanguagesLink: '查看列表',
+  quranIndexHeading: '其他语言',
+  quranIndexIntro:
+    '《古兰经》百科也提供以下语言的译本。每个链接都会在 quranenc.com 上打开对应译本。',
   quranCta: '选择译本',
   showLicense: '授权条款',
   sourcesIntroHeading: '入门页面引用的资料',

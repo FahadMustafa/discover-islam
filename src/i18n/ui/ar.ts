@@ -42,7 +42,10 @@ export const ar = {
   readMore: 'اقرأ المزيد',
   showLicense: 'شروط الترخيص',
   quranMoreLanguages: 'تنشر موسوعة القرآن الكريم ترجمات بلغات أكثر بكثير مما يغطيه هذا الموقع.',
-  quranMoreLanguagesLink: 'اطّلع على جميع اللغات',
+  quranMoreLanguagesLink: 'اطّلع على القائمة',
+  quranIndexHeading: 'لغات أخرى',
+  quranIndexIntro:
+    'تنشر موسوعة القرآن الكريم ترجمات بهذه اللغات أيضًا. يفتح كل رابط الترجمة على موقع quranenc.com.',
   quranCta: 'اختر ترجمة',
   sourcesIntroHeading: 'مذكورة في صفحات المقدمة',
   artworkHeading: 'الأعمال الفنية',

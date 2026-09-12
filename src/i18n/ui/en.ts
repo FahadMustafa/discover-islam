@@ -42,7 +42,10 @@ export const en = {
   showLicense: 'Licence terms',
   quranMoreLanguages:
     'The Quran Encyclopedia publishes translations in many more languages than this site covers.',
-  quranMoreLanguagesLink: 'See all languages',
+  quranMoreLanguagesLink: 'See the list',
+  quranIndexHeading: 'Other languages',
+  quranIndexIntro:
+    'The Quran Encyclopedia publishes translations in these languages too. Each link opens the translation on quranenc.com.',
   quranCta: 'Choose a translation',
   sourcesIntroHeading: 'Cited on the introduction pages',
   artworkHeading: 'Artwork',

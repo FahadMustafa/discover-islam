@@ -43,7 +43,10 @@ export const pt = {
   showLicense: 'Termos da licença',
   quranMoreLanguages:
     'A Enciclopédia do Nobre Alcorão publica traduções em muitos mais idiomas do que este site abrange.',
-  quranMoreLanguagesLink: 'Ver todos os idiomas',
+  quranMoreLanguagesLink: 'Ver a lista',
+  quranIndexHeading: 'Outros idiomas',
+  quranIndexIntro:
+    'A Enciclopédia do Nobre Alcorão publica traduções também nestes idiomas. Cada link abre a tradução em quranenc.com.',
   quranCta: 'Escolha uma tradução',
   sourcesIntroHeading: 'Citado nas páginas de introdução',
   artworkHeading: 'Ilustrações',

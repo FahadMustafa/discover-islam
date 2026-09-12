@@ -43,7 +43,10 @@ export const de = {
   showLicense: 'Lizenzbedingungen',
   quranMoreLanguages:
     'Die Enzyklopädie des edlen Korans veröffentlicht Übersetzungen in weit mehr Sprachen, als diese Website abdeckt.',
-  quranMoreLanguagesLink: 'Alle Sprachen ansehen',
+  quranMoreLanguagesLink: 'Zur Liste',
+  quranIndexHeading: 'Weitere Sprachen',
+  quranIndexIntro:
+    'Die Enzyklopädie des edlen Korans veröffentlicht auch Übersetzungen in diesen Sprachen. Jeder Link öffnet die Übersetzung auf quranenc.com.',
   quranCta: 'Übersetzung wählen',
   sourcesIntroHeading: 'Auf den Einführungsseiten zitiert',
   artworkHeading: 'Illustrationen',

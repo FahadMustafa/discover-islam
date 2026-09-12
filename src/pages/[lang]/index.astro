@@ -9,13 +9,7 @@ import Hero from '../../components/Hero.astro';
 import Base from '../../layouts/Base.astro';
 import { LANGUAGES, toLangCode } from '../../i18n/languages.ts';
 import { useTranslations } from '../../i18n/ui/index.ts';
-import {
-  SHOW_DRAFTS,
-  getIntroPagesFor,
-  getQuranCatalogueUrl,
-  isDraft,
-  parseIntroId,
-} from '../../lib/content.ts';
+import { SHOW_DRAFTS, getIntroPagesFor, isDraft, parseIntroId } from '../../lib/content.ts';
 import { organizationSchema } from '../../lib/seo.ts';
 
 export const getStaticPaths = (() =>
@@ -24,7 +18,6 @@ export const getStaticPaths = (() =>
 const lang = toLangCode(Astro.params.lang);
 const t = useTranslations(lang);
 const pages = await getIntroPagesFor(lang);
-const catalogueUrl = await getQuranCatalogueUrl(lang);
 // No `title` below: a language home is titled with the wordmark alone, not
 // "Home · Discover Islam".
 ---
@@ -35,7 +28,7 @@ const catalogueUrl = await getQuranCatalogueUrl(lang);
       <p class="hero__cta"><a href={`/${lang}/quran/`}>{t.quranCta}</a></p>
       <p class="hero__more">
         {t.quranMoreLanguages}{' '}
-        <a href={catalogueUrl} rel="external">{t.quranMoreLanguagesLink}</a>
+        <a href={`/${lang}/quran/#other-languages`}>{t.quranMoreLanguagesLink}</a>
       </p>
     </Hero>
 

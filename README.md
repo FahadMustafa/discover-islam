@@ -26,6 +26,10 @@ KFGQPC PDF checks on 2026-09-08: every URL below returned HTTP 200 to HEAD and H
 
 The Ministry of Islamic Affairs site itself, https://www.moia.gov.sa/Pages/default.aspx, returned HTTP 200 but served an empty title and no English or other-language section that could be found in the markup. It carries no Quran translations or intro material we can link per language, so it is out of the register.
 
+### QuranEnc language index
+
+`src/content/quran-sources/quranenc-catalogue.yaml` lists every language QuranEnc publishes (83 languages, 161 translations on 2026-09-12) and feeds the "Other languages" index at the foot of each `/{lang}/quran/` page. It is generated, not hand-edited: run `npx tsx scripts/fetch-quranenc-catalogue.ts` to refresh it from the QuranEnc home page and commit the result. Language names in the reader's language come from ICU at build time; a few codes ICU lacks are named in `src/lib/quranenc.ts`.
+
 ## Artwork
 
 The Quran mark (`src/components/QuranMark.astro`) is derived from [Quran.svg](https://commons.wikimedia.org/wiki/File:Quran.svg) by Viiticus, CC BY-SA 4.0, recoloured to a single fill and simplified. The eight-point rosette and the hero's girih pattern are generated in code. Amiri, Literata and Tiro Devanagari Hindi are under the SIL Open Font License.

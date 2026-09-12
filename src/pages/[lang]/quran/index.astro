@@ -10,7 +10,9 @@ import SourceList from '../../../components/SourceList.astro';
 import Base from '../../../layouts/Base.astro';
 import { LANGUAGES, toLangCode } from '../../../i18n/languages.ts';
 import { useTranslations } from '../../../i18n/ui/index.ts';
-import { getQuranCatalogueUrl, getQuranSourcesFor, localisedField } from '../../../lib/content.ts';
+import { getQuranEncCatalogue, getQuranSourcesFor, localisedField } from '../../../lib/content.ts';
+import { LANG_CODES } from '../../../i18n/languages.ts';
+import { buildLanguageIndex } from '../../../lib/quranenc.ts';
 
 export const getStaticPaths = (() =>
   LANGUAGES.map((language) => ({ params: { lang: language.code } }))) satisfies GetStaticPaths;
@@ -18,7 +20,12 @@ export const getStaticPaths = (() =>
 const lang = toLangCode(Astro.params.lang);
 const t = useTranslations(lang);
 const sources = await getQuranSourcesFor(lang);
-const catalogueUrl = await getQuranCatalogueUrl(lang);
+const catalogue = await getQuranEncCatalogue();
+const index = buildLanguageIndex(
+  catalogue.map((entry) => ({ id: entry.id, ...entry.data })),
+  lang,
+  new Set<string>(LANG_CODES),
+);
 
 const items = sources.map(({ source, url }) => ({
   title: source.data.name,
@@ -41,9 +48,49 @@ const items = sources.map(({ source, url }) => ({
     {sources.length === 0 && <p class="note measure">{t.quranEmpty}</p>}
     {sources.length > 0 && <SourceList lang={lang} items={items} />}
 
-    <p class="note measure more-languages">
-      {t.quranMoreLanguages}{' '}
-      <a href={catalogueUrl} rel="external">{t.quranMoreLanguagesLink}</a>
-    </p>
+    <section class="lang-index" id="other-languages">
+      <h2 class="rosette">{t.quranIndexHeading}</h2>
+      <p class="lede">{t.quranIndexIntro}</p>
+      <ul class="lang-index__list">
+        {
+          index.map((entry) => (
+            <li class="lang-index__entry">
+              {entry.translations.length === 1 ? (
+                <a
+                  class="lang-index__name"
+                  href={entry.translations[0]?.url}
+                  hreflang={entry.id}
+                  rel="external"
+                >
+                  <bdi lang={entry.id} dir={entry.dir}>
+                    {entry.endonym}
+                  </bdi>
+                </a>
+              ) : (
+                <span class="lang-index__name">
+                  <bdi lang={entry.id} dir={entry.dir}>
+                    {entry.endonym}
+                  </bdi>
+                </span>
+              )}
+              {entry.localName !== undefined && (
+                <span class="lang-index__local">{entry.localName}</span>
+              )}
+              {entry.translations.length > 1 && (
+                <ul class="lang-index__variants" lang="en" dir="ltr">
+                  {entry.translations.map((translation) => (
+                    <li>
+                      <a href={translation.url} hreflang={entry.id} rel="external">
+                        {translation.by}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </li>
+          ))
+        }
+      </ul>
+    </section>
   </div>
 </Base>

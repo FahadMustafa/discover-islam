@@ -44,7 +44,10 @@ export const id = {
   showLicense: 'Ketentuan lisensi',
   quranMoreLanguages:
     "Ensiklopedia Al-Qur'an menerbitkan terjemahan dalam jauh lebih banyak bahasa daripada yang tersedia di situs ini.",
-  quranMoreLanguagesLink: 'Lihat semua bahasa',
+  quranMoreLanguagesLink: 'Lihat daftarnya',
+  quranIndexHeading: 'Bahasa lain',
+  quranIndexIntro:
+    "Ensiklopedia Al-Qur'an juga menerbitkan terjemahan dalam bahasa-bahasa berikut. Setiap tautan membuka terjemahan di quranenc.com.",
   quranCta: 'Pilih terjemahan',
   sourcesIntroHeading: 'Dikutip pada halaman pengantar',
   artworkHeading: 'Ilustrasi',

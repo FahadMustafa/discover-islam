@@ -43,7 +43,10 @@ export const ru = {
   showLicense: 'Условия лицензии',
   quranMoreLanguages:
     'Энциклопедия Священного Корана публикует переводы на гораздо большее число языков, чем охватывает этот сайт.',
-  quranMoreLanguagesLink: 'Все языки',
+  quranMoreLanguagesLink: 'Смотреть список',
+  quranIndexHeading: 'Другие языки',
+  quranIndexIntro:
+    'Энциклопедия Священного Корана публикует переводы и на эти языки. Каждая ссылка открывает перевод на сайте quranenc.com.',
   quranCta: 'Выбрать перевод',
   sourcesIntroHeading: 'Цитируется на страницах введения',
   artworkHeading: 'Иллюстрации',
