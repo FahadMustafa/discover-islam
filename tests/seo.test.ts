@@ -18,7 +18,7 @@ describe('buildAlternates', () => {
     ]);
   });
 
-  it('covers all ten languages on a page that exists everywhere, in registry order', () => {
+  it('covers every language on a page that exists everywhere, in registry order', () => {
     const alternates = buildAlternates({ path: '', availableIn: LANG_CODES, xDefault: 'en' });
     expect(alternates.map((alternate) => alternate.hreflang)).toEqual([
       'en',
@@ -31,6 +31,8 @@ describe('buildAlternates', () => {
       'zh-Hans',
       'hi',
       'id',
+      'ja',
+      'ko',
       'x-default',
     ]);
     expect(alternates[0]?.href).toBe(`${SITE_URL}/en/`);

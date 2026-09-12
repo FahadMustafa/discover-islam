@@ -12,11 +12,13 @@
 export type Direction = 'ltr' | 'rtl';
 
 /**
- * Which webfont family a language needs. `cjk` deliberately has no bundled
- * font: shipping a usable Chinese webfont costs megabytes, so it uses the
- * reader's system fonts.
+ * Which webfont family a language needs. The three `cjk-*` stacks deliberately
+ * have no bundled font: a usable CJK webfont costs megabytes, so they use the
+ * reader's system fonts. They are separate because Han glyphs differ by
+ * region and a Chinese-first stack renders Japanese kanji in Chinese forms.
  */
-export type FontStack = 'latin' | 'arabic' | 'devanagari' | 'cjk' | 'cyrillic';
+export type FontStack =
+  'latin' | 'arabic' | 'devanagari' | 'cjk' | 'cjk-ja' | 'cjk-ko' | 'cyrillic';
 
 export interface Language {
   /** URL segment and content directory name. */
@@ -74,9 +76,11 @@ export const LANGUAGES = [
     ogLocale: 'id_ID',
     fontStack: 'latin',
   },
+  { code: 'ja', name: '日本語', dir: 'ltr', locale: 'ja', ogLocale: 'ja_JP', fontStack: 'cjk-ja' },
+  { code: 'ko', name: '한국어', dir: 'ltr', locale: 'ko', ogLocale: 'ko_KR', fontStack: 'cjk-ko' },
 ] as const satisfies readonly Language[];
 
-/** Union of the ten shipped language codes, e.g. `'en' | 'ar' | …`. */
+/** Union of the shipped language codes, e.g. `'en' | 'ar' | …`. */
 export type LangCode = (typeof LANGUAGES)[number]['code'];
 
 /** The default language. Still prefixed in URLs — `/en/`, never a bare `/`. */

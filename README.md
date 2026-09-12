@@ -2,7 +2,7 @@
 
 ## Sources register
 
-Initial URL checks ran on 2026-09-06. On 2026-09-08, we rechecked the IslamHouse homepages, verified Quran.com German and Hindi translations, and checked the KFGQPC catalogue and five PDF downloads. Working language set: en, ar, es, fr, pt, de, ru, zh, hi, id.
+Initial URL checks ran on 2026-09-06. On 2026-09-08, we rechecked the IslamHouse homepages, verified Quran.com German and Hindi translations, and checked the KFGQPC catalogue and five PDF downloads. Working language set: en, ar, es, fr, pt, de, ru, zh, hi, id. Japanese and Korean added 2026-09-12: QuranEnc (`japanese_saeedsato`, `korean_hamid`), Quran.com translations 218 and 219 in the English interface, and KFGQPC PDFs (`japanese-1.pdf` 695 MB, `korean-1.pdf` 29 MB) all returned HTTP 200 with matching titles or sizes; KSU's selector has no Japanese or Korean.
 
 The site itself shows a short reader-facing description of each source, taken from `notes` in `src/content/quran-sources/sources.yaml`. The verification detail below is the record of how each link was checked; it belongs here, not on a public page.
 
@@ -36,7 +36,7 @@ The Quran mark (`src/components/QuranMark.astro`) is derived from [Quran.svg](ht
 
 ## Launch languages
 
-Intro column is IslamHouse throughout, since it is the only source in the set with a confirmed landing page in all ten languages. Quran column lists the verified deep link.
+Intro column is IslamHouse throughout, since it is the only source in the set with a confirmed landing page in all twelve languages. Quran column lists the verified deep link.
 
 | Lang | Intro source               | Quran translation source                                                                                                |
 | ---- | -------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
@@ -50,8 +50,10 @@ Intro column is IslamHouse throughout, since it is the only source in the set wi
 | zh   | https://islamhouse.com/zh/ | https://quranenc.com/en/browse/chinese_makin (Ma Jian); also https://quran.com/zh                                       |
 | hi   | https://islamhouse.com/hi/ | https://quranenc.com/en/browse/hindi_omari (Azizul Haq Al-Omari); also https://quran.com/1?translations=122             |
 | id   | https://islamhouse.com/id/ | https://quranenc.com/en/browse/indonesian_affairs (Indonesian Ministry of Religious Affairs); also https://quran.com/id |
+| ja   | https://islamhouse.com/ja/ | https://quranenc.com/en/browse/japanese_saeedsato (Saeed Sato); also https://quran.com/1?translations=218               |
+| ko   | https://islamhouse.com/ko/ | https://quranenc.com/en/browse/korean_hamid (Hamid Choi); also https://quran.com/1?translations=219                     |
 
-All ten languages have QuranEnc and Quran.com reading links. Hindi now has two browser readers plus the KFGQPC PDF above as a download option; KSU still has no Hindi translation.
+All twelve languages have QuranEnc and Quran.com reading links. Japanese and Korean Quran.com links open the translation in the English interface, like German and Hindi. Hindi now has two browser readers plus the KFGQPC PDF above as a download option; KSU still has no Hindi translation.
 
 ## Development
 
@@ -142,5 +144,5 @@ signed. Publishing is that flip and nothing else.
 
 `astro dev` shows drafts with a badge. `astro build` drops them from the routes,
 the sitemap and the hreflang sets, so a draft translation is never advertised as
-existing. All seventy intro pages were published on 2026-09-07; set a page back
+existing. All seventy intro pages in the first ten languages were published on 2026-09-07; the fourteen Japanese and Korean pages added on 2026-09-12 are drafts awaiting review; set a page back
 to `draft` to pull it from production while it is reworked.

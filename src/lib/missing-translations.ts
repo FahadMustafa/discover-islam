@@ -4,7 +4,7 @@
  *
  * The rule: English is the source, and every language the site ships must carry
  * every slug English carries. A language nobody has started yet is a gap in the
- * site, not an exemption from the check — the site claims ten languages on its
+ * site, not an exemption from the check — the site claims every registry language on its
  * front page, so it owes the reader ten.
  */
 

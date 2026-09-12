@@ -39,7 +39,7 @@ describe('findMissingTranslations', () => {
     ]);
   });
 
-  it('requires all ten shipped languages when given the registry', () => {
+  it('requires every shipped language when given the registry', () => {
     const missing = findMissingTranslations(entries('en/what-is-islam'), LANG_CODES);
     expect(missing).toHaveLength(LANG_CODES.length - 1);
     expect(missing).toContain('ar/what-is-islam');

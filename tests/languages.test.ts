@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { LANGUAGES, getLanguage, isLangCode, toLangCode } from '../src/i18n/languages.ts';
 
 describe('LANGUAGES registry', () => {
-  it('lists the ten launch languages, English first', () => {
+  it('lists the shipped languages, English first', () => {
     expect(LANGUAGES.map((l) => l.code)).toEqual([
       'en',
       'ar',
@@ -15,6 +15,8 @@ describe('LANGUAGES registry', () => {
       'zh',
       'hi',
       'id',
+      'ja',
+      'ko',
     ]);
   });
 
@@ -40,13 +42,23 @@ describe('LANGUAGES registry', () => {
   });
 
   it('assigns a font stack to every language', () => {
-    const stacks = new Set(['latin', 'arabic', 'devanagari', 'cjk', 'cyrillic']);
+    const stacks = new Set([
+      'latin',
+      'arabic',
+      'devanagari',
+      'cjk',
+      'cjk-ja',
+      'cjk-ko',
+      'cyrillic',
+    ]);
     for (const language of LANGUAGES) {
       expect(stacks.has(language.fontStack)).toBe(true);
     }
     expect(getLanguage('ar').fontStack).toBe('arabic');
     expect(getLanguage('hi').fontStack).toBe('devanagari');
     expect(getLanguage('zh').fontStack).toBe('cjk');
+    expect(getLanguage('ja').fontStack).toBe('cjk-ja');
+    expect(getLanguage('ko').fontStack).toBe('cjk-ko');
     expect(getLanguage('ru').fontStack).toBe('cyrillic');
     expect(getLanguage('es').fontStack).toBe('latin');
   });

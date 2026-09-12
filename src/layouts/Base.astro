@@ -56,6 +56,8 @@ const LITERATA_URLS = [literataUrl, literataItalicUrl];
 // between them, and `sans-serif` is the last resort rather than whatever the
 // platform calls its UI font.
 const CJK_STACK = `'Salawat', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif`;
+const CJK_JA_STACK = `'Salawat', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', 'Noto Sans CJK JP', sans-serif`;
+const CJK_KO_STACK = `'Salawat', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans CJK KR', sans-serif`;
 
 const LITERATA_METRICS = {
   size: '1',
@@ -112,6 +114,26 @@ const FONTS: Record<FontStack, FontChoice> = {
     preload: [],
     body: CJK_STACK,
     heading: CJK_STACK,
+    size: '1',
+    bodyLeading: '1.85',
+    headingLeading: '1.4',
+    headingWeight: '500',
+  },
+  'cjk-ja': {
+    hrefs: [],
+    preload: [],
+    body: CJK_JA_STACK,
+    heading: CJK_JA_STACK,
+    size: '1',
+    bodyLeading: '1.85',
+    headingLeading: '1.4',
+    headingWeight: '500',
+  },
+  'cjk-ko': {
+    hrefs: [],
+    preload: [],
+    body: CJK_KO_STACK,
+    heading: CJK_KO_STACK,
     size: '1',
     bodyLeading: '1.85',
     headingLeading: '1.4',

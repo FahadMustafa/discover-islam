@@ -1,7 +1,7 @@
 /**
  * English UI strings — the source of truth for every other language.
  *
- * Add a key here first. The other nine files are typed `satisfies typeof en`,
+ * Add a key here first. The other language files are typed `satisfies typeof en`,
  * so they stop compiling until they carry the new key too. Values are plain
  * `string` (no `as const`) precisely so translations are free to differ.
  */

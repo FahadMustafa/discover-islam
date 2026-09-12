@@ -16,7 +16,7 @@
   name: Encyclopedia of the Noble Quran (QuranEnc)
   url: https://quranenc.com/en/home
   publisher: Noor International Center, Riyadh, Saudi Arabia
-  languages: [en, ar, es, fr, pt, de, ru, zh, hi, id]
+  languages: [en, ar, es, fr, pt, de, ru, zh, hi, id, ja, ko]
   license: >-
     Explicit reuse terms published in the "Terms and Policies" panel on
     https://quranenc.com/en/home. Verbatim: "Contents of the translations can be
@@ -41,6 +41,8 @@
     zh: '努尔国际中心，沙特阿拉伯利雅得'
     hi: 'नूर इंटरनेशनल सेंटर, रियाद, सऊदी अरब'
     id: 'Pusat Internasional Noor, Riyadh, Arab Saudi'
+    ja: 'ヌール国際センター、サウジアラビア・リヤド'
+    ko: '누르 국제센터, 사우디아라비아 리야드'
   notesByLang:
     ar: 'مكتبة لترجمات معاني القرآن الكريم يصدرها مركز نور الدولي في الرياض. وتوفر رابطًا للقراءة بكل لغة يغطيها هذا الموقع.'
     es: 'Una biblioteca de traducciones del Corán publicada por el Centro Internacional Noor, en Riad. Ofrece un enlace de lectura para cada idioma de este sitio.'
@@ -51,6 +53,8 @@
     zh: '由利雅得努尔国际中心发布的《古兰经》译文库，为本站涵盖的每种语言提供独立的阅读链接。'
     hi: 'रियाद के नूर इंटरनेशनल सेंटर द्वारा प्रकाशित क़ुरआन अनुवादों का संग्रह। इस साइट की हर भाषा के लिए इसमें पढ़ने का अलग लिंक है।'
     id: "Perpustakaan terjemahan Al-Qur'an yang diterbitkan Pusat Internasional Noor di Riyadh. Tersedia tautan bacaan untuk setiap bahasa di situs ini."
+    ja: 'リヤドのヌール国際センターが公開しているクルアーン翻訳のライブラリー。このサイトが扱うすべての言語に、読むためのリンクがあります。'
+    ko: '리야드의 누르 국제센터가 펴내는 꾸란 번역본 모음. 이 사이트가 다루는 모든 언어에 읽기 링크가 마련되어 있습니다.'
   perLanguage:
     en: https://quranenc.com/en/browse/english_saheeh
     ar: https://quranenc.com/en/browse/arabic_moyassar
@@ -62,6 +66,8 @@
     zh: https://quranenc.com/en/browse/chinese_makin
     hi: https://quranenc.com/en/browse/hindi_omari
     id: https://quranenc.com/en/browse/indonesian_affairs
+    ja: https://quranenc.com/en/browse/japanese_saeedsato
+    ko: https://quranenc.com/en/browse/korean_hamid
 
 - id: islamhouse
   name: IslamHouse
@@ -69,7 +75,7 @@
   publisher: >-
     Islamic Propagation Office in Rabwah, a cooperative dawah office in Riyadh
     supervised by the Ministry of Islamic Affairs
-  languages: [en, ar, es, fr, pt, de, ru, zh, hi, id]
+  languages: [en, ar, es, fr, pt, de, ru, zh, hi, id, ja, ko]
   license: >-
     No explicit reuse or copyright terms found. The only policy document linked from
     the site is a privacy policy at https://d1.islamhouse.com/html/policy.htm, which
@@ -90,6 +96,8 @@
     zh: '利雅得拉布瓦伊斯兰宣教合作办公室，由伊斯兰事务部监管'
     hi: 'रब्वा (रियाद) का इस्लामी प्रचार कार्यालय, इस्लामी मामलों के मंत्रालय की देखरेख में चलने वाला सहकारी दावा कार्यालय'
     id: 'Kantor Dakwah Islam di Rabwah, kantor dakwah kooperatif di Riyadh di bawah pengawasan Kementerian Urusan Islam'
+    ja: 'リヤドのラブワにあるイスラーム布教事務所。イスラーム問題省の監督下にあるダアワ協同事務所です'
+    ko: '리야드 라브와의 이슬람 선교 사무소. 이슬람부의 감독을 받는 협동 다와 사무소입니다'
   notesByLang:
     ar: 'مكتبة كبيرة من الكتب والمقالات والتسجيلات الصوتية التي تعرّف بالإسلام، يديرها مكتب دعوي في الرياض بإشراف وزارة الشؤون الإسلامية السعودية. وينشر بكل لغة يغطيها هذا الموقع.'
     es: 'Una amplia biblioteca de libros, artículos y audios que presentan el islam, gestionada por una oficina de dawah en Riad bajo la supervisión del Ministerio saudí de Asuntos Islámicos. Publica en todos los idiomas que cubre este sitio.'
@@ -100,6 +108,8 @@
     zh: '一个介绍伊斯兰的大型资料库，收有书籍、文章和音频，由利雅得的一家宣教办公室在沙特伊斯兰事务部监管下运营。本站涵盖的每种语言，它都有出版。'
     hi: 'इस्लाम का परिचय देने वाली किताबों, लेखों और ऑडियो का बड़ा संग्रह, जिसे रियाद का एक दावा कार्यालय सऊदी इस्लामी मामलों के मंत्रालय की देखरेख में चलाता है। यह इस साइट की हर भाषा में प्रकाशित करता है।'
     id: 'Perpustakaan besar berisi buku, artikel, dan audio yang memperkenalkan Islam, dikelola kantor dakwah di Riyadh di bawah pengawasan Kementerian Urusan Islam Arab Saudi. Ia menerbitkan dalam setiap bahasa yang dicakup situs ini.'
+    ja: 'イスラームを紹介する書籍、記事、音声を集めた大きなライブラリー。サウジアラビアのイスラーム問題省の監督下で、リヤドのダアワ事務所が運営しています。このサイトが扱うすべての言語で出版しています。'
+    ko: '이슬람을 소개하는 책과 글, 음성 자료를 갖춘 큰 자료실로, 사우디 이슬람부의 감독 아래 리야드의 다와 사무소가 운영합니다. 이 사이트가 다루는 모든 언어로 자료를 펴냅니다.'
 
 - id: ksu-electronic-mosaf
   name: Electronic Mosaf Project (Ayat)
@@ -130,6 +140,8 @@
     zh: '沙特国王大学电子技术中心，利雅得'
     hi: 'इलेक्ट्रॉनिक टेक्नोलॉजी सेंटर, किंग सऊद विश्वविद्यालय, रियाद'
     id: 'Pusat Teknologi Elektronik, Universitas King Saud, Riyadh'
+    ja: '電子技術センター、キング・サウード大学、リヤド'
+    ko: '전자기술센터, 킹 사우드 대학교, 리야드'
   notesByLang:
     ar: 'مصحف إلكتروني من جامعة الملك سعود، وهي مؤسسة حكومية سعودية. يعرض مصحف المدينة مصوَّرًا مع الترجمة التي تختارها وتلاوة الحصري.'
     es: 'Un lector del Corán de la Universidad Rey Saúd, una institución pública saudí. Muestra el mushaf de Medina escaneado junto a la traducción que elijas y la recitación de Al-Husary.'
@@ -140,6 +152,8 @@
     zh: '沙特国王大学（沙特政府机构）推出的《古兰经》阅读器。它把麦地那版扫描经文、你选择的译文和胡萨里的诵读配在一起。'
     hi: 'किंग सऊद विश्वविद्यालय, एक सऊदी सरकारी संस्थान, का क़ुरआन रीडर। इसमें मदीना मुसहफ़ की स्कैन प्रति आपके चुने हुए अनुवाद और हुसरी की तिलावत के साथ मिलती है।'
     id: "Pembaca Al-Qur'an dari Universitas King Saud, lembaga pemerintah Arab Saudi. Ia menyandingkan pindaian mushaf Madinah dengan terjemahan pilihan Anda dan bacaan Al-Husary."
+    ja: 'サウジアラビアの国立大学であるキング・サウード大学のクルアーン・リーダー。マディーナ版ムスハフのスキャン画像に、選んだ翻訳とフサリーの朗誦を並べて表示します。'
+    ko: '사우디 국립 기관인 킹 사우드 대학교가 만든 꾸란 리더. 마디나 무스하프 스캔본에 원하는 번역본과 후사리의 낭송을 함께 보여줍니다.'
   perLanguage:
     ar: 'https://quran.ksu.edu.sa/index.php#aya=1_1&m=hafs&qaree=husary&trans=ar_mu'
     en: 'https://quran.ksu.edu.sa/index.php#aya=1_1&m=hafs&qaree=husary&trans=en_sh'
@@ -155,7 +169,7 @@
   name: Quran.com
   url: https://quran.com/
   publisher: Quran Foundation
-  languages: [en, ar, es, fr, pt, de, ru, zh, hi, id]
+  languages: [en, ar, es, fr, pt, de, ru, zh, hi, id, ja, ko]
   license: >-
     Full terms at https://quran.com/terms-and-conditions (fetched, HTTP 200), titled
     "END USER SOFTWARE LICENSE AND TERMS OF SERVICE AGREEMENT". It governs use of the
@@ -164,8 +178,8 @@
     at https://quran.com/about-us, both HTTP 200.
   notes: >-
     A Quran reader from the Quran Foundation, an independent nonprofit.
-    Translation language and interface language are separate choices; the German
-    and Hindi links open translated text in the English interface.
+    Translation language and interface language are separate choices; the German,
+    Hindi, Japanese and Korean links open translated text in the English interface.
   publisherByLang:
     ar: 'مؤسسة القرآن'
     es: 'Quran Foundation'
@@ -176,6 +190,8 @@
     zh: '古兰经基金会'
     hi: 'क़ुरआन फ़ाउंडेशन'
     id: 'Quran Foundation'
+    ja: 'クルアーン財団'
+    ko: '꾸란 재단'
   notesByLang:
     ar: 'مصحف إلكتروني من مؤسسة القرآن، وهي منظمة مستقلة غير ربحية. لغة الترجمة ولغة الواجهة خياران منفصلان؛ فرابطا الألمانية والهندية يعرضان الترجمة بواجهة إنجليزية.'
     es: 'Un lector del Corán de la Quran Foundation, una organización independiente sin ánimo de lucro. El idioma de la traducción y el de la interfaz se eligen por separado; los enlaces de alemán e hindi muestran el texto traducido en una interfaz en inglés.'
@@ -186,6 +202,8 @@
     zh: '独立非营利组织古兰经基金会推出的《古兰经》阅读器。译文语言和界面语言可分别选择；德语和印地语链接会在英文界面中显示相应译文。'
     hi: 'स्वतंत्र ग़ैर-लाभकारी संस्था क़ुरआन फ़ाउंडेशन का क़ुरआन रीडर। अनुवाद और इंटरफ़ेस की भाषा अलग-अलग चुनी जा सकती है; जर्मन और हिंदी के लिंक अंग्रेज़ी इंटरफ़ेस में अनुवाद दिखाते हैं।'
     id: "Pembaca Al-Qur'an dari Quran Foundation, lembaga nirlaba independen. Bahasa terjemahan dan bahasa antarmuka dapat dipilih secara terpisah; tautan bahasa Jerman dan Hindi menampilkan terjemahan dalam antarmuka berbahasa Inggris."
+    ja: '独立した非営利団体クルアーン財団のクルアーン・リーダー。翻訳の言語と画面の言語は別々に選べます。ドイツ語、ヒンディー語、日本語、韓国語のリンクは、英語の画面に翻訳文を表示します。'
+    ko: '독립 비영리 단체인 꾸란 재단이 만든 꾸란 리더. 번역 언어와 화면 언어는 따로 고를 수 있어서, 독일어, 힌디어, 일본어, 한국어 링크는 영어 화면에 번역문을 띄웁니다.'
   perLanguage:
     en: https://quran.com/en
     ar: https://quran.com/ar
@@ -197,12 +215,14 @@
     zh: https://quran.com/zh
     hi: https://quran.com/1?translations=122
     id: https://quran.com/id
+    ja: https://quran.com/1?translations=218
+    ko: https://quran.com/1?translations=219
 
 - id: kfgqpc
   name: King Fahd Glorious Quran Printing Complex, translations of the meanings of the Quran
   url: https://qurancomplex.gov.sa/quran-translations/
   publisher: King Fahd Glorious Quran Printing Complex, Madinah (Saudi Ministry of Islamic Affairs)
-  languages: [en, ar, es, fr, pt, de, ru, zh, hi, id]
+  languages: [en, ar, es, fr, pt, de, ru, zh, hi, id, ja, ko]
   license: >-
     No reuse or copyright terms page found. The only policy document on the site is
     https://qurancomplex.gov.sa/privacypolicy/ (fetched, HTTP 200), which is a privacy
@@ -223,6 +243,8 @@
     zh: '法赫德国王《古兰经》印制局，麦地那（沙特伊斯兰事务部）'
     hi: 'किंग फ़हद क़ुरआन मुद्रण परिसर, मदीना (सऊदी इस्लामी मामलों का मंत्रालय)'
     id: "Kompleks Percetakan Al-Qur'an Raja Fahd, Madinah (Kementerian Urusan Islam Arab Saudi)"
+    ja: 'キング・ファハド・クルアーン印刷複合体、マディーナ（サウジアラビア・イスラーム問題省）'
+    ko: '킹 파흐드 꾸란 인쇄청, 마디나(사우디 이슬람부)'
   notesByLang:
     ar: 'الناشر الحكومي السعودي للمصحف المطبوع ولترجمات معانيه الرسمية، تابع لوزارة الشؤون الإسلامية في المدينة المنورة. يتيح فهرسه تنزيل الترجمات بحسب اللغة بصيغة PDF. وقد تكون هذه الملفات كبيرة الحجم، إذ يتجاوز بعضها 500 ميغابايت.'
     es: 'El editor estatal saudí del mushaf impreso y de las traducciones oficiales de sus significados, dependiente del Ministerio de Asuntos Islámicos en Medina. Su catálogo ofrece descargas en PDF por idioma. La traducción al español es una descarga PDF de gran tamaño, de unos 59 MB.'
@@ -233,9 +255,13 @@
     zh: '沙特官方的印本《古兰经》及其经义官方译本的出版机构，隶属沙特伊斯兰事务部，位于麦地那。目录按语言提供 PDF 下载。中文译本可下载为大型 PDF 文件，约 15 MB。'
     hi: 'छपे हुए मुसहफ़ और उसके अर्थों के आधिकारिक अनुवादों का सऊदी सरकारी प्रकाशक, जो मदीना में इस्लामी मामलों के मंत्रालय का हिस्सा है। इसकी सूची में भाषा के अनुसार PDF डाउनलोड उपलब्ध हैं। हिंदी अनुवाद लगभग 230 MB की बड़ी PDF फ़ाइल के रूप में डाउनलोड किया जा सकता है।'
     id: 'Penerbit negara Arab Saudi untuk mushaf cetak dan terjemahan resmi maknanya, bagian dari Kementerian Urusan Islam di Madinah. Katalognya menyediakan unduhan PDF menurut bahasa. Terjemahan bahasa Indonesia tersedia sebagai unduhan PDF besar, sekitar 584 MB.'
+    ja: '印刷版ムスハフとその意味の公式翻訳を手がけるサウジアラビア政府の出版機関で、マディーナにあるイスラーム問題省の一部です。カタログでは言語ごとに PDF をダウンロードできます。日本語訳は約 695 MB という非常に大きな PDF ファイルとしてダウンロードします。'
+    ko: '인쇄본 무스하프와 그 의미의 공식 번역본을 펴내는 사우디 국가 출판 기관으로, 마디나에 있는 이슬람부 소속입니다. 목록에서 언어별로 PDF를 내려받을 수 있습니다. 한국어 번역본은 약 29 MB의 큰 PDF 파일로 내려받게 됩니다.'
   perLanguage:
     es: https://qurancomplex.gov.sa/wp-content/uploads/isdarat/translations/spanish_nqt.pdf
     de: https://qurancomplex.gov.sa/wp-content/uploads/isdarat/translations/german.pdf
     zh: https://qurancomplex.gov.sa/wp-content/uploads/isdarat/translations/chinese-nqt-1.pdf
     hi: https://qurancomplex.gov.sa/wp-content/uploads/isdarat/translations/hindi-1.pdf
     id: https://qurancomplex.gov.sa/wp-content/uploads/isdarat/translations/indonesian-1.pdf
+    ja: https://qurancomplex.gov.sa/wp-content/uploads/isdarat/translations/japanese-1.pdf
+    ko: https://qurancomplex.gov.sa/wp-content/uploads/isdarat/translations/korean-1.pdf
