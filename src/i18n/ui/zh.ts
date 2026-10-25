@@ -9,6 +9,7 @@ import type { en } from './en.ts';
 export const zh = {
   siteTitle: '走近伊斯兰',
   siteTagline: '用你的语言了解伊斯兰。',
+  homeTitle: '伊斯兰与《古兰经》入门',
 
   chooseLanguage: '选择语言',
   languageChooserNote: '本站以这些语言发布。',

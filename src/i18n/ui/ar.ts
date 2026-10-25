@@ -9,6 +9,7 @@ import type { en } from './en.ts';
 export const ar = {
   siteTitle: 'اكتشف الإسلام',
   siteTagline: 'مقدمة إلى الإسلام بلغتك.',
+  homeTitle: 'مقدمة إلى الإسلام والقرآن الكريم',
 
   chooseLanguage: 'اختر لغتك',
   languageChooserNote: 'يصدر هذا الموقع بهذه اللغات.',

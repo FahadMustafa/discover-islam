@@ -9,6 +9,7 @@ import type { en } from './en.ts';
 export const ko = {
   siteTitle: '이슬람 알아보기',
   siteTagline: '당신의 언어로 만나는 이슬람 입문.',
+  homeTitle: '이슬람과 꾸란 입문',
 
   chooseLanguage: '언어 선택',
   languageChooserNote: '이 사이트는 다음 언어로 제공됩니다.',

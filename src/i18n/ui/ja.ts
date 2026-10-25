@@ -9,6 +9,7 @@ import type { en } from './en.ts';
 export const ja = {
   siteTitle: 'イスラームを知る',
   siteTagline: 'あなたの言語で読むイスラーム入門。',
+  homeTitle: 'イスラームとクルアーン入門',
 
   chooseLanguage: '言語を選ぶ',
   languageChooserNote: 'このサイトは以下の言語で公開しています。',

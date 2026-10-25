@@ -9,6 +9,7 @@ import type { en } from './en.ts';
 export const hi = {
   siteTitle: 'इस्लाम को जानिए',
   siteTagline: 'इस्लाम का परिचय, आपकी अपनी भाषा में।',
+  homeTitle: 'इस्लाम और क़ुरआन का परिचय',
 
   chooseLanguage: 'अपनी भाषा चुनिए',
   languageChooserNote: 'यह साइट इन भाषाओं में प्रकाशित होती है।',

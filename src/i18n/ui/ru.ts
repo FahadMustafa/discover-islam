@@ -9,6 +9,7 @@ import type { en } from './en.ts';
 export const ru = {
   siteTitle: 'Открой для себя ислам',
   siteTagline: 'Введение в ислам на вашем языке.',
+  homeTitle: 'Введение в ислам и Коран',
 
   chooseLanguage: 'Выберите язык',
   languageChooserNote: 'Сайт выходит на этих языках.',

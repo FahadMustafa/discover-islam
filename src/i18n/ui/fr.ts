@@ -9,6 +9,7 @@ import type { en } from './en.ts';
 export const fr = {
   siteTitle: 'Découvrir l’islam',
   siteTagline: 'Une introduction à l’islam, dans votre langue.',
+  homeTitle: 'Introduction à l’islam et au Coran',
 
   chooseLanguage: 'Choisissez votre langue',
   languageChooserNote: 'Le site est publié dans ces langues.',

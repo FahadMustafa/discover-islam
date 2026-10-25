@@ -8,6 +8,7 @@
 export const en = {
   siteTitle: 'Discover Islam',
   siteTagline: 'An introduction to Islam, in your language.',
+  homeTitle: 'Introduction to Islam and the Quran',
 
   chooseLanguage: 'Choose your language',
   languageChooserNote: 'The site is published in these languages.',

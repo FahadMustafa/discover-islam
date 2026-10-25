@@ -9,6 +9,7 @@ import type { en } from './en.ts';
 export const id = {
   siteTitle: 'Mengenal Islam',
   siteTagline: 'Pengantar tentang Islam, dalam bahasa Anda.',
+  homeTitle: "Pengantar tentang Islam dan Al-Qur'an",
 
   chooseLanguage: 'Pilih bahasa Anda',
   languageChooserNote: 'Situs ini terbit dalam bahasa-bahasa berikut.',
