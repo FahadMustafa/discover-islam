@@ -9,7 +9,9 @@
  * its public translations API lists fewer entries and no language names.
  *
  * Endonym overrides cover languages where QuranEnc gives the name in Arabic
- * script for a Latin-script language.
+ * script for a Latin-script language, in Arabic for Hebrew, or in English.
+ * English overrides cover names QuranEnc gives in Arabic or misspells; they
+ * end up in page titles, so they use the name people search for.
  */
 import { writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -28,6 +30,30 @@ const ENDONYM_OVERRIDES: Record<string, string> = {
   id: 'Bahasa Indonesia',
   kmr: 'Kurmancî',
   nqo: 'ߒߞߏ',
+  he: 'עברית',
+  uk: 'Українська',
+  ky: 'Кыргызча',
+};
+
+const ENGLISH_OVERRIDES: Record<string, string> = {
+  be: 'Belarusian',
+  hr: 'Croatian',
+  kbd: 'Circassian',
+  ceb: 'Cebuano',
+  ilp: 'Iranun',
+  ku: 'Sorani Kurdish',
+  kmr: 'Kurmanji Kurdish',
+  gu: 'Gujarati',
+  pa: 'Punjabi',
+  om: 'Oromo',
+  luy: 'Luhya',
+  lg: 'Luganda',
+  nqo: 'N’Ko',
+  rn: 'Kirundi',
+  dag: 'Dagbani',
+  ak: 'Akan',
+  ln: 'Lingala',
+  sn: 'Shona',
 };
 
 /** Right-to-left scripts among QuranEnc's languages, by ISO code. */
@@ -49,7 +75,7 @@ function decode(text: string): string {
   return text
     .replace(/&amp;/g, '&')
     .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'")
+    .replace(/&#0?39;/g, "'")
     .replace(/⁠/g, '')
     .trim();
 }
@@ -77,14 +103,16 @@ function parse(html: string): Language[] {
     return {
       iso,
       endonym: ENDONYM_OVERRIDES[iso] ?? decode(endonym),
-      english: decode(english),
+      english: ENGLISH_OVERRIDES[iso] ?? decode(english),
       dir: RTL.has(iso) ? 'rtl' : 'ltr',
       translations,
     };
   });
 }
 
+/** Single-quoted unless the value has an apostrophe, as Prettier writes it. */
 function yamlString(value: string): string {
+  if (value.includes("'") && !/["\\]/.test(value)) return `"${value}"`;
   return `'${value.replace(/'/g, "''")}'`;
 }
 

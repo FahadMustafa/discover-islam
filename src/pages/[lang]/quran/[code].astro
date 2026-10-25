@@ -33,7 +33,10 @@ const lang: LangCode = DEFAULT_LANG;
 const t = useTranslations(lang);
 const { english, endonym, dir, translations } = entry.data;
 
-const title = `The Quran in ${english}`;
+// The endonym goes in the <title> too: people search in their own language.
+const showEndonym = endonym.toLocaleLowerCase() !== english.toLocaleLowerCase();
+const heading = `The Quran in ${english}`;
+const title = showEndonym ? `${heading} (${endonym})` : heading;
 const description =
   translations.length === 1
     ? `Read the Quran in ${english} (${endonym}): a translation of its meanings published by the Encyclopedia of the Noble Quran (QuranEnc), Noor International Center, Riyadh.`
@@ -72,9 +75,9 @@ const jsonLd = [
       <QuranMark class="page-header__mark" />
       <div>
         <h1>
-          {title}
+          {heading}
           {
-            endonym.toLocaleLowerCase() !== english.toLocaleLowerCase() && (
+            showEndonym && (
               <Fragment>
                 {' '}
                 <bdi lang={entry.id} dir={dir} class="page-header__endonym">
