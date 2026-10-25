@@ -18,7 +18,9 @@ sources:
   - title: クルアーン6章141節・収穫の日に定めの分を（QuranEnc、サイード佐藤訳）
     url: https://quranenc.com/en/browse/japanese_saeedsato/6/141
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-10-25'
 ---
 
 六つの信仰箇条がムスリムの抱くものだとすれば、五行はムスリムの行うものです。おすすめではなく義務であり、ジャカルタでもカサブランカでも同じ形をとります。縁もゆかりもない文化圏のムスリム同士が、一目で互いの実践を見分けられるのは、おもにそのためです。

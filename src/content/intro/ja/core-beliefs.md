@@ -18,7 +18,9 @@ sources:
   - title: イーマーンの基幹 - ⑥定命への信仰（イスラームハウス）
     url: https://islamhouse.com/ja/articles/50583/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-10-25'
 ---
 
 ムスリムの教師たちは、信仰の内容をふつう六つの項目に整理します。一度署名して終わる入会申込書のようなものではなく、持ち続け、考え、日々の暮らしとともに生きるためのものです。六つをまとめて信仰箇条、アラビア語でイーマーンと呼びます。

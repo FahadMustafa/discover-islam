@@ -10,7 +10,9 @@ sources:
   - title: 꾸란 의미의 한국어 번역, 하미드 최 (꾸란백과사전)
     url: https://quranenc.com/en/browse/korean_hamid
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-10-25'
 ---
 
 무슬림은 꾸란이 하나님의 말씀이며, 천사 가브리엘을 통해 약 23년에 걸쳐 무함마드(그분께 평화와 축복이 있기를)에게 아랍어로 한 마디 한 마디 주어졌고, 앞으로 내려올 마지막 경전이라고 믿습니다. _꾸란_이라는 말 자체가 '낭송'을 뜻하는데, 이것이 쓸 만한 실마리입니다. 이 책은 쓰이기 전에 들린 책이고, 무슬림은 지금도 귀로 익힙니다.

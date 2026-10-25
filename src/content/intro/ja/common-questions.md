@@ -18,7 +18,9 @@ sources:
   - title: 日本語クルアーン翻訳・サイード佐藤訳（QuranEnc）
     url: https://quranenc.com/en/browse/japanese_saeedsato
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-10-25'
 ---
 
 いちばんよく尋ねられるのはこのあたりなので、飾らずにお答えします。

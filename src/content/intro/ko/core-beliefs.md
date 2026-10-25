@@ -10,7 +10,9 @@ sources:
   - title: 꾸란과 정통 하디스에 근거한 이슬람 지식 제1부 (이슬람하우스)
     url: https://islamhouse.com/ko/books/2813706/
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-10-25'
 ---
 
 무슬림 학자들은 보통 신앙을 여섯 가지 조항으로 정리해 가르칩니다. 한 번 서명하고 끝나는 가입 서류 같은 것이 아니라, 품고 다니며 곱씹고 생활 속에서 함께 살아내도록 되어 있는 목록입니다. 이 여섯 가지를 아랍어로 이만(_iman_), 곧 믿음의 조항이라고 부릅니다.

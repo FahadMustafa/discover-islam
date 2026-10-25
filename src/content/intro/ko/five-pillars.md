@@ -16,7 +16,9 @@ sources:
   - title: 꾸란 6장 141절, 수확 때 내야 할 몫 (꾸란 백과사전, 최영길 번역)
     url: https://quranenc.com/en/browse/korean_hamid/6/141
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-10-25'
 ---
 
 여섯 가지 믿음의 조항이 무슬림이 품는 것이라면, 다섯 기둥은 무슬림이 하는 일입니다. 권고가 아니라 의무이며, 자카르타에서든 카사블랑카에서든 같은 형태로 행해집니다. 서로 아무 관계도 없는 문화권의 무슬림들이 서로의 실천을 한눈에 알아보는 이유가 대체로 여기에 있습니다.

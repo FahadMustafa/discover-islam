@@ -14,7 +14,9 @@ sources:
   - title: 꾸란 의미의 한국어 번역, 최영길 (꾸란 백과사전)
     url: https://quranenc.com/en/browse/korean_hamid
 review:
-  status: draft
+  status: reviewed
+  reviewer: Fahad Mustafa
+  date: '2026-10-25'
 ---
 
 아래 질문들이 다른 어떤 질문보다 자주 나오므로, 있는 그대로 답합니다.
