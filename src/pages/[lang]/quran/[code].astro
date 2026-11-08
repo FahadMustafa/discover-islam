@@ -4,6 +4,10 @@
  * "Quran in Swahili" has a URL of its own rather than an anchor inside a
  * 70-entry list. English only: QuranEnc's own interface is English, and
  * twelve near-identical copies of each page would be thin content.
+ *
+ * noindex and out of the sitemap since 2026-11: 71 template pages were 37% of
+ * the site and lost every impression when Google's September 2026 spam update
+ * finished. Readers still reach them from the /en/quran/ index.
  */
 import type { GetStaticPaths } from 'astro';
 
@@ -69,7 +73,14 @@ const jsonLd = [
 ];
 ---
 
-<Base lang={lang} title={title} description={description} availableIn={[lang]} jsonLd={jsonLd}>
+<Base
+  lang={lang}
+  title={title}
+  description={description}
+  availableIn={[lang]}
+  jsonLd={jsonLd}
+  noindex
+>
   <div class="shell folio">
     <header class="page-header page-header--marked">
       <QuranMark class="page-header__mark" />

@@ -33,8 +33,8 @@ interface Props {
   readonly jsonLd?: readonly JsonLd[] | undefined;
   /**
    * Keep the page out of the index and emit no canonical or alternates. For
-   * pages that have no URL of their own — the 404, which is served under
-   * whatever address the reader mistyped.
+   * the 404, which has no URL of its own, and for pages we deliberately keep
+   * out of search (the /en/quran/{code}/ template pages).
    */
   readonly noindex?: boolean | undefined;
 }

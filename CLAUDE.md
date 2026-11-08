@@ -93,7 +93,8 @@ visual changes with a real render (puppeteer-core against the cached Chrome at
   `src/lib/sitemap-root.ts`. Home cluster x-default is `/`, all others `en`.
   Quran pages use `quranTitle`/`quranDescription` (language-named) for
   `<title>` and description; `/en/quran/{code}/` exists for every catalogue
-  language not on the site (English only, by decision). `/llms.txt` is built
+  language not on the site (English only, by decision; noindex and out of
+  the sitemap since 2026-11, see README). `/llms.txt` is built
   by `src/pages/llms.txt.ts` from `src/lib/llms.ts`.
 - Styling: `src/styles/tokens.css` (palette, scale) and `base.css` (everything,
   no scoped styles). Per-language font metrics are injected on `<html style>`

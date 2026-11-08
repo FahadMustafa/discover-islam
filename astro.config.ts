@@ -16,6 +16,8 @@ const sitemapLocales = Object.fromEntries(
 // chooser is put back by the sitemapRoot integration below, which can express
 // the alternates the plugin gets wrong — see src/lib/sitemap-root.ts.
 const excludedPaths = ['/', ...draftIntroPaths(import.meta.dirname)];
+// The noindex /en/quran/{code}/ pages; see src/pages/[lang]/quran/[code].astro.
+const noindexPath = /^\/en\/quran\/[^/]+\/$/;
 
 // https://astro.build/config
 export default defineConfig({
@@ -36,7 +38,10 @@ export default defineConfig({
   integrations: [
     sitemap({
       i18n: { defaultLocale: DEFAULT_LANG, locales: sitemapLocales },
-      filter: (page) => !excludedPaths.includes(new URL(page).pathname),
+      filter: (page) => {
+        const { pathname } = new URL(page);
+        return !excludedPaths.includes(pathname) && !noindexPath.test(pathname);
+      },
     }),
     // Must come after sitemap(): it rewrites what that integration wrote.
     sitemapRoot(),
