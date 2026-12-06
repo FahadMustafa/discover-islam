@@ -1,5 +1,6 @@
 ---
 title: Pertanyaan yang sering muncul
+seoTitle: Pertanyaan Umum tentang Islam
 description: 'Jawaban lugas atas pertanyaan yang paling awal ditanyakan tentang Islam: Allah, Nabi Isa, syariat, kekerasan, perempuan, dan budaya.'
 order: 7
 sources:
@@ -17,6 +18,7 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
 Pertanyaan-pertanyaan ini muncul lebih sering daripada yang lain, jadi
@@ -24,7 +26,7 @@ jawabannya diberikan apa adanya.
 
 ## Apakah Allah adalah Tuhan yang lain?
 
-Bukan. _Allah_ adalah kata Arab untuk Tuhan, dan orang Kristen serta Yahudi
+Bukan. _Allah_ adalah kata Arab untuk [Tuhan](/id/intro/god-in-islam/), dan orang Kristen serta Yahudi
 berbahasa Arab juga memakainya. Di Indonesia hal ini terlihat jelas: Alkitab
 berbahasa Indonesia memakai kata Allah, dan begitu pula umat Katolik dan Protestan
 dalam ibadah mereka. Umat Muslim memahami diri mereka menyembah Tuhan yang sama
@@ -96,8 +98,8 @@ seseorang.
 
 ## Bagaimana cara mempelajarinya lebih jauh?
 
-Bacalah Al-Qur'an dalam terjemahan, sebaiknya lebih dari satu versi, dan lihat
+Bacalah [Al-Qur'an](/id/intro/the-quran/) dalam terjemahan, sebaiknya lebih dari satu versi, dan lihat
 sendiri apa yang dilakukan teksnya, bukan apa yang dikatakan orang tentangnya.
-Situs ini menautkan terjemahan dalam beberapa bahasa lengkap dengan nama
+Situs ini menautkan [terjemahan dalam beberapa bahasa](/id/quran/) lengkap dengan nama
 penerjemahnya. Kalau Anda lebih suka bertanya langsung, sebagian besar masjid
 bersedia menerima tamu dan menjawab pertanyaan tanpa tuntutan apa pun.

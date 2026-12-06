@@ -11,6 +11,7 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
 Umat Muslim menyebut Tuhan dengan nama _Allah_. Kata itu bukan nama bagi sesembahan
@@ -23,8 +24,8 @@ jamak dan tidak punya bentuk perempuan, sehingga bahasanya sendiri menolak
 gagasan tentang banyak tuhan atau tentang pendamping ilahi.
 
 Kalimat _la ilaha illa Allah_, tidak ada yang berhak disembah selain Allah,
-menyatakan _tauhid_, keesaan Allah, pokok akidah Islam. Kalimat ini merupakan
-bagian pertama dari dua kalimat syahadat. Seseorang menjadi Muslim dengan
+menyatakan _tauhid_, keesaan Allah, [pokok akidah Islam](/id/intro/core-beliefs/). Kalimat ini merupakan
+bagian pertama dari [dua kalimat syahadat](/id/intro/five-pillars/). Seseorang menjadi Muslim dengan
 mengucapkan keduanya secara tulus serta memahami dan meyakini maknanya:
 "Aku bersaksi bahwa tidak ada yang berhak disembah selain Allah, dan aku
 bersaksi bahwa Muhammad adalah utusan Allah." Mengingkari keesaan Allah atau
@@ -51,7 +52,7 @@ Adil. Al-Khaliq, Yang Maha Pencipta. Al-Basir, Yang Maha Melihat. Orang Muslim
 memakainya dalam doa seperti Anda menyapa seseorang dengan sifat yang sedang
 Anda harapkan darinya.
 
-Berdampingan dengan nama-nama itu berlaku sebuah batas yang tegas. Al-Qur'an
+Berdampingan dengan nama-nama itu berlaku sebuah batas yang tegas. [Al-Qur'an](/id/intro/the-quran/)
 menyatakan bahwa tidak ada sesuatu pun yang serupa dengan Allah, dan teologi
 Islam menerimanya apa adanya: gambaran apa pun yang muncul di kepala, menurut
 definisinya, bukan Dia. Dia tidak masuk ke dalam ciptaan, tidak menjelma menjadi
@@ -60,7 +61,7 @@ mengapa masjid dihiasi pola dan kaligrafi, bukan gambar makhluk.
 
 ## Menemukan-Nya
 
-Islam tidak memperlakukan keberadaan Tuhan sebagai teorema yang menunggu
+[Islam](/id/intro/what-is-islam/) tidak memperlakukan keberadaan Tuhan sebagai teorema yang menunggu
 pembuktian. Anggapannya, setiap orang lahir dengan kepekaan bawaan akan adanya
 pencipta, yang dalam bahasa Arab disebut _fitrah_, dan kebiasaan serta didikan
 bisa menguburnya tetapi tidak menghapusnya. Dari sebuah kapal Anda menyimpulkan

@@ -1,5 +1,6 @@
 ---
 title: Common questions
+seoTitle: Common Questions About Islam
 description: 'Straight answers to the questions people ask first about Islam: Allah, Jesus, sharia, jihad, women, and where to read more.'
 order: 7
 sources:
@@ -19,13 +20,14 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
 These come up more than any others, so they get plain answers.
 
 ## Is Allah a different god?
 
-No. _Allah_ is the Arabic word for God, and Arabic-speaking Christians and Jews
+No. _Allah_ is the Arabic word for [God](/en/intro/god-in-islam/), and Arabic-speaking Christians and Jews
 use it too. Open an Arabic Bible and it appears wherever an English Bible says
 God. Muslims understand themselves to be worshipping the God of Noah, Abraham,
 Moses and Jesus. The word survives untranslated in English partly out of habit
@@ -83,8 +85,7 @@ describe wearing it as a decision they made rather than one made for them.
 
 ## How do I learn more?
 
-Read the Quran in a translation, ideally more than one, and see what the text
-does rather than what people say it does. This site links to translations in
-several languages with their translators named. If you would rather talk to
+Read [the Quran](/en/intro/the-quran/) in a translation, ideally more than one, and see what the text
+does rather than what people say it does. This site links to [Quran translations in several languages](/en/quran/) with their translators named. If you would rather talk to
 someone, most mosques will show a visitor around and answer questions without
 any expectation attached.

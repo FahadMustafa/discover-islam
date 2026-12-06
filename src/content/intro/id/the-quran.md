@@ -1,5 +1,6 @@
 ---
 title: Al-Qur'an
+seoTitle: Apa Itu Al-Qur'an?
 description: Apa itu Al-Qur'an, bagaimana ia diturunkan dan dijaga, bagaimana susunannya, dan bagaimana rasanya benar-benar membacanya.
 order: 3
 sources:
@@ -13,10 +14,11 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
-Umat Muslim meyakini Al-Qur'an adalah firman Allah, diberikan kata demi kata
-dalam bahasa Arab kepada Nabi Muhammad shallallahu 'alaihi wasallam melalui malaikat Jibril selama kurang
+Umat Muslim meyakini Al-Qur'an adalah firman [Allah](/id/intro/god-in-islam/), diberikan kata demi kata
+dalam bahasa Arab kepada [Nabi Muhammad shallallahu 'alaihi wasallam](/id/intro/the-prophet-muhammad/) melalui malaikat Jibril selama kurang
 lebih dua puluh tiga tahun, dan bahwa ia adalah kitab suci terakhir yang
 diturunkan. Kata _qur'an_ sendiri berarti bacaan, dan itu petunjuk yang berguna:
 kitab ini didengar sebelum ditulis, dan sampai sekarang umat Muslim masih
@@ -70,4 +72,4 @@ judul terjemahan makna, bukan terjemahan kitabnya. Itu bukan peringatan agar
 Anda menjauh. Itu alasan untuk membaca lebih dari satu versi bila
 memungkinkan, dan untuk memperlakukan satu susunan kata bahasa Indonesia sebagai
 jalan masuk, bukan kata akhir. Sumber-sumber yang terdaftar di situs ini
-menautkan terjemahan dalam berbagai bahasa, lengkap dengan nama penerjemahnya.
+menautkan [terjemahan dalam berbagai bahasa](/id/quran/), lengkap dengan nama penerjemahnya.

@@ -1,5 +1,6 @@
 ---
 title: The Quran
+seoTitle: What is the Quran?
 description: What the Quran is, how it was revealed and preserved, how it is arranged, and what reading it is actually like.
 order: 3
 sources:
@@ -13,10 +14,11 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
-Muslims believe the Quran is the speech of God, given word for word in Arabic to
-Muhammad, peace be upon him, through the angel Gabriel over roughly twenty-three years, and that it
+Muslims believe the Quran is the speech of [God](/en/intro/god-in-islam/), given word for word in Arabic to
+[Muhammad, peace be upon him](/en/intro/the-prophet-muhammad/), through the angel Gabriel over roughly twenty-three years, and that it
 is the last scripture that will be sent. The word _quran_ means recitation,
 which is a useful clue: this is a book that was heard before it was written, and
 Muslims still learn it by ear.
@@ -64,5 +66,5 @@ about a text with layers in it, so published versions are usually titled as
 translations of the meanings rather than of the book. That is not a warning to
 stay away. It is a reason to read more than one version where you can, and to
 treat any single English wording as an approach rather than the last word. The
-sources listed on this site link to translations in a range of languages,
+[Quran translations listed on this site](/en/quran/) link to editions in a range of languages,
 published with their translators named.

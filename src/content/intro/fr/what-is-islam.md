@@ -13,6 +13,7 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
 Commençons par le mot. _Islam_ est un mot arabe et il signifie soumission :
@@ -22,7 +23,7 @@ tient dans cet état de soumission est un _muslim_, un musulman. Le nom de la
 religion décrit donc un acte, et non un fondateur ni un pays d’origine. C’est la
 première chose qui mérite d’être sue.
 
-Au centre de cet acte se trouve une seule affirmation : Dieu est un, sans
+Au centre de cet acte se trouve une seule affirmation : [Dieu est un](/fr/intro/god-in-islam/), sans
 associé, sans descendance, sans égal, et Lui seul mérite d’être adoré. Les
 musulmans L’appellent Allah, qui est tout simplement le mot arabe pour Dieu. Les
 chrétiens et les juifs arabophones l’emploient dans leurs prières et dans leurs
@@ -33,18 +34,18 @@ La seconde moitié de l’affirmation porte sur la manière dont on pourrait sav
 tout cela. Les musulmans tiennent que Dieu a envoyé des prophètes à chaque
 peuple, chacun porteur de la même consigne, n’adorer que Dieu, chacun parlant
 aux conditions particulières de ceux vers qui il était envoyé. Adam, Noé,
-Abraham, Moïse, David et Jésus figurent tous dans le Coran comme prophètes, et un
-musulman doit croire en eux tous sans en dresser un contre l’autre. Muhammad, paix et salut sur lui, qui
+Abraham, Moïse, David et Jésus figurent tous dans [le Coran](/fr/intro/the-quran/) comme prophètes, et un
+musulman doit croire en eux tous sans en dresser un contre l’autre. [Muhammad, paix et salut sur lui](/fr/intro/the-prophet-muhammad/), qui
 a vécu en Arabie au VIIᵉ siècle, est compris comme le dernier de cette lignée.
 Ainsi lu, l’islam n’a pas commencé en 610 : il est le message que portait chaque
 prophète, sous sa forme dernière et définitive.
 
 ## Ce que les musulmans croient, ce qu’ils font
 
-La croyance se résume d’ordinaire en six articles : Dieu, Ses anges, Ses
+La croyance se résume d’ordinaire en [six articles](/fr/intro/core-beliefs/) : Dieu, Ses anges, Ses
 prophètes, les livres qu’Il a révélés, le Jour du jugement, et le décret divin,
 c’est-à-dire que rien n’advient hors de la connaissance et de la volonté de Dieu.
-La pratique se résume en cinq piliers : l’attestation de foi, la prière cinq fois
+La pratique se résume en [cinq piliers](/fr/intro/five-pillars/) : l’attestation de foi, la prière cinq fois
 par jour, un versement annuel aux pauvres appelé _zakât_, le jeûne du mois de
 Ramadan, et le pèlerinage à La Mecque une fois dans la vie pour qui en a les
 moyens. Chaque liste a sa page ici.

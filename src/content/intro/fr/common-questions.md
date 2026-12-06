@@ -1,5 +1,6 @@
 ---
 title: 'Questions fréquentes'
+seoTitle: 'Questions fréquentes sur l’islam'
 description: 'Réponses directes aux questions qui viennent d’abord : Allah, Jésus, la charia, la violence, les femmes et le voile, islam et islamisme.'
 order: 7
 sources:
@@ -19,13 +20,14 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
 Ces questions reviennent plus que les autres. Voici des réponses simples.
 
 ## Allah est-il un autre dieu ?
 
-Non. _Allah_ est le mot arabe pour Dieu, et les chrétiens et les juifs arabophones
+Non. _Allah_ est le mot arabe pour [Dieu](/fr/intro/god-in-islam/), et les chrétiens et les juifs arabophones
 l’emploient aussi : ouvrez une bible en arabe, il apparaît partout où une bible en
 français écrit Dieu. Les musulmans se comprennent comme adorant le Dieu de Noé,
 d’Abraham, de Moïse et de Jésus. Le mot reste sans traduction en français en partie
@@ -87,7 +89,7 @@ ces sources décrivent le porter comme leur propre décision.
 
 ## Comment en savoir plus ?
 
-Lisez le Coran en traduction, si possible plus d’une, et voyez ce que le texte fait
-plutôt que ce qu’on en dit. Ce site renvoie à des traductions dont les traducteurs
+Lisez [le Coran](/fr/intro/the-quran/) en traduction, si possible plus d’une, et voyez ce que le texte fait
+plutôt que ce qu’on en dit. Ce site renvoie à [des traductions](/fr/quran/) dont les traducteurs
 sont nommés. Sinon, la plupart des mosquées font visiter les lieux et répondent aux
 questions sans rien attendre en retour.

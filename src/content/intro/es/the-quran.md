@@ -1,5 +1,6 @@
 ---
 title: El Corán
+seoTitle: ¿Qué es el Corán?
 description: Qué es el Corán, cómo se reveló y se conservó, cómo está ordenado y qué se encuentra quien lo lee por primera vez.
 order: 3
 sources:
@@ -13,10 +14,11 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
-Los musulmanes creen que el Corán es la palabra de Dios, entregada literalmente
-en árabe a Muhámmad, la paz sea con él, por medio del ángel Gabriel a lo largo de unos veintitrés
+Los musulmanes creen que el Corán es la palabra de [Dios](/es/intro/god-in-islam/), entregada literalmente
+en árabe a [Muhámmad, la paz sea con él](/es/intro/the-prophet-muhammad/), por medio del ángel Gabriel a lo largo de unos veintitrés
 años, y que es la última escritura que se enviará. La palabra _qurán_ significa
 recitación, y la pista sirve: es un libro que se oyó antes de escribirse, y los
 musulmanes lo siguen aprendiendo de oído.
@@ -65,5 +67,5 @@ capas, así que las versiones publicadas suelen titularse traducción de los
 significados y no traducción del libro. Eso no es una advertencia para mantenerse
 lejos. Es una razón para leer más de una versión cuando se pueda y para tratar
 cualquier redacción en español como una vía de acceso y no como la última
-palabra. Las fuentes de este sitio enlazan traducciones en varios idiomas,
+palabra. Las fuentes de este sitio enlazan [traducciones en varios idiomas](/es/quran/),
 publicadas con el nombre de sus traductores.

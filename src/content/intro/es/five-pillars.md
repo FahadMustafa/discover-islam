@@ -1,5 +1,6 @@
 ---
 title: Los cinco pilares
+seoTitle: Los cinco pilares del islam
 description: 'Las cinco prácticas que ordenan la vida musulmana: el testimonio de fe, la oración diaria, el zakat, el ayuno de Ramadán y la peregrinación.'
 order: 6
 sources:
@@ -17,24 +18,27 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
-Si los seis artículos de fe son lo que un musulmán sostiene, los cinco pilares
+Si [los seis artículos de fe](/es/intro/core-beliefs/) son lo que un musulmán sostiene, los cinco pilares
 son lo que un musulmán hace. Son obligaciones y no sugerencias, y toman la misma
 forma en Yakarta que en Casablanca, que es en buena parte por lo que musulmanes
 de culturas sin relación entre sí se reconocen la práctica a primera vista.
 
-## Uno por uno
+## El testimonio (_shahada_)
 
-**El testimonio, _shahada_.** Decir, en serio, que nada merece adoración salvo
+Decir, en serio, que nada merece adoración salvo
 Dios y que Muhámmad es el mensajero de Dios. Dicho una vez con conciencia, hace
 musulmana a una persona. También es costumbre diaria: al despertar, antes de
 dormir y dentro de cada oración. La palabra árabe significa dar testimonio, lo
 que sugiere un testimonio que se presta antes que una fórmula que se recita.
 
-**La oración, _salat_.** Cinco veces al día: al alba, al mediodía, a media tarde,
+## La oración (_salat_)
+
+Cinco veces al día: al alba, al mediodía, a media tarde,
 al ponerse el sol y ya de noche. La oración tiene una forma fija de pie,
-inclinación, bajada con la frente al suelo y sentada, con recitación del Corán y
+inclinación, bajada con la frente al suelo y sentada, con recitación del [Corán](/es/intro/the-quran/) y
 palabras de alabanza y de petición. Dura unos minutos y se puede hacer en
 cualquier lugar limpio, en casa, en el trabajo, a la orilla del camino. Se
 prefiere rezar en grupo, y todos se orientan hacia La Meca, donde está la Kaaba.
@@ -42,7 +46,9 @@ El efecto práctico es que la jornada laboral queda partida en trozos por algo q
 no tiene ninguna relación con el trabajo, y eso se acerca bastante a la
 intención.
 
-**La parte obligatoria, _zakat_.** El musulmán entrega el 2,5 por ciento del
+## La parte obligatoria (_zakat_)
+
+El musulmán entrega el 2,5 por ciento del
 patrimonio sujeto al zakat, como dinero, oro, plata y mercancías, cuando alcanza
 el umbral mínimo (_nisab_) y lo ha conservado durante un año lunar completo.
 Se calcula sobre el patrimonio, no sobre los ingresos. Las cosechas tienen
@@ -54,7 +60,9 @@ musulmanes insisten en que esto no es caridad en el sentido de un gesto amable.
 Debajo está la idea de que la riqueza es de Dios y se tiene en depósito, así que
 esa parte se debe. Dar por encima tiene otro nombre, _sádaqa_, y es voluntario.
 
-**El ayuno, _sáum_.** Durante Ramadán, el noveno mes del calendario lunar
+## El ayuno (_sáum_)
+
+Durante Ramadán, el noveno mes del calendario lunar
 musulmán, los adultos sanos no toman alimento ni bebida y se abstienen de
 relaciones sexuales entre la primera luz y la puesta del sol. Como el calendario
 es lunar, Ramadán se desplaza por las estaciones, de manera que el ayuno sale
@@ -63,7 +71,9 @@ al anochecer. Las noches traen oraciones largas en congregación con recitación
 extensa del Corán. Quien esté enfermo, de viaje o impedido queda dispensado. El
 mes cierra con el Eid al-Fitr, un día de visitas, regalos y alivio considerable.
 
-**La peregrinación, _hayy_.** Una vez en la vida, todo musulmán adulto que pueda
+## La peregrinación (_hayy_)
+
+Una vez en la vida, todo musulmán adulto que pueda
 física y económicamente viaja a La Meca y cumple un conjunto fijo de ritos a lo
 largo de varios días. Cada año llegan millones desde todos los lugares a los que
 llegó el islam. Los hombres visten telas sencillas sin costura, lo que reduce

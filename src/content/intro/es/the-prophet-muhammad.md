@@ -13,6 +13,7 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
 Muhámmad, la paz sea con él, a quien el español tradicional llama Mahoma ﷺ, nació en La Meca hacia el
@@ -34,11 +35,11 @@ Cerca de los cuarenta había tomado la costumbre de retirarse solo a una cueva d
 monte Hira, a las afueras, para pensar. Los musulmanes relatan que una voz,
 identificada después como el ángel Gabriel, le mandó recitar; que él respondió
 que no sabía; y que la orden se repitió hasta que llegaron las palabras. Esas
-palabras abren el capítulo noventa y seis del Corán. Volvió a casa temblando y se
+palabras abren el capítulo noventa y seis del [Corán](/es/intro/the-quran/). Volvió a casa temblando y se
 lo contó primero a Jadicha.
 
 Predicó en privado al principio y en público más tarde, y el mensaje era sencillo
-e incómodo: adoren solo a Dios, dejen los ídolos, respondan por su conducta en un
+e incómodo: [adoren solo a Dios](/es/intro/god-in-islam/), dejen los ídolos, respondan por su conducta en un
 día de juicio. La economía y el prestigio de La Meca estaban atados a esos
 ídolos. Los primeros conversos fueron sobre todo pobres y esclavos, y sufrieron
 acoso, boicot y en algunos casos tortura. Él mandó a un grupo al otro lado del
@@ -70,5 +71,5 @@ la burla hacia él se recibe como una ofensa personal antes que abstracta.
 La otra razón de su peso es práctica. Como los musulmanes creen que él fue el
 modelo de cómo se vive el Corán, la gente de su entorno registró con detalle sus
 dichos y sus costumbres. Ese registro, la _sunna_, va al lado del Corán y da
-forma a cómo los musulmanes rezan, comen, comercian, se casan y entierran a sus
+forma a [cómo los musulmanes rezan](/es/intro/five-pillars/), comen, comercian, se casan y entierran a sus
 muertos.

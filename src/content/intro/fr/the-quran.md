@@ -1,5 +1,6 @@
 ---
 title: 'Le Coran'
+seoTitle: 'Qu’est-ce que le Coran ?'
 description: 'Ce qu’est le Coran, comment il a été révélé et préservé, comment il est agencé, et ce que sa lecture a de déroutant au début.'
 order: 3
 sources:
@@ -13,10 +14,11 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
-Les musulmans croient que le Coran est la parole de Dieu, transmise mot pour mot
-en arabe à Muhammad, paix et salut sur lui, par l’ange Gabriel sur une vingtaine d’années, et qu’il est la
+Les musulmans croient que le Coran est la parole de [Dieu](/fr/intro/god-in-islam/), transmise mot pour mot
+en arabe à [Muhammad, paix et salut sur lui](/fr/intro/the-prophet-muhammad/), par l’ange Gabriel sur une vingtaine d’années, et qu’il est la
 dernière Écriture envoyée. Le mot _qur’ân_ signifie récitation, indice utile :
 voici un livre qui a été entendu avant d’être écrit, et que les musulmans
 apprennent encore par l’oreille.
@@ -68,5 +70,5 @@ d’un lecteur sur un texte à plusieurs couches : c’est pourquoi les versio
 publiées portent d’ordinaire le titre de traduction du sens des versets plutôt que
 du livre. Ce n’est pas un avertissement à se tenir à distance. C’est une raison de
 lire plus d’une version quand on peut, et de traiter une formulation française
-donnée comme une approche et non comme le dernier mot. Les traductions vers
-lesquelles ce site renvoie sont publiées avec le nom de leurs traducteurs.
+donnée comme une approche et non comme le dernier mot. Les [traductions vers
+lesquelles ce site renvoie](/fr/quran/) sont publiées avec le nom de leurs traducteurs.

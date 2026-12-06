@@ -1,5 +1,6 @@
 ---
 title: Häufige Fragen
+seoTitle: Häufige Fragen zum Islam
 description: 'Klare Antworten auf die Fragen, die zuerst kommen: Allah, Jesus, Scharia, Dschihad, Frauen und Kopftuch, Arabisch, und wo man weiterliest.'
 order: 7
 sources:
@@ -21,13 +22,14 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
 Diese Fragen kommen häufiger als alle anderen. Deshalb hier klare Antworten.
 
 ## Ist Allah ein anderer Gott?
 
-Nein. _Allah_ ist das arabische Wort für Gott, und arabischsprachige Christen und
+Nein. _Allah_ ist das arabische Wort für [Gott](/de/intro/god-in-islam/), und arabischsprachige Christen und
 Juden benutzen es genauso. In einer arabischen Bibel steht es überall dort, wo
 eine deutsche Bibel Gott schreibt. Muslime verstehen sich als Anbeter des Gottes
 von Noah, Abraham, Mose und Jesus. Dass das Wort im Deutschen unübersetzt bleibt,
@@ -99,8 +101,8 @@ man hat, und zum Lesen greift man zu einer Übersetzung der Bedeutung.
 
 ## Wie erfahre ich mehr?
 
-Lesen Sie den Koran in einer Übersetzung, am besten in mehr als einer, und sehen
+Lesen Sie [den Koran](/de/intro/the-quran/) in einer Übersetzung, am besten in mehr als einer, und sehen
 Sie, was der Text tut, statt was Leute über ihn sagen. Diese Seite verlinkt
-Übersetzungen mit Nennung der Übersetzer. Wenn Sie lieber mit jemandem sprechen:
+[Übersetzungen](/de/quran/) mit Nennung der Übersetzer. Wenn Sie lieber mit jemandem sprechen:
 Die meisten Moscheen zeigen Besuchern das Haus und beantworten Fragen, ohne
 Erwartung daran.

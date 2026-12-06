@@ -1,5 +1,6 @@
 ---
 title: 'Les cinq piliers'
+seoTitle: 'Les cinq piliers de l’islam'
 description: 'Les cinq pratiques qui structurent la vie musulmane : l’attestation de foi, la prière, la zakât, le jeûne de Ramadan et le pèlerinage.'
 order: 6
 sources:
@@ -15,35 +16,38 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
-Si les six articles de foi sont ce qu’un musulman tient, les cinq piliers sont ce
+Si [les six articles de foi](/fr/intro/core-beliefs/) sont ce qu’un musulman tient, les cinq piliers sont ce
 qu’un musulman fait. Ce sont des obligations et non des suggestions, et elles
 prennent la même forme à Jakarta qu’à Casablanca ou à Marseille, ce qui explique en
 grande part que des musulmans de cultures sans lien reconnaissent au premier coup
 d’œil la pratique des autres.
 
-## Dire et prier
+## L’attestation (_chahâda_)
 
-**L’attestation, _chahâda_.** Dire, en le voulant vraiment, que rien ne mérite
+Dire, en le voulant vraiment, que rien ne mérite
 l’adoration sinon Dieu et que Muhammad est le messager de Dieu. Prononcée une fois
 avec compréhension, elle fait de quelqu’un un musulman. C’est aussi une habitude
 quotidienne, au réveil, avant le sommeil, et à l’intérieur de chaque prière. Le mot
 arabe signifie porter témoignage, ce qui suggère un témoignage donné plutôt qu’une
 formule récitée.
 
-**La prière, _salât_.** Cinq fois par jour : à l’aube, à midi, au milieu de
+## La prière (_salât_)
+
+Cinq fois par jour : à l’aube, à midi, au milieu de
 l’après-midi, au coucher du soleil et le soir. La prière a une forme fixe, debout,
-incliné, front au sol, puis assis, avec récitation du Coran, louanges et demandes.
+incliné, front au sol, puis assis, avec récitation du [Coran](/fr/intro/the-quran/), louanges et demandes.
 Elle prend quelques minutes et peut s’accomplir en tout lieu propre : chez soi, au
 travail, au bord d’une route. La prière en commun est préférée, et tous se tournent
 vers La Mecque, où se tient la Kaaba. L’effet pratique est que la journée de
 travail se trouve découpée par quelque chose qui n’a aucun rapport avec le travail,
 ce qui est à peu près le but.
 
-## Donner, jeûner, partir
+## La part obligatoire (_zakât_)
 
-**La part obligatoire, _zakât_.** Un musulman verse 2,5 % du patrimoine soumis
+Un musulman verse 2,5 % du patrimoine soumis
 à la zakât, notamment l’argent, l’or, l’argent métal et les marchandises, lorsque
 ce patrimoine atteint le seuil minimum (_nissâb_) et qu’il le détient depuis une
 année lunaire entière. Le calcul porte sur le patrimoine, non sur le revenu.
@@ -55,7 +59,9 @@ de la charité au sens d’un geste aimable. L’idée en dessous est que la ric
 appartient à Dieu et n’est détenue qu’en dépôt, si bien que cette part est due. Ce
 que l’on donne au-delà porte un autre nom, _sadaqa_, et reste volontaire.
 
-**Le jeûne, _sawm_.** Pendant Ramadan, neuvième mois du calendrier lunaire
+## Le jeûne (_sawm_)
+
+Pendant Ramadan, neuvième mois du calendrier lunaire
 musulman, les adultes en bonne santé ne prennent ni nourriture, ni boisson, ni
 relations sexuelles entre les premières lueurs du jour et le coucher du soleil.
 Comme le calendrier est lunaire, Ramadan dérive à travers les saisons : le jeûne est
@@ -65,7 +71,9 @@ assemblée, avec une récitation étendue du Coran. Quiconque est malade, en voy
 empêché est dispensé. Le mois se clôt par l’Aïd al-Fitr, journée de visites, de
 cadeaux et d’un soulagement considérable.
 
-**Le pèlerinage, _hajj_.** Une fois dans la vie, tout musulman adulte physiquement
+## Le pèlerinage (_hajj_)
+
+Une fois dans la vie, tout musulman adulte physiquement
 et financièrement capable se rend à La Mecque et accomplit une série de rites fixés
 sur plusieurs jours. Des millions de personnes viennent chaque année de partout où
 l’islam est parvenu. Les hommes portent de simples pièces de tissu non cousues,

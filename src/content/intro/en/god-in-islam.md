@@ -11,6 +11,7 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
 Muslims call God _Allah_. The word is not a name for a separate or tribal deity;
@@ -22,8 +23,8 @@ translation for grammatical reasons only, and Muslims do not read gender into
 them.
 
 The words _la ilaha illa Allah_, nothing deserves worship except God, express
-_tawhid_, God's oneness, the central belief of Islam. They form the first half of
-the _shahadah_, the declaration of faith. A person becomes a Muslim by sincerely
+_tawhid_, God's oneness, the central belief of [Islam](/en/intro/what-is-islam/). They form the first half of
+the [_shahadah_](/en/intro/five-pillars/), the declaration of faith. A person becomes a Muslim by sincerely
 affirming both parts with understanding: "I bear witness that nothing deserves
 worship except God, and I bear witness that Muhammad is the messenger of God."
 Denying God's oneness, or setting anything alongside Him as an object of worship,
@@ -49,7 +50,7 @@ Al-Ghafur, the Endlessly Forgiving. Al-'Adl, the Just. Al-Khaliq, the Creator.
 Al-Basir, the All-Seeing. Muslims use them in prayer the way you would address
 someone by the quality you are appealing to.
 
-Alongside the names runs a firm limit. The Quran says of God that there is
+Alongside the names runs a firm limit. [The Quran](/en/intro/the-quran/) says of God that there is
 nothing like Him, and Muslim theology takes that literally: whatever picture
 comes to mind is by definition not Him. He does not enter creation, does not
 take human form, does not have a body that can be depicted. This is a large part
@@ -60,6 +61,7 @@ of why mosques carry patterns and calligraphy instead of images.
 Islam does not treat God's existence as a theorem waiting on proof. The
 assumption is that every person is born with an innate sense of a creator,
 called _fitrah_ in Arabic, which upbringing and habit can bury but not delete.
+This sits at the root of the [six articles of faith](/en/intro/core-beliefs/).
 From a ship you infer a shipbuilder; from the world you infer its maker. Much of
 the Quran points at ordinary things, rain, seed, the body, the sky, and asks the
 reader to look properly.

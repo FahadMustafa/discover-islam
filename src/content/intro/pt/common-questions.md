@@ -1,5 +1,6 @@
 ---
 title: Perguntas frequentes
+seoTitle: Perguntas frequentes sobre o islã
 description: 'Respostas diretas ao que se pergunta primeiro sobre o islã: Allah, Jesus, sharia, violência, mulheres e a presença muçulmana lusófona.'
 order: 7
 sources:
@@ -19,13 +20,14 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
 São as perguntas que mais aparecem. Respostas diretas.
 
 ## Allah é um deus diferente?
 
-Não. _Allah_ é a palavra árabe para Deus, e cristãos e judeus de língua árabe
+Não. _Allah_ é a palavra árabe para [Deus](/pt/intro/god-in-islam/), e cristãos e judeus de língua árabe
 também a usam: abra uma Bíblia em árabe e ela aparece onde uma Bíblia em
 português diz Deus. Os muçulmanos se entendem como quem adora o Deus de Noé,
 Abraão, Moisés e Jesus. Em português também se escreve Alá. A forma árabe
@@ -91,7 +93,7 @@ descolonização, e Lisboa tem uma mesquita central.
 
 ## Como posso saber mais?
 
-Leia o Alcorão em tradução, de preferência mais de uma, e veja o que o texto faz
-em vez do que dizem que ele faz. Este site indica traduções em várias línguas
+Leia [o Alcorão](/pt/intro/the-quran/) em tradução, de preferência mais de uma, e veja o que o texto faz
+em vez do que dizem que ele faz. Este site indica [traduções em várias línguas](/pt/quran/)
 com o nome de quem as fez. Se preferir conversar, a maioria das mesquitas recebe
 visitantes e responde perguntas sem cobrar nada em troca.

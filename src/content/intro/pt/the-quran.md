@@ -1,5 +1,6 @@
 ---
 title: O Alcorão
+seoTitle: O que é o Alcorão?
 description: O que é o Alcorão, como foi revelado e preservado, como está organizado e como é, na prática, a experiência de lê-lo.
 order: 3
 sources:
@@ -15,10 +16,11 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
-Os muçulmanos creem que o Alcorão é a fala de Deus, transmitida palavra por
-palavra em árabe a Muhammad, que a paz esteja com ele, pelo anjo Gabriel ao
+Os muçulmanos creem que o Alcorão é a fala de [Deus](/pt/intro/god-in-islam/), transmitida palavra por
+palavra em árabe a [Muhammad, que a paz esteja com ele](/pt/intro/the-prophet-muhammad/), pelo anjo Gabriel ao
 longo de uns vinte e três anos,
 e que é a última escritura que será enviada. A palavra _qur'an_ significa
 recitação, o que já é uma pista útil: este é um livro que foi ouvido antes de ser
@@ -70,5 +72,5 @@ cheio de camadas. Por isso as versões publicadas costumam se chamar traduções
 significados, e não do livro. Isso não é um aviso para ficar longe. É uma razão
 para ler mais de uma versão, quando der, e para tratar qualquer redação em
 português como uma aproximação, e não como a última palavra. As fontes listadas
-neste site levam a traduções em várias línguas, publicadas com o nome de quem as
+neste site levam a [traduções em várias línguas](/pt/quran/), publicadas com o nome de quem as
 fez.

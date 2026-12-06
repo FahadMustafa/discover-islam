@@ -13,6 +13,7 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
 Muslime nennen Gott _Allah_. Das Wort ist kein Name für eine eigene oder eine
@@ -25,8 +26,8 @@ und Sein erscheinen, hat rein grammatische Gründe. Muslime lesen kein Geschlech
 hinein.
 
 Die Worte _lā ilāha illā llāh_, niemandem außer Gott gebührt Anbetung, drücken
-den _Tauhid_ aus, die Einheit Gottes, den zentralen Glauben des Islams. Sie
-bilden die erste Hälfte der _Schahada_, des Glaubensbekenntnisses. Ein Mensch
+den _Tauhid_ aus, die Einheit Gottes, den [zentralen Glauben](/de/intro/core-beliefs/) des Islams. Sie
+bilden die erste Hälfte der [_Schahada_](/de/intro/five-pillars/), des Glaubensbekenntnisses. Ein Mensch
 wird Muslim, indem er beide Teile aufrichtig und mit Verständnis bezeugt:
 „Ich bezeuge, dass niemandem außer Gott Anbetung gebührt, und ich bezeuge,
 dass Muhammad der Gesandte Gottes ist.“ Gottes Einheit zu leugnen oder etwas
@@ -53,7 +54,7 @@ Al-Ghafur, der viel Verzeihende. Al-Adl, der Gerechte. Al-Khaliq, der Schöpfer.
 Al-Basir, der Allsehende. Muslime setzen sie im Gebet so ein, wie man jemanden
 mit genau der Eigenschaft anspricht, an die man sich wendet.
 
-Neben den Namen steht eine feste Grenze. Der Koran sagt von Gott, dass nichts Ihm
+Neben den Namen steht eine feste Grenze. [Der Koran](/de/intro/the-quran/) sagt von Gott, dass nichts Ihm
 gleicht, und die muslimische Theologie nimmt das wörtlich: Welches Bild einem
 auch in den Kopf kommt, es ist per Definition nicht Er. Er geht nicht in die
 Schöpfung ein, nimmt keine menschliche Gestalt an und hat keinen Körper, den man
@@ -62,7 +63,7 @@ Ornamente und Kalligrafie hängen und keine Bilder.
 
 ## Ihn finden
 
-Der Islam behandelt die Existenz Gottes nicht als Lehrsatz, der auf einen Beweis
+Der [Islam](/de/intro/what-is-islam/) behandelt die Existenz Gottes nicht als Lehrsatz, der auf einen Beweis
 wartet. Die Annahme ist, dass jeder Mensch mit einem angelegten Gespür für einen
 Schöpfer geboren wird, arabisch _Fitra_, das Erziehung und Gewohnheit verschütten,
 aber nicht löschen können. Von einem Schiff schließt man auf einen Schiffbauer,

@@ -13,6 +13,7 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
 Un mot d’abord sur le nom. Le français a longtemps dit Mahomet, paix et salut sur lui, forme héritée de
@@ -38,11 +39,11 @@ Vers quarante ans, il a pris l’habitude de monter seul dans une grotte du mont
 Hirâ, hors de la ville, pour réfléchir. Les musulmans rapportent qu’une voix,
 identifiée ensuite comme celle de l’ange Gabriel, lui ordonna de réciter, qu’il
 protesta ne pas savoir le faire, et que l’ordre revint jusqu’à ce que les mots
-arrivent. Ces mots ouvrent le quatre-vingt-seizième chapitre du Coran. Il rentra
+arrivent. Ces mots ouvrent le quatre-vingt-seizième chapitre du [Coran](/fr/intro/the-quran/). Il rentra
 bouleversé et se confia d’abord à Khadîja.
 
 Il prêcha discrètement au début, puis publiquement, et le message était simple et
-mal reçu : n’adorer que Dieu, abandonner les idoles, répondre de sa conduite au
+mal reçu : [n’adorer que Dieu](/fr/intro/god-in-islam/), abandonner les idoles, répondre de sa conduite au
 jour du jugement. L’économie et le prestige de La Mecque étaient liés à ces
 idoles. Les premiers convertis furent surtout des gens pauvres et des esclaves ;
 ils furent harcelés, boycottés, parfois torturés. Il envoya un groupe outre-mer en
@@ -76,5 +77,5 @@ comme une blessure personnelle plutôt que comme une offense abstraite.
 L’autre raison de son importance est pratique. Parce que les musulmans le tiennent
 pour le modèle de ce que le Coran demande de vivre, ses paroles et ses habitudes
 ont été consignées en détail par son entourage. Ce corpus, la _sunna_, se tient à
-côté du Coran et façonne la manière dont les musulmans prient, mangent,
+côté du Coran et façonne [la manière dont les musulmans prient](/fr/intro/five-pillars/), mangent,
 commercent, se marient et enterrent leurs morts.

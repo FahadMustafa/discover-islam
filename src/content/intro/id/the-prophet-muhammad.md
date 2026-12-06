@@ -11,6 +11,7 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
 Muhammad shallallahu 'alaihi wasallam lahir di Mekah sekitar tahun 570, dari Bani Hasyim, bagian dari suku
@@ -33,11 +34,11 @@ Menjelang usia empat puluh ia terbiasa menyendiri di sebuah gua di Gunung Hira
 di luar kota untuk merenung. Umat Muslim meriwayatkan bahwa sebuah suara, yang
 kemudian dikenali sebagai malaikat Jibril, menyuruhnya membaca; ia menjawab
 bahwa ia tidak bisa; perintah itu diulang sampai kata-katanya datang. Kata-kata
-itu membuka surah kesembilan puluh enam dalam Al-Qur'an. Ia pulang dalam
+itu membuka surah kesembilan puluh enam dalam [Al-Qur'an](/id/intro/the-quran/). Ia pulang dalam
 keadaan gemetar dan menceritakannya lebih dulu kepada Khadijah.
 
 Ia berdakwah diam-diam pada mulanya, lalu terang-terangan, dan pesannya
-sederhana sekaligus tidak disukai: sembahlah Tuhan semata, tinggalkan berhala,
+sederhana sekaligus tidak disukai: [sembahlah Tuhan semata](/id/intro/god-in-islam/), tinggalkan berhala,
 pertanggungjawabkan perbuatanmu pada hari perhitungan. Ekonomi dan gengsi Mekah
 terikat pada berhala-berhala itu. Pemeluk awal kebanyakan orang miskin dan budak,
 dan mereka diganggu, diboikot, bahkan sebagian disiksa. Ia mengirim satu
@@ -72,5 +73,5 @@ terasa sebagai luka pribadi, bukan sekadar pelanggaran abstrak.
 Alasan lain mengapa ia begitu penting bersifat praktis. Karena umat Muslim
 meyakini ia adalah contoh bagaimana Al-Qur'an dijalankan, ucapan dan kebiasaannya
 dicatat rinci oleh orang-orang di sekitarnya. Catatan itu, _sunah_, berdiri di
-samping Al-Qur'an dan membentuk cara umat Muslim salat, makan, berdagang,
+samping Al-Qur'an dan membentuk [cara umat Muslim salat](/id/intro/five-pillars/), makan, berdagang,
 menikah, dan memakamkan orang yang meninggal.

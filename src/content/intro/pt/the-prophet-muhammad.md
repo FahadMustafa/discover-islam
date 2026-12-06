@@ -13,6 +13,7 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
 Muhammad, que a paz esteja com ele, nome que a tradição portuguesa também
@@ -36,11 +37,11 @@ Por volta dos quarenta anos, ele havia tomado o hábito de subir sozinho a uma
 caverna no monte Hira, fora da cidade, para pensar. Os muçulmanos relatam que uma
 voz, depois identificada como o anjo Gabriel, mandou que ele recitasse, que ele
 respondeu que não sabia, e que a ordem se repetiu até as palavras chegarem. São
-essas as palavras que abrem o capítulo noventa e seis do Alcorão. Ele voltou para
+essas as palavras que abrem o capítulo noventa e seis do [Alcorão](/pt/intro/the-quran/). Ele voltou para
 casa abalado e contou a Khadija antes de qualquer pessoa.
 
 Pregou discretamente no começo, depois em público, e a mensagem era simples e
-mal recebida: adorem só a Deus, abandonem os ídolos, prestem contas da própria
+mal recebida: [adorem só a Deus](/pt/intro/god-in-islam/), abandonem os ídolos, prestem contas da própria
 conduta num dia de juízo. A economia e o prestígio de Meca estavam amarrados
 àqueles ídolos. Os primeiros convertidos eram em boa parte gente pobre e
 escravizada, e foram perseguidos, boicotados e, em alguns casos, torturados. Ele
@@ -74,5 +75,5 @@ crítica abstrata.
 O outro motivo do seu peso é prático. Como os muçulmanos creem que ele foi o
 modelo de como o Alcorão deve ser vivido, as suas falas e os seus hábitos foram
 registrados em detalhe por quem estava por perto. Esse registro, a _sunna_, fica
-ao lado do Alcorão e molda o modo como o muçulmano reza, come, negocia, casa e
+ao lado do Alcorão e molda [o modo como o muçulmano reza](/pt/intro/five-pillars/), come, negocia, casa e
 enterra os seus mortos.

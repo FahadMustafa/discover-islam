@@ -11,6 +11,7 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
 Mulailah dari katanya. _Islam_ berasal dari bahasa Arab dan berarti berserah
@@ -20,7 +21,7 @@ yang berada dalam keadaan berserah itu disebut _Muslim_. Jadi nama agama ini
 menggambarkan sebuah tindakan, bukan nama pendirinya dan bukan nama sebuah
 negeri. Itu hal pertama yang perlu diketahui tentangnya.
 
-Di pusat tindakan itu ada satu pernyataan: Tuhan hanya satu, tidak bersekutu,
+Di pusat tindakan itu ada satu pernyataan: [Tuhan hanya satu](/id/intro/god-in-islam/), tidak bersekutu,
 tidak beranak, tidak ada yang setara dengan-Nya, dan hanya Dia yang layak
 disembah. Umat Muslim menyebut-Nya Allah, yaitu kata Arab untuk Tuhan. Umat
 Kristen dan Yahudi yang berbahasa Arab memakai kata yang sama dalam doa dan
@@ -33,18 +34,18 @@ mengetahuinya. Umat Muslim meyakini bahwa Tuhan mengutus nabi kepada setiap
 bangsa sepanjang sejarah, masing-masing membawa perintah yang sama, yaitu
 menyembah Tuhan semata, dan masing-masing berbicara kepada keadaan kaumnya
 sendiri. Adam, Nuh, Ibrahim, Musa, Daud, dan Isa semuanya muncul dalam
-Al-Qur'an sebagai nabi, dan seorang Muslim wajib beriman kepada mereka semua
-tanpa mengunggulkan yang satu atas yang lain. Muhammad shallallahu 'alaihi wasallam, yang hidup di Arab pada
+[Al-Qur'an](/id/intro/the-quran/) sebagai nabi, dan seorang Muslim wajib beriman kepada mereka semua
+tanpa mengunggulkan yang satu atas yang lain. [Muhammad shallallahu 'alaihi wasallam](/id/intro/the-prophet-muhammad/), yang hidup di Arab pada
 abad ketujuh, dipahami sebagai yang terakhir dalam barisan itu. Dengan cara
 pandang ini, Islam tidak dimulai pada tahun 610. Ia adalah pesan yang dibawa
 setiap nabi, yang kini diberi bentuk terakhirnya.
 
 ## Apa yang diyakini dan apa yang dikerjakan
 
-Keyakinan biasanya diringkas menjadi enam rukun iman: Allah, para malaikat-Nya,
+Keyakinan biasanya diringkas menjadi [enam rukun iman](/id/intro/core-beliefs/): Allah, para malaikat-Nya,
 para nabi-Nya, kitab-kitab yang Dia turunkan, hari kiamat, dan takdir, yaitu
 bahwa tidak ada yang terjadi di luar pengetahuan dan kehendak-Nya. Amalan
-diringkas menjadi lima rukun Islam: syahadat, salat lima waktu, zakat yang
+diringkas menjadi [lima rukun Islam](/id/intro/five-pillars/): syahadat, salat lima waktu, zakat yang
 dibayarkan setahun sekali untuk kaum miskin, puasa sebulan penuh pada Ramadan,
 dan haji ke Mekah sekali seumur hidup bagi yang mampu. Masing-masing daftar itu
 punya halamannya sendiri di sini.

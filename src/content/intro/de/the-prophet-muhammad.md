@@ -13,6 +13,7 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
 Muhammad, Friede sei mit ihm, wurde um das Jahr 570 in Mekka geboren, in den
@@ -36,11 +37,11 @@ Höhle am Berg Hira außerhalb der Stadt zu gehen, um nachzudenken. Muslime
 berichten, eine Stimme, später als der Engel Gabriel bestimmt, habe ihn
 aufgefordert zu rezitieren, er habe erwidert, er könne es nicht, und die
 Aufforderung sei wiedergekommen, bis die Worte da waren. Diese Worte eröffnen das
-sechsundneunzigste Kapitel des Korans. Er ging erschüttert nach Hause und
+sechsundneunzigste Kapitel des [Korans](/de/intro/the-quran/). Er ging erschüttert nach Hause und
 erzählte es zuerst Chadidscha.
 
 Am Anfang predigte er im Stillen, dann öffentlich, und die Botschaft war einfach
-und unwillkommen: Dient Gott allein, lasst die Götzen, ihr werdet an einem Tag
+und unwillkommen: [Dient Gott allein](/de/intro/god-in-islam/), lasst die Götzen, ihr werdet an einem Tag
 des Gerichts für euer Verhalten einstehen. Mekkas Wirtschaft und Ansehen hingen
 an diesen Götzen. Die frühen Anhänger waren überwiegend arme Menschen und Sklaven,
 und sie wurden bedrängt, boykottiert und in einigen Fällen gefoltert. Eine Gruppe
@@ -76,5 +77,5 @@ Verletzung an und nicht als abstrakte Kränkung.
 Der andere Grund für sein Gewicht ist praktisch. Weil Muslime ihn für das Vorbild
 halten, an dem sich zeigt, wie der Koran gelebt werden soll, wurden seine
 Aussprüche und Gewohnheiten von den Menschen um ihn herum genau festgehalten.
-Diese Überlieferung, die _Sunna_, steht neben dem Koran und prägt, wie Muslime
-beten, essen, handeln, heiraten und ihre Toten begraben.
+Diese Überlieferung, die _Sunna_, steht neben dem Koran und prägt, [wie Muslime
+beten](/de/intro/five-pillars/), essen, handeln, heiraten und ihre Toten begraben.

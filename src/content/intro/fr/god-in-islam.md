@@ -15,6 +15,7 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
 Les musulmans appellent Dieu _Allah_. Le mot ne désigne pas une divinité à part
@@ -26,8 +27,8 @@ apparaît en traduction pour des raisons grammaticales seulement, et les musulma
 n’y lisent aucun genre.
 
 Les mots _lâ ilâha illâ Allâh_, rien ne mérite l’adoration sinon Dieu, expriment
-le _tawhîd_, l’unicité de Dieu, la croyance centrale de l’islam. Ils constituent
-la première moitié de la _chahâda_, l’attestation de foi. Une personne devient
+le _tawhîd_, l’unicité de Dieu, la [croyance centrale](/fr/intro/core-beliefs/) de l’islam. Ils constituent
+la première moitié de la [_chahâda_](/fr/intro/five-pillars/), l’attestation de foi. Une personne devient
 musulmane en affirmant les deux parties avec sincérité et compréhension :
 « J’atteste que rien ne mérite l’adoration sinon Dieu et j’atteste que Muhammad
 est le messager de Dieu. » Nier l’unicité de Dieu, ou placer quoi que ce soit
@@ -54,7 +55,7 @@ Al-Khâliq, le Créateur. Al-Basîr, Celui qui voit tout. Les musulmans les
 emploient dans la prière comme on s’adresserait à quelqu’un par la qualité même
 qu’on invoque.
 
-À côté des noms court une limite ferme. Le Coran dit de Dieu que rien ne Lui
+À côté des noms court une limite ferme. [Le Coran](/fr/intro/the-quran/) dit de Dieu que rien ne Lui
 ressemble, et la théologie musulmane le prend au mot : toute image qui vient à
 l’esprit n’est, par définition, pas Lui. Il n’entre pas dans la création, ne prend
 pas forme humaine, n’a pas de corps que l’on puisse représenter. C’est en grande
@@ -63,7 +64,7 @@ images.
 
 ## Le trouver
 
-L’islam ne traite pas l’existence de Dieu comme un théorème en attente de preuve.
+[L’islam](/fr/intro/what-is-islam/) ne traite pas l’existence de Dieu comme un théorème en attente de preuve.
 Le postulat est que chaque personne naît avec un sens inné du créateur, appelé
 _fitra_ en arabe, que l’éducation et l’habitude peuvent enfouir mais non effacer.
 D’un navire on déduit un constructeur ; du monde on déduit son auteur. Une bonne

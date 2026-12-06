@@ -11,6 +11,7 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
 Muhammad, peace be upon him, was born in Mecca around the year 570, into the Hashim clan of Quraysh,
@@ -31,10 +32,10 @@ Around the age of forty he had taken to going alone to a cave on Mount Hira
 outside the city to think. Muslims relate that a voice, later identified as the
 angel Gabriel, told him to recite, that he protested he could not, and that the
 command came again until the words arrived. Those words open the ninety-sixth
-chapter of the Quran. He went home shaken and told Khadijah first.
+chapter of [the Quran](/en/intro/the-quran/). He went home shaken and told Khadijah first.
 
 He preached quietly at the beginning, then publicly, and the message was simple
-and unwelcome: worship God alone, abandon the idols, answer for your conduct on
+and unwelcome: [worship God alone](/en/intro/god-in-islam/), abandon the idols, answer for your conduct on
 a day of judgement. Mecca's economy and status were bound up with those idols.
 The early converts were mostly poor people and slaves, and they were harassed,
 boycotted and in some cases tortured. He sent one group across the sea to
@@ -67,5 +68,5 @@ mockery of him lands as a personal injury rather than an abstract offence.
 The other reason he matters so much is practical. Because Muslims believe he was
 the model of how the Quran is meant to be lived, his sayings and habits were
 recorded in detail by the people around him. That record, the _sunnah_, sits
-beside the Quran and shapes how Muslims pray, eat, trade, marry and bury their
+beside the Quran and shapes [how Muslims practise their faith](/en/intro/five-pillars/) — how they pray, eat, trade, marry and bury their
 dead.

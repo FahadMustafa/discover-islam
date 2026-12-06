@@ -1,5 +1,6 @@
 ---
 title: Der Koran
+seoTitle: Was ist der Koran?
 description: Was der Koran ist, wie er offenbart und bewahrt wurde, wie er aufgebaut ist und wie sich das Lesen tatsächlich anfühlt.
 order: 3
 sources:
@@ -13,10 +14,10 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
-Muslime glauben, dass der Koran die Rede Gottes ist, Muhammad, Friede sei mit
-ihm, Wort für Wort auf Arabisch übermittelt durch den Engel Gabriel, über einen
+Muslime glauben, dass der Koran die Rede [Gottes](/de/intro/god-in-islam/) ist, [Muhammad, Friede sei mit ihm](/de/intro/the-prophet-muhammad/), Wort für Wort auf Arabisch übermittelt durch den Engel Gabriel, über einen
 Zeitraum von etwa
 dreiundzwanzig Jahren, und dass es die letzte Schrift ist, die gesandt wird. Das
 arabische Wort _qurʾān_ bedeutet Rezitation, und das ist ein nützlicher Hinweis:
@@ -71,6 +72,6 @@ Entscheidung eines Lesers über einen Text mit Schichten, weshalb Ausgaben in de
 Regel als Übersetzung der Bedeutung angekündigt werden und nicht als Übersetzung
 des Buches. Das ist keine Warnung, die Finger davon zu lassen. Es ist ein Grund,
 wo möglich mehr als eine Fassung zu lesen und keine einzelne deutsche Formulierung
-als letztes Wort zu nehmen. Die auf dieser Seite verlinkte deutsche Ausgabe stammt
+als letztes Wort zu nehmen. Die [auf dieser Seite verlinkte deutsche Ausgabe](/de/quran/) stammt
 von Frank Bubenheim und Nadeem Elyas; die Quellenliste nennt zu jeder Übersetzung
 den Übersetzer.

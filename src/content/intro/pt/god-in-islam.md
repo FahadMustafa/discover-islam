@@ -13,6 +13,7 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
 Os muçulmanos chamam Deus de _Allah_. A palavra não nomeia uma divindade
@@ -25,8 +26,8 @@ pronomes masculinos aparecem nas traduções por razões gramaticais, e os
 muçulmanos não leem gênero neles.
 
 As palavras _la ilaha illa Allah_, nada merece adoração além de Deus, expressam
-o _tawhid_, a unicidade de Deus, a crença central do islã. Elas formam a primeira
-metade da _chahada_, o testemunho de fé. Uma pessoa se torna muçulmana ao afirmar
+o _tawhid_, a unicidade de Deus, a [crença central](/pt/intro/core-beliefs/) do islã. Elas formam a primeira
+metade da [_chahada_](/pt/intro/five-pillars/), o testemunho de fé. Uma pessoa se torna muçulmana ao afirmar
 as duas partes com sinceridade e entendimento: "Testemunho que nada merece
 adoração além de Deus e testemunho que Muhammad é o mensageiro de Deus."
 Negar a unicidade de Deus, ou colocar algo ao lado d’Ele como objeto de adoração,
@@ -52,7 +53,7 @@ cansar. Al-'Adl, o Justo. Al-Khaliq, o Criador. Al-Basir, aquele que tudo vê. O
 muçulmano os usa na oração como você se dirigiria a alguém pela qualidade a que
 está apelando.
 
-Ao lado dos nomes corre um limite firme. O Alcorão diz que nada se assemelha a
+Ao lado dos nomes corre um limite firme. [O Alcorão](/pt/intro/the-quran/) diz que nada se assemelha a
 Deus, e a teologia muçulmana leva isso ao pé da letra: qualquer imagem que venha
 à cabeça, por definição, não é Ele. Deus não entra na criação, não toma forma
 humana, não tem corpo que possa ser retratado. É boa parte da razão pela qual as
@@ -60,7 +61,7 @@ mesquitas trazem padrões geométricos e caligrafia em vez de imagens.
 
 ## Como encontrá-Lo
 
-O islã não trata a existência de Deus como um teorema à espera de demonstração.
+[O islã](/pt/intro/what-is-islam/) não trata a existência de Deus como um teorema à espera de demonstração.
 Parte-se do princípio de que toda pessoa nasce com um senso inato de criador,
 chamado _fitra_ em árabe, que a criação e o hábito podem soterrar mas não apagar.
 De um navio se deduz um construtor naval; do mundo se deduz quem o fez. Boa

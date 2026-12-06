@@ -1,5 +1,6 @@
 ---
 title: Preguntas frecuentes
+seoTitle: Preguntas frecuentes sobre el islam
 description: 'Respuestas directas a lo que más se pregunta sobre el islam: Alá, Jesús, la sharía, la yihad, las mujeres y dónde seguir leyendo.'
 order: 7
 sources:
@@ -21,13 +22,14 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
 Estas son las que más se repiten, así que van con respuesta directa.
 
 ## ¿Alá es otro dios?
 
-No. _Alá_ es la palabra árabe para Dios, y los cristianos y los judíos de lengua
+No. _Alá_ es la palabra árabe para [Dios](/es/intro/god-in-islam/), y los cristianos y los judíos de lengua
 árabe también la usan. Abra una Biblia en árabe y aparecerá donde una Biblia en
 español dice Dios. Los musulmanes se entienden a sí mismos adorando al Dios de
 Noé, Abraham, Moisés y Jesús. La palabra sobrevive sin traducir en español porque en
@@ -87,8 +89,8 @@ como una decisión propia.
 
 ## ¿Cómo aprendo más?
 
-Lea el Corán traducido, a poder ser en más de una versión, y compruebe qué hace
-el texto en lugar de qué se dice de él. Este sitio enlaza traducciones con el
+Lea [el Corán](/es/intro/the-quran/) traducido, a poder ser en más de una versión, y compruebe qué hace
+el texto en lugar de qué se dice de él. Este sitio enlaza [traducciones](/es/quran/) con el
 nombre de sus traductores. Y si prefiere hablar con alguien, casi cualquier
 mezquita le enseñará el local y le responderá preguntas sin esperar nada a
 cambio.

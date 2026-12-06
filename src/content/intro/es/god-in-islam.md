@@ -13,6 +13,7 @@ review:
   status: reviewed
   reviewer: Fahad Mustafa
   date: '2026-09-07'
+updated: '2026-12-06'
 ---
 
 Los musulmanes llaman a Dios _Alá_. La palabra no nombra a una divinidad aparte
@@ -24,8 +25,8 @@ y los demás masculinos aparecen en las traducciones por razones gramaticales, y
 los musulmanes no leen en ellos ningún género.
 
 Las palabras _la ilaha illa Allah_, nada merece adoración salvo Dios, expresan
-el _tawhid_, la unicidad de Dios, la creencia central del islam. Son la primera
-mitad de la _shahada_, la declaración de fe. Una persona se hace musulmana al
+el _tawhid_, la unicidad de Dios, la [creencia central](/es/intro/core-beliefs/) del islam. Son la primera
+mitad de la [_shahada_](/es/intro/five-pillars/), la declaración de fe. Una persona se hace musulmana al
 afirmar ambas partes con sinceridad y comprensión: «Doy testimonio de que nada
 merece adoración salvo Dios y doy testimonio de que Muhámmad es el mensajero de
 Dios». Negar la unicidad de Dios, o colocar algo junto a Él como objeto de
@@ -50,7 +51,7 @@ que perdona sin cansarse. Al-Adl, el Justo. Al-Jáliq, el Creador. Al-Basir, el
 que todo lo ve. Los musulmanes los usan en la súplica como quien se dirige a
 alguien por la cualidad a la que está apelando.
 
-Junto a los nombres corre un límite firme. El Corán dice de Dios que no hay nada
+Junto a los nombres corre un límite firme. [El Corán](/es/intro/the-quran/) dice de Dios que no hay nada
 semejante a Él, y la teología musulmana se lo toma al pie de la letra: cualquier
 imagen que venga a la cabeza, por definición, no es Él. No entra en la creación,
 no toma forma humana, no tiene cuerpo que se pueda representar. De ahí, en buena
@@ -59,7 +60,7 @@ imágenes.
 
 ## Cómo se llega a Él
 
-El islam no trata la existencia de Dios como un teorema pendiente de
+El [islam](/es/intro/what-is-islam/) no trata la existencia de Dios como un teorema pendiente de
 demostración. Se parte de que toda persona nace con un sentido innato del
 creador, la _fitra_, que la crianza y la costumbre pueden enterrar pero no
 borrar. De un barco se deduce un carpintero de ribera; del mundo, su autor. Buena
