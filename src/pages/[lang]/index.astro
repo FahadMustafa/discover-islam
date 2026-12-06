@@ -7,10 +7,10 @@ import type { GetStaticPaths } from 'astro';
 
 import Hero from '../../components/Hero.astro';
 import Base from '../../layouts/Base.astro';
-import { LANGUAGES, toLangCode } from '../../i18n/languages.ts';
+import { LANGUAGES, getLanguage, toLangCode } from '../../i18n/languages.ts';
 import { useTranslations } from '../../i18n/ui/index.ts';
 import { SHOW_DRAFTS, getIntroPagesFor, isDraft, parseIntroId } from '../../lib/content.ts';
-import { organizationSchema } from '../../lib/seo.ts';
+import { organizationSchema, pageUrl, webSiteSchema } from '../../lib/seo.ts';
 
 export const getStaticPaths = (() =>
   LANGUAGES.map((language) => ({ params: { lang: language.code } }))) satisfies GetStaticPaths;
@@ -18,6 +18,15 @@ export const getStaticPaths = (() =>
 const lang = toLangCode(Astro.params.lang);
 const t = useTranslations(lang);
 const pages = await getIntroPagesFor(lang);
+const jsonLd = [
+  organizationSchema(),
+  webSiteSchema({
+    name: t.siteTitle,
+    description: t.homeDescription,
+    inLanguage: getLanguage(lang).locale,
+    url: pageUrl(lang, ''),
+  }),
+];
 // A descriptive title rather than the wordmark alone, so a language home does
 // not share its <title> with the root language chooser.
 ---
@@ -25,9 +34,9 @@ const pages = await getIntroPagesFor(lang);
 <Base
   lang={lang}
   title={t.homeTitle}
-  description={t.siteTagline}
+  description={t.homeDescription}
   xDefault="root"
-  jsonLd={[organizationSchema()]}
+  jsonLd={jsonLd}
 >
   <div class="shell">
     <Hero title={t.quranHeading} tagline={t.quranIntro}>

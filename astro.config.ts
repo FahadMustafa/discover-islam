@@ -44,6 +44,6 @@ export default defineConfig({
       },
     }),
     // Must come after sitemap(): it rewrites what that integration wrote.
-    sitemapRoot(),
+    sitemapRoot(import.meta.dirname),
   ],
 });

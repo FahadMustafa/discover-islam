@@ -95,12 +95,14 @@ const alternates = buildAlternates({ path, availableIn, xDefault });
 <meta property="og:image" content={`${SITE_URL}/og-image.png`} />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="discover-islam.com in gold on a lapis blue background" />
+<meta property="og:image:alt" content={t.ogImageAlt} />
 <meta name="twitter:card" content="summary_large_image" />
 
 {
   // Structured data, not client JavaScript: no code runs from these blocks.
-  jsonLd.map((graph) => (
-    <script is:inline type="application/ld+json" set:html={JSON.stringify(graph)} />
-  ))
+  // Omitted on noindex pages so crawlers do not receive schema for excluded URLs.
+  !noindex &&
+    jsonLd.map((graph) => (
+      <script is:inline type="application/ld+json" set:html={JSON.stringify(graph)} />
+    ))
 }

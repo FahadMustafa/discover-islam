@@ -4,7 +4,12 @@ import { join } from 'node:path';
 
 import { describe, expect, it } from 'vitest';
 
-import { draftIntroPaths, isDraftFrontmatter } from '../src/lib/draft-urls.ts';
+import {
+  draftIntroPaths,
+  isDraftFrontmatter,
+  lastModFromFrontmatter,
+  siteLastModPaths,
+} from '../src/lib/draft-urls.ts';
 
 const frontmatter = (status: string) =>
   `---\ntitle: Test\nreview:\n  status: ${status}\n---\n\nBody.\n`;
@@ -47,5 +52,30 @@ describe('draftIntroPaths', () => {
 
   it('is empty when there is no content directory at all', () => {
     expect(draftIntroPaths(mkdtempSync(join(tmpdir(), 'discover-islam-')))).toEqual([]);
+  });
+});
+
+describe('siteLastModPaths', () => {
+  it('prefers updated over review.date and derives section dates from reviewed pages only', () => {
+    const root = mkdtempSync(join(tmpdir(), 'discover-islam-'));
+    for (const lang of ['en', 'ar']) {
+      mkdirSync(join(root, 'src', 'content', 'intro', lang), { recursive: true });
+    }
+    const enDoc =
+      "---\ntitle: A\nreview:\n  status: reviewed\n  reviewer: F\n  date: '2026-09-07'\nupdated: '2026-12-06'\n---\n";
+    const arDoc =
+      "---\ntitle: B\nreview:\n  status: reviewed\n  reviewer: F\n  date: '2026-10-25'\n---\n";
+    writeFileSync(join(root, 'src/content/intro/en/what-is-islam.md'), enDoc);
+    writeFileSync(join(root, 'src/content/intro/ar/what-is-islam.md'), arDoc);
+
+    expect(lastModFromFrontmatter(enDoc)).toBe('2026-12-06');
+    expect(lastModFromFrontmatter(arDoc)).toBe('2026-10-25');
+
+    const map = siteLastModPaths(root);
+    expect(map.get('/en/intro/what-is-islam/')).toBe('2026-12-06');
+    expect(map.get('/ar/intro/what-is-islam/')).toBe('2026-10-25');
+    expect(map.get('/en/')).toBe('2026-12-06');
+    expect(map.get('/ar/quran/')).toBe('2026-10-25');
+    expect(map.get('/')).toBe('2026-12-06');
   });
 });

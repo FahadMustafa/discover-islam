@@ -10,12 +10,19 @@ import { useTranslations } from '../../../i18n/ui/index.ts';
 import {
   SHOW_DRAFTS,
   type IntroPage,
+  getIntroPagesFor,
   getLanguagesWithSlug,
   getRoutableIntroPages,
   isDraft,
   parseIntroId,
 } from '../../../lib/content.ts';
-import { SITE_URL, articleSchema, breadcrumbSchema, pageUrl } from '../../../lib/seo.ts';
+import {
+  articleSchema,
+  breadcrumbSchema,
+  extractFaqFromMarkdown,
+  faqPageSchema,
+  pageUrl,
+} from '../../../lib/seo.ts';
 
 export const getStaticPaths = (async () => {
   const pages = await getRoutableIntroPages();
@@ -36,34 +43,48 @@ const { Content } = await render(page);
 // Narrowed off the discriminated union: only a reviewed page has a reviewer.
 const { review } = page.data;
 const reviewer = review.status === 'reviewed' ? review.reviewer : undefined;
+const datePublished = review.status === 'reviewed' ? review.date : undefined;
+const dateModified = page.data.updated ?? datePublished;
 
 const { slug } = parseIntroId(page.id);
 // Only the languages that actually built a page for this slug: in production
 // that excludes every unreviewed translation.
 const availableIn = await getLanguagesWithSlug(slug);
 
+// Reading-order neighbours in the same language, for Prev / Next navigation.
+const siblings = await getIntroPagesFor(lang);
+const index = siblings.findIndex((entry) => entry.id === page.id);
+const prevPage = index > 0 ? siblings[index - 1] : undefined;
+const nextPage = index >= 0 && index + 1 < siblings.length ? siblings[index + 1] : undefined;
+
 const url = pageUrl(lang, `intro/${slug}`);
 const home = pageUrl(lang, '');
+const inLanguage = getLanguage(lang).locale;
+const faqItems =
+  slug === 'common-questions' && page.body !== undefined ? extractFaqFromMarkdown(page.body) : [];
 const jsonLd = [
   articleSchema({
-    headline: page.data.title,
+    headline: page.data.seoTitle ?? page.data.title,
     description: page.data.description,
-    inLanguage: getLanguage(lang).locale,
+    inLanguage,
     url,
     partOfUrl: home,
     partOfName: t.siteTitle,
+    datePublished,
+    dateModified,
+    editor: reviewer,
   }),
   breadcrumbSchema([
-    { name: t.navHome, url: `${SITE_URL}/` },
-    { name: t.introHeading, url: home },
+    { name: t.siteTitle, url: home },
     { name: page.data.title, url },
   ]),
+  ...(faqItems.length > 0 ? [faqPageSchema(faqItems, inLanguage)] : []),
 ];
 ---
 
 <Base
   lang={lang}
-  title={page.data.title}
+  title={page.data.seoTitle ?? page.data.title}
   description={page.data.description}
   availableIn={availableIn}
   ogType="article"
@@ -100,6 +121,38 @@ const jsonLd = [
         )
       }
     </footer>
+
+    <nav class="article-nav" aria-label={t.articleNavLabel}>
+      {
+        prevPage !== undefined && (
+          <a
+            class="article-nav__link article-nav__link--prev"
+            href={`/${lang}/intro/${parseIntroId(prevPage.id).slug}/`}
+            rel="prev"
+          >
+            <span class="article-nav__dir">{t.prevArticle}</span>
+            <span class="article-nav__title">{prevPage.data.title}</span>
+          </a>
+        )
+      }
+      {
+        nextPage !== undefined ? (
+          <a
+            class="article-nav__link article-nav__link--next"
+            href={`/${lang}/intro/${parseIntroId(nextPage.id).slug}/`}
+            rel="next"
+          >
+            <span class="article-nav__dir">{t.nextArticle}</span>
+            <span class="article-nav__title">{nextPage.data.title}</span>
+          </a>
+        ) : (
+          <a class="article-nav__link article-nav__link--next" href={`/${lang}/quran/`}>
+            <span class="article-nav__dir">{t.nextArticle}</span>
+            <span class="article-nav__title">{t.quranHeading}</span>
+          </a>
+        )
+      }
+    </nav>
 
     <a class="backlink" href={`/${lang}/`}>{t.backToIndex}</a>
   </article>

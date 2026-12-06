@@ -55,11 +55,14 @@ export function buildLlmsTxt({ intro, quranLanguages }: LlmsInput): string {
 
   lines.push('## The Quran in other languages', '');
   lines.push(
-    'One English page per language QuranEnc publishes a translation in, linking to the translation itself.',
+    `Translations in ${String(quranLanguages.length)} additional languages from the Encyclopedia of the Noble Quran (QuranEnc) are indexed directly on [Read the Quran — Other languages](${pageUrl('en', 'quran')}#other-languages):`,
     '',
   );
-  for (const language of [...quranLanguages].sort((a, b) => a.english.localeCompare(b.english))) {
-    lines.push(`- [The Quran in ${language.english}](${pageUrl('en', `quran/${language.code}`)})`);
+  const sortedNames = [...quranLanguages]
+    .sort((a, b) => a.english.localeCompare(b.english))
+    .map((language) => language.english);
+  if (sortedNames.length > 0) {
+    lines.push(sortedNames.join(', ') + '.');
   }
   lines.push('', '## Optional', '');
   lines.push(

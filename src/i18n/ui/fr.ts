@@ -10,6 +10,11 @@ export const fr = {
   siteTitle: 'Découvrir l’islam',
   siteTagline: 'Une introduction à l’islam, dans votre langue.',
   homeTitle: 'Introduction à l’islam et au Coran',
+  chooserDescription:
+    'Découvrez l’islam en douze langues : introductions claires aux croyances, aux cinq piliers et à des traductions fiables du Coran.',
+  homeDescription:
+    'Introduction claire à l’islam en français : traductions fiables du Coran, six articles de foi, cinq piliers et réponses aux questions fréquentes.',
+  ogImageAlt: 'discover-islam.com en doré sur fond bleu lapis-lazuli',
 
   chooseLanguage: 'Choisissez votre langue',
   languageChooserNote: 'Le site est publié dans ces langues.',
@@ -38,6 +43,9 @@ export const fr = {
 
   draftBadge: 'Brouillon, pas encore relu',
   backToIndex: 'Retour à l’introduction',
+  articleNavLabel: 'Navigation entre les articles',
+  prevArticle: 'Précédent',
+  nextArticle: 'Suivant',
 
   notFound: 'Cette page n’existe pas. Choisissez une langue et repartez de là.',
   skipToContent: 'Aller au contenu',
@@ -53,6 +61,12 @@ export const fr = {
   quranIndexIntro:
     'L’Encyclopédie du noble Coran publie aussi des traductions dans ces langues. Chaque lien ouvre la traduction sur quranenc.com.',
   quranCta: 'Choisir une traduction',
+  quranGuideHeading: 'Choisir une traduction',
+  quranGuideBody1:
+    'Une traduction restitue les sens du Coran sans remplacer le texte arabe lui-même. Chaque éditeur ci-dessus indique son traducteur et permet de lire face à l’arabe, souvent avec une récitation audio.',
+  quranGuideBody2:
+    'Pour une première lecture, comparer deux traductions aide à éclairer des formulations très concises en arabe. Les sourates sont classées grosso modo de la plus longue à la plus courte, et non par ordre chronologique.',
+  quranGuideLink: 'Comprendre la structure du Coran',
   sourcesIntroHeading: 'Cité dans les pages d’introduction',
   artworkHeading: 'Illustrations',
   artworkQuranNote:

@@ -10,12 +10,28 @@ import literataFile from '@fontsource-variable/literata/files/literata-latin-wgh
 import Analytics from '../components/Analytics.astro';
 import { DEFAULT_LANG, LANGUAGES, LANG_CODES } from '../i18n/languages.ts';
 import { en } from '../i18n/ui/en.ts';
-import { SITE_URL, buildAlternates, ogLocale, organizationSchema } from '../lib/seo.ts';
+import {
+  SITE_URL,
+  buildAlternates,
+  ogLocale,
+  ogLocaleAlternates,
+  organizationSchema,
+  webSiteSchema,
+} from '../lib/seo.ts';
 import '../styles/global.css';
 
 // The same home cluster every `/{lang}/` page emits, so the annotation is
-// reciprocal: ten language alternates, x-default pointing back here.
+// reciprocal: twelve language alternates, x-default pointing back here.
 const alternates = buildAlternates({ path: '', availableIn: LANG_CODES, xDefault: 'root' });
+const rootJsonLd = [
+  organizationSchema(),
+  webSiteSchema({
+    name: en.siteTitle,
+    description: en.chooserDescription,
+    inLanguage: 'en',
+    url: `${SITE_URL}/`,
+  }),
+];
 ---
 
 <html
@@ -65,7 +81,7 @@ const alternates = buildAlternates({ path: '', availableIn: LANG_CODES, xDefault
     <link rel="preload" href={literataFile} as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href={literataUrl} />
     <title>{en.siteTitle}</title>
-    <meta name="description" content={en.siteTagline} />
+    <meta name="description" content={en.chooserDescription} />
     <link rel="canonical" href={`${SITE_URL}/`} />
     {
       alternates.map((alternate) => (
@@ -74,16 +90,25 @@ const alternates = buildAlternates({ path: '', availableIn: LANG_CODES, xDefault
     }
     <meta property="og:site_name" content={en.siteTitle} />
     <meta property="og:title" content={en.siteTitle} />
-    <meta property="og:description" content={en.siteTagline} />
+    <meta property="og:description" content={en.chooserDescription} />
     <meta property="og:url" content={`${SITE_URL}/`} />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content={ogLocale(DEFAULT_LANG)} />
+    {
+      ogLocaleAlternates(DEFAULT_LANG, LANG_CODES).map((locale) => (
+        <meta property="og:locale:alternate" content={locale} />
+      ))
+    }
     <meta property="og:image" content={`${SITE_URL}/og-image.png`} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="discover-islam.com in gold on a lapis blue background" />
+    <meta property="og:image:alt" content={en.ogImageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
-    <script is:inline type="application/ld+json" set:html={JSON.stringify(organizationSchema())} />
+    {
+      rootJsonLd.map((graph) => (
+        <script is:inline type="application/ld+json" set:html={JSON.stringify(graph)} />
+      ))
+    }
     <Analytics />
   </head>
   <body class="page">

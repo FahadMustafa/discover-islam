@@ -12,7 +12,7 @@ import { LANGUAGES, LANG_CODES, getLanguage, toLangCode } from '../../../i18n/la
 import { useTranslations } from '../../../i18n/ui/index.ts';
 import { getQuranEncCatalogue, getQuranSourcesFor, localisedField } from '../../../lib/content.ts';
 import { buildLanguageIndex } from '../../../lib/quranenc.ts';
-import { SITE_URL, breadcrumbSchema, collectionPageSchema, pageUrl } from '../../../lib/seo.ts';
+import { breadcrumbSchema, collectionPageSchema, pageUrl } from '../../../lib/seo.ts';
 
 export const getStaticPaths = (() =>
   LANGUAGES.map((language) => ({ params: { lang: language.code } }))) satisfies GetStaticPaths;
@@ -46,7 +46,6 @@ const jsonLd = [
     items: items.map((item) => ({ name: item.title, url: item.url })),
   }),
   breadcrumbSchema([
-    { name: t.navHome, url: `${SITE_URL}/` },
     { name: t.siteTitle, url: pageUrl(lang, '') },
     { name: t.quranTitle, url },
   ]),
@@ -66,6 +65,15 @@ const jsonLd = [
     {sources.length === 0 && <p class="note measure">{t.quranEmpty}</p>}
     {sources.length > 0 && <SourceList lang={lang} items={items} />}
 
+    <section class="quran-guide prose">
+      <h2>{t.quranGuideHeading}</h2>
+      <p>{t.quranGuideBody1}</p>
+      <p>
+        {t.quranGuideBody2}{' '}
+        <a href={`/${lang}/intro/the-quran/`}>{t.quranGuideLink}</a>
+      </p>
+    </section>
+
     <section class="lang-index" id="other-languages">
       <h2 class="rosette">{t.quranIndexHeading}</h2>
       <p class="lede">{t.quranIndexIntro}</p>
@@ -73,11 +81,24 @@ const jsonLd = [
         {
           index.map((entry) => (
             <li class="lang-index__entry">
-              <a class="lang-index__name" href={`/en/quran/${entry.id}/`} hreflang="en">
-                <bdi lang={entry.id} dir={entry.dir}>
-                  {entry.endonym}
-                </bdi>
-              </a>
+              {entry.translations.length === 1 && entry.translations[0] !== undefined ? (
+                <a
+                  class="lang-index__name"
+                  href={entry.translations[0].url}
+                  hreflang={entry.id}
+                  rel="external"
+                >
+                  <bdi lang={entry.id} dir={entry.dir}>
+                    {entry.endonym}
+                  </bdi>
+                </a>
+              ) : (
+                <span class="lang-index__name">
+                  <bdi lang={entry.id} dir={entry.dir}>
+                    {entry.endonym}
+                  </bdi>
+                </span>
+              )}
               {entry.localName !== undefined && (
                 <span class="lang-index__local">{entry.localName}</span>
               )}

@@ -10,6 +10,11 @@ export const ko = {
   siteTitle: '이슬람 알아보기',
   siteTagline: '당신의 언어로 만나는 이슬람 입문.',
   homeTitle: '이슬람과 꾸란 입문',
+  chooserDescription:
+    '열두 개 언어로 만나는 이슬람 입문: 이슬람의 핵심 신앙, 다섯 기둥, 신뢰할 수 있는 꾸란 번역본 안내.',
+  homeDescription:
+    '한국어로 읽는 알기 쉬운 이슬람 입문: 신뢰할 수 있는 꾸란 번역본, 여섯 믿음의 조항, 다섯 기둥, 자주 묻는 질문을 소개합니다.',
+  ogImageAlt: '라피스 블루 배경 위에 금색으로 적힌 discover-islam.com',
 
   chooseLanguage: '언어 선택',
   languageChooserNote: '이 사이트는 다음 언어로 제공됩니다.',
@@ -37,6 +42,9 @@ export const ko = {
 
   draftBadge: '초안, 아직 검수 전',
   backToIndex: '입문 목록으로',
+  articleNavLabel: '글 이동',
+  prevArticle: '이전',
+  nextArticle: '다음',
 
   notFound: '존재하지 않는 페이지입니다. 언어를 고른 뒤 거기서 시작하세요.',
   skipToContent: '본문으로 건너뛰기',
@@ -52,6 +60,12 @@ export const ko = {
   quranIndexIntro:
     '꾸란 백과사전은 다음 언어로도 번역본을 펴냅니다. 각 링크는 quranenc.com에서 해당 번역본을 엽니다.',
   quranCta: '번역본 선택',
+  quranGuideHeading: '번역본 고르기',
+  quranGuideBody1:
+    '번역본은 꾸란의 뜻을 옮긴 것으로, 아랍어 원문을 대신하지는 않습니다. 위에 소개한 발행처는 모두 번역자를 밝히며 아랍어 원문과 함께 읽거나 낭송을 들을 수 있게 제공합니다.',
+  quranGuideBody2:
+    '꾸란을 처음 읽는다면 두 번역본을 견주어 보며 간결한 아랍어 표현의 맥락을 살피는 것이 도움이 됩니다. 장은 계시 순서가 아니라 대체로 긴 장에서 짧은 장 순으로 배열되어 있습니다.',
+  quranGuideLink: '꾸란의 구성 자세히 보기',
   sourcesIntroHeading: '입문 페이지에서 인용한 자료',
   artworkHeading: '이미지',
   artworkQuranNote:

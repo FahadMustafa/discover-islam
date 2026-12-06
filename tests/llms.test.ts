@@ -27,11 +27,12 @@ describe('buildLlmsTxt', () => {
     expect(txt).toContain(`- [ما الإسلام](${SITE_URL}/ar/intro/what-is-islam/): وصف`);
   });
 
-  it('lists QuranEnc languages alphabetically by English name', () => {
-    const bn = txt.indexOf('The Quran in Bengali');
-    const ur = txt.indexOf('The Quran in Urdu');
+  it('lists additional QuranEnc languages alphabetically without linking noindex pages', () => {
+    const bn = txt.indexOf('Bengali');
+    const ur = txt.indexOf('Urdu');
     expect(bn).toBeGreaterThan(0);
     expect(bn).toBeLessThan(ur);
-    expect(txt).toContain(`${SITE_URL}/en/quran/ur/`);
+    expect(txt).toContain(`${SITE_URL}/en/quran/#other-languages`);
+    expect(txt).not.toContain(`${SITE_URL}/en/quran/ur/`);
   });
 });

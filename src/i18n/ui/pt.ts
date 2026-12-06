@@ -10,6 +10,11 @@ export const pt = {
   siteTitle: 'Descubra o Islã',
   siteTagline: 'Uma introdução ao islã, na sua língua.',
   homeTitle: 'Introdução ao islã e ao Alcorão',
+  chooserDescription:
+    'Descubra o islã em doze idiomas: introduções claras às crenças islâmicas, aos cinco pilares e a traduções confiáveis do Alcorão.',
+  homeDescription:
+    'Introdução clara ao islã em português: leia traduções confiáveis do Alcorão e conheça os seis artigos de fé, os cinco pilares e dúvidas frequentes.',
+  ogImageAlt: 'discover-islam.com em dourado sobre fundo azul lápis-lazúli',
 
   chooseLanguage: 'Escolha o seu idioma',
   languageChooserNote: 'O site é publicado nestes idiomas.',
@@ -37,6 +42,9 @@ export const pt = {
 
   draftBadge: 'Rascunho, ainda sem revisão',
   backToIndex: 'Voltar à introdução',
+  articleNavLabel: 'Navegação entre artigos',
+  prevArticle: 'Anterior',
+  nextArticle: 'Próximo',
 
   notFound: 'Esta página não existe. Escolha um idioma e comece por aí.',
   skipToContent: 'Ir para o conteúdo',
@@ -52,6 +60,12 @@ export const pt = {
   quranIndexIntro:
     'A Enciclopédia do Nobre Alcorão publica traduções também nestes idiomas. Cada link abre a tradução em quranenc.com.',
   quranCta: 'Escolha uma tradução',
+  quranGuideHeading: 'Como escolher uma tradução',
+  quranGuideBody1:
+    'Uma tradução transmite os significados do Alcorão sem substituir o texto árabe original. Cada editor acima informa o tradutor e permite ler junto ao árabe, muitas vezes com recitação em áudio.',
+  quranGuideBody2:
+    'Para uma primeira leitura, comparar duas traduções ajuda a esclarecer expressões muito concisas em árabe. As suratas seguem aproximadamente da mais longa para a mais curta, não em ordem cronológica.',
+  quranGuideLink: 'Entenda como o Alcorão é organizado',
   sourcesIntroHeading: 'Citado nas páginas de introdução',
   artworkHeading: 'Ilustrações',
   artworkQuranNote:

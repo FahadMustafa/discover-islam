@@ -16,6 +16,7 @@ import {
   localisedField,
   parseIntroId,
 } from '../../../lib/content.ts';
+import { breadcrumbSchema, collectionPageSchema, pageUrl } from '../../../lib/seo.ts';
 
 export const getStaticPaths = (() =>
   LANGUAGES.map((language) => ({ params: { lang: language.code } }))) satisfies GetStaticPaths;
@@ -48,9 +49,27 @@ for (const page of pages) {
     if (!citations.has(source.url)) citations.set(source.url, source);
   }
 }
+const url = pageUrl(lang, 'sources');
+const listedSources = [
+  ...quranItems.map((item) => ({ name: item.title, url: item.url })),
+  ...[...citations.values()].map((item) => ({ name: item.title, url: item.url })),
+];
+const jsonLd = [
+  collectionPageSchema({
+    name: t.sourcesHeading,
+    description: t.sourcesIntro,
+    inLanguage: getLanguage(lang).locale,
+    url,
+    items: listedSources,
+  }),
+  breadcrumbSchema([
+    { name: t.siteTitle, url: pageUrl(lang, '') },
+    { name: t.sourcesHeading, url },
+  ]),
+];
 ---
 
-<Base lang={lang} title={t.sourcesHeading} description={t.sourcesIntro}>
+<Base lang={lang} title={t.sourcesHeading} description={t.sourcesIntro} jsonLd={jsonLd}>
   <div class="shell folio">
     <h1>{t.sourcesHeading}</h1>
     <p class="lede">{t.sourcesIntro}</p>

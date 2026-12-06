@@ -1,13 +1,18 @@
 import { describe, expect, it } from 'vitest';
 
 import { LANGUAGES, LANG_CODES } from '../src/i18n/languages.ts';
+import { useTranslations } from '../src/i18n/ui/index.ts';
 import {
   SITE_URL,
+  articleSchema,
   buildAlternates,
   collectionPageSchema,
+  extractFaqFromMarkdown,
+  faqPageSchema,
   ogLocale,
   ogLocaleAlternates,
   pageUrl,
+  webSiteSchema,
 } from '../src/lib/seo.ts';
 
 describe('buildAlternates', () => {
@@ -141,5 +146,72 @@ describe('ogLocaleAlternates', () => {
   it('excludes the page language and unpublished languages, in registry order', () => {
     expect(ogLocaleAlternates('ar', ['ar', 'en', 'zh'])).toEqual(['en_US', 'zh_CN']);
     expect(ogLocaleAlternates('en', ['en'])).toEqual([]);
+  });
+});
+
+describe('articleSchema and webSiteSchema', () => {
+  it('includes dates, author, editor, and image on Article when provided', () => {
+    const graph = articleSchema({
+      headline: 'The Five Pillars of Islam',
+      description: 'Summary',
+      inLanguage: 'en',
+      url: `${SITE_URL}/en/intro/five-pillars/`,
+      partOfUrl: `${SITE_URL}/en/`,
+      partOfName: 'Discover Islam',
+      datePublished: '2026-09-07',
+      dateModified: '2026-12-06',
+      editor: 'Fahad Mustafa',
+    });
+    expect(graph.datePublished).toBe('2026-09-07');
+    expect(graph.dateModified).toBe('2026-12-06');
+    expect(graph.image).toBe(`${SITE_URL}/og-image.png`);
+    expect(graph.editor).toEqual({ '@type': 'Person', name: 'Fahad Mustafa' });
+    expect(graph.author).toMatchObject({ '@type': 'Organization', name: 'Discover Islam' });
+  });
+
+  it('builds a WebSite node referencing the shared Organization id', () => {
+    const graph = webSiteSchema({
+      name: 'Discover Islam',
+      description: 'Summary',
+      inLanguage: 'en',
+      url: `${SITE_URL}/en/`,
+    });
+    expect(graph['@type']).toBe('WebSite');
+    expect(graph.publisher).toEqual({ '@id': `${SITE_URL}/#organization` });
+  });
+});
+
+describe('FAQ extraction and schema', () => {
+  it('extracts plain-text Q&A pairs from markdown headings and strips links/emphasis', () => {
+    const md = [
+      'Intro line before headings.',
+      '',
+      '## Is _Allah_ a different god?',
+      '',
+      'No. See [God in Islam](/en/intro/god-in-islam/) and **tawhid**.',
+      '',
+      '## How do I learn more?',
+      '',
+      'Read the [Quran](/en/quran/).',
+    ].join('\n');
+    const items = extractFaqFromMarkdown(md);
+    expect(items).toEqual([
+      { question: 'Is Allah a different god?', answer: 'No. See God in Islam and tawhid.' },
+      { question: 'How do I learn more?', answer: 'Read the Quran.' },
+    ]);
+    const schema = faqPageSchema(items, 'en');
+    expect(schema['@type']).toBe('FAQPage');
+    expect(schema.mainEntity).toHaveLength(2);
+  });
+});
+
+describe('UI meta description lengths', () => {
+  it('keeps homeDescription, chooserDescription, and quranDescription within 160 characters', () => {
+    for (const code of LANG_CODES) {
+      const t = useTranslations(code);
+      expect(t.homeDescription.length, `${code}.homeDescription`).toBeLessThanOrEqual(160);
+      expect(t.chooserDescription.length, `${code}.chooserDescription`).toBeLessThanOrEqual(160);
+      expect(t.quranDescription.length, `${code}.quranDescription`).toBeLessThanOrEqual(160);
+    }
   });
 });

@@ -10,6 +10,10 @@ export const zh = {
   siteTitle: '走近伊斯兰',
   siteTagline: '用你的语言了解伊斯兰。',
   homeTitle: '伊斯兰与《古兰经》入门',
+  chooserDescription: '十二种语言的伊斯兰入门：简明介绍核心信仰、五功以及可信的《古兰经》译本。',
+  homeDescription:
+    '简明的中文伊斯兰入门：阅读可信的《古兰经》译本，了解六大信仰、五大功修以及常见问题解答。',
+  ogImageAlt: '青金石蓝底金色字样的 discover-islam.com',
 
   chooseLanguage: '选择语言',
   languageChooserNote: '本站以这些语言发布。',
@@ -37,6 +41,9 @@ export const zh = {
 
   draftBadge: '草稿，尚未审校',
   backToIndex: '返回入门目录',
+  articleNavLabel: '文章导航',
+  prevArticle: '上一篇',
+  nextArticle: '下一篇',
 
   notFound: '页面不存在。请选择一种语言，从那里开始。',
   skipToContent: '跳到正文',
@@ -50,6 +57,12 @@ export const zh = {
   quranIndexIntro:
     '《古兰经》百科也提供以下语言的译本。每个链接都会在 quranenc.com 上打开对应译本。',
   quranCta: '选择译本',
+  quranGuideHeading: '如何选择译本',
+  quranGuideBody1:
+    '译本传达的是《古兰经》的经义，并不能替代阿拉伯语原文。以上出版方均标明了译者，并支持对照阿拉伯语原文阅读，大多附有诵读音频。',
+  quranGuideBody2:
+    '若是初次阅读，对照两部译本有助于理解凝练的阿拉伯语表达。各章大体按篇幅由长到短排列，而非按降示先后排序。',
+  quranGuideLink: '了解《古兰经》的编排方式',
   showLicense: '授权条款',
   sourcesIntroHeading: '入门页面引用的资料',
   artworkHeading: '图像',

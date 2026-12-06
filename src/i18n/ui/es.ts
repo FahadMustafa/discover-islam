@@ -10,6 +10,11 @@ export const es = {
   siteTitle: 'Descubre el Islam',
   siteTagline: 'Una introducción al islam, en tu idioma.',
   homeTitle: 'Introducción al islam y al Corán',
+  chooserDescription:
+    'Descubre el islam en doce idiomas: introducciones claras a las creencias islámicas, los cinco pilares y traducciones fiables del Corán.',
+  homeDescription:
+    'Introducción clara al islam en español: lee traducciones fiables del Corán y conoce los seis artículos de fe, los cinco pilares y preguntas frecuentes.',
+  ogImageAlt: 'discover-islam.com en dorado sobre fondo azul lapislázuli',
 
   chooseLanguage: 'Elige tu idioma',
   languageChooserNote: 'El sitio se publica en estos idiomas.',
@@ -26,7 +31,7 @@ export const es = {
   quranEmpty: 'Todavía no hay traducciones listadas para este idioma.',
   quranTitle: 'El Corán en español',
   quranDescription:
-    'Lee el Corán en español: traducciones de sus significados publicadas por Noor International, el Complejo Rey Fahd, Quran.com y otras fuentes fiables, con recitación en árabe.',
+    'Lee el Corán en español: traducciones de sus significados de Noor International, Complejo Rey Fahd y Quran.com, con recitación árabe.',
 
   sourcesHeading: 'Fuentes y atribución',
   sourcesIntro:
@@ -38,6 +43,9 @@ export const es = {
 
   draftBadge: 'Borrador, todavía sin revisar',
   backToIndex: 'Volver a la introducción',
+  articleNavLabel: 'Navegación entre artículos',
+  prevArticle: 'Anterior',
+  nextArticle: 'Siguiente',
 
   notFound: 'Esta página no existe. Elige un idioma y empieza desde ahí.',
   skipToContent: 'Saltar al contenido',
@@ -53,6 +61,12 @@ export const es = {
   quranIndexIntro:
     'La Enciclopedia del Noble Corán publica traducciones también en estos idiomas. Cada enlace abre la traducción en quranenc.com.',
   quranCta: 'Elige una traducción',
+  quranGuideHeading: 'Cómo elegir una traducción',
+  quranGuideBody1:
+    'Una traducción expresa los significados del Corán sin sustituir el texto árabe original. Cada editor citado arriba indica el traductor y permite leer junto al árabe, a menudo con recitación.',
+  quranGuideBody2:
+    'Si lo lees por primera vez, comparar dos traducciones ayuda a aclarar pasajes muy concisos en árabe. Las suras están ordenadas aproximadamente de más larga a más corta, no por orden cronológico.',
+  quranGuideLink: 'Cómo está ordenado el Corán',
   sourcesIntroHeading: 'Citado en las páginas de introducción',
   artworkHeading: 'Ilustraciones',
   artworkQuranNote:

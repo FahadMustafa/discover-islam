@@ -36,6 +36,8 @@ const intro = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/intro' }),
   schema: z.object({
     title: z.string().min(1),
+    /** Optional fuller title for `<title>` and `og:title`, keeping h1 and cards short. */
+    seoTitle: z.string().min(1).optional(),
     // Kept under the length Google will render in a result snippet.
     description: z.string().min(1).max(160),
     /** Sort order within a language's index. */
@@ -43,6 +45,8 @@ const intro = defineCollection({
     /** At least one citation. Claims about a faith need somewhere to check them. */
     sources: z.array(z.object({ title: z.string().min(1), url: z.url() })).min(1),
     review,
+    /** Optional ISO calendar date when the page was revised after initial review. */
+    updated: z.iso.date('must be a valid calendar date in YYYY-MM-DD form').optional(),
   }),
 });
 

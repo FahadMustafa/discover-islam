@@ -76,6 +76,18 @@ describe('addRootToSitemap', () => {
     expect(addRootToSitemap(once)).toBe(once);
   });
 
+  it('injects lastmod when supplied and stays idempotent', () => {
+    const dates = new Map([
+      ['/', '2026-12-06'],
+      ['/en/', '2026-12-06'],
+      ['/en/quran/', '2026-10-25'],
+    ]);
+    const once = addRootToSitemap(URLSET, dates);
+    expect(once).toContain(`<loc>${SITE_URL}/</loc><lastmod>2026-12-06</lastmod>`);
+    expect(once).toContain(`<loc>${SITE_URL}/en/quran/</loc><lastmod>2026-10-25</lastmod>`);
+    expect(addRootToSitemap(once, dates)).toBe(once);
+  });
+
   it('fails loudly on a document that is not a urlset', () => {
     expect(() => addRootToSitemap('<sitemapindex/>')).toThrow(/urlset/);
   });

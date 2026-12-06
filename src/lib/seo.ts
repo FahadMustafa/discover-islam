@@ -97,6 +97,27 @@ export function organizationSchema(): JsonLd {
     '@id': ORGANIZATION_ID,
     name: SITE_NAME,
     url: `${SITE_URL}/`,
+    logo: `${SITE_URL}/og-image.png`,
+  };
+}
+
+export interface WebSiteSchemaInput {
+  readonly name: string;
+  readonly description: string;
+  readonly inLanguage: string;
+  readonly url: string;
+}
+
+/** Emitted on the root chooser and each language home alongside Organization. */
+export function webSiteSchema({ name, description, inLanguage, url }: WebSiteSchemaInput): JsonLd {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name,
+    description,
+    inLanguage,
+    url,
+    publisher: { '@id': ORGANIZATION_ID },
   };
 }
 
@@ -109,6 +130,11 @@ export interface ArticleSchemaInput {
   /** URL of the language home the article belongs to. */
   readonly partOfUrl: string;
   readonly partOfName: string;
+  /** ISO calendar date from editorial review, when published. */
+  readonly datePublished?: string | undefined;
+  readonly dateModified?: string | undefined;
+  /** Human reviewer name from editorial review, when published. */
+  readonly editor?: string | undefined;
 }
 
 export function articleSchema({
@@ -118,6 +144,9 @@ export function articleSchema({
   url,
   partOfUrl,
   partOfName,
+  datePublished,
+  dateModified,
+  editor,
 }: ArticleSchemaInput): JsonLd {
   return {
     '@context': 'https://schema.org',
@@ -126,7 +155,17 @@ export function articleSchema({
     description,
     inLanguage,
     url,
+    image: `${SITE_URL}/og-image.png`,
     mainEntityOfPage: url,
+    ...(datePublished !== undefined ? { datePublished } : {}),
+    ...(dateModified !== undefined ? { dateModified } : {}),
+    author: {
+      '@type': 'Organization',
+      '@id': ORGANIZATION_ID,
+      name: SITE_NAME,
+      url: `${SITE_URL}/`,
+    },
+    ...(editor !== undefined ? { editor: { '@type': 'Person', name: editor } } : {}),
     isPartOf: { '@type': 'WebSite', name: partOfName, url: partOfUrl, inLanguage },
     publisher: {
       '@type': 'Organization',
@@ -134,6 +173,58 @@ export function articleSchema({
       name: SITE_NAME,
       url: `${SITE_URL}/`,
     },
+  };
+}
+
+export interface FaqItem {
+  readonly question: string;
+  readonly answer: string;
+}
+
+/** Strip inline markdown syntax so JSON-LD answers contain clean plain text. */
+function stripInlineMarkdown(text: string): string {
+  return text
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/(\*\*|__)(.*?)\1/g, '$2')
+    .replace(/(^|[\s([{"'«„（])([*_])([^*\s_](?:.*?[^*\s_])?)\2/g, '$1$3')
+    .replace(/`([^`]+)`/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
+ * Extract Q&A pairs from a markdown body whose `##` sections are questions
+ * (`common-questions.md`). Sections without answer prose are skipped.
+ */
+export function extractFaqFromMarkdown(body: string): FaqItem[] {
+  const items: FaqItem[] = [];
+  const sections = body.split(/^##\s+/m).slice(1);
+  for (const section of sections) {
+    const newline = section.indexOf('\n');
+    if (newline === -1) continue;
+    const question = stripInlineMarkdown(section.slice(0, newline));
+    const answer = stripInlineMarkdown(section.slice(newline + 1));
+    if (question !== '' && answer !== '') {
+      items.push({ question, answer });
+    }
+  }
+  return items;
+}
+
+/** `FAQPage` JSON-LD for Q&A pages so search and answer engines can parse each pair. */
+export function faqPageSchema(items: readonly FaqItem[], inLanguage: string): JsonLd {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    inLanguage,
+    mainEntity: items.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.answer,
+      },
+    })),
   };
 }
 
