@@ -1,5 +1,5 @@
 ---
-/** Attribution line, the sources link, and every language the site ships in. */
+/** Attribution line, the sources link, every language the site ships in, and sister sites. */
 import { LANGUAGES, type LangCode } from '../i18n/languages.ts';
 import { useTranslations } from '../i18n/ui/index.ts';
 
@@ -9,6 +9,8 @@ interface Props {
 
 const { lang } = Astro.props;
 const t = useTranslations(lang);
+const khairAtharHref =
+  lang === 'ar' || lang === 'en' ? `https://khair-athar.com/${lang}/` : 'https://khair-athar.com/';
 ---
 
 <footer class="site-footer">
@@ -35,5 +37,13 @@ const t = useTranslations(lang);
         ))
       }
     </ul>
+
+    <div class="site-footer__sisters">
+      <span class="site-footer__sisters-label">{t.otherSites}</span>
+      <a class="site-footer__sister" href={khairAtharHref} rel="noopener" target="_blank">
+        <span class="site-footer__sister-name">{t.khairAtharTitle}</span>
+        <bdi class="site-footer__sister-host">khair-athar.com</bdi>
+      </a>
+    </div>
   </div>
 </footer>

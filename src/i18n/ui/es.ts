@@ -71,4 +71,6 @@ export const es = {
   artworkHeading: 'Ilustraciones',
   artworkQuranNote:
     'Marca del Corán de Viiticus, de Wikimedia Commons, rediseñada en un solo color.',
+  otherSites: 'Nuestros otros sitios',
+  khairAtharTitle: 'Khair Athar',
 } satisfies typeof en;

@@ -70,4 +70,6 @@ export const pt = {
   artworkHeading: 'Ilustrações',
   artworkQuranNote:
     'Marca do Alcorão por Viiticus, do Wikimedia Commons, redesenhada em uma só cor.',
+  otherSites: 'Nossos outros sites',
+  khairAtharTitle: 'Khair Athar',
 } satisfies typeof en;

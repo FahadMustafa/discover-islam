@@ -69,4 +69,6 @@ export const de = {
   sourcesIntroHeading: 'Auf den Einführungsseiten zitiert',
   artworkHeading: 'Illustrationen',
   artworkQuranNote: 'Koran-Zeichen von Viiticus, aus Wikimedia Commons, einfarbig neu gezeichnet.',
+  otherSites: 'Unsere weiteren Websites',
+  khairAtharTitle: 'Khair Athar',
 } satisfies typeof en;

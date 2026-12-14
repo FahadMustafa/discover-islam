@@ -973,6 +973,47 @@ a.lang-index__name:hover {
   color: var(--lapis);
 }
 
+.site-footer__sisters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-3xs) var(--space-s);
+  margin-block-start: var(--space-m);
+}
+
+.site-footer__sisters-label {
+  color: var(--muted);
+}
+
+.site-footer__sister {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-2xs);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.site-footer__sister-host {
+  color: var(--lapis);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.16em;
+  text-decoration-color: color-mix(in srgb, var(--lapis) 45%, transparent);
+  transition:
+    color var(--transition),
+    text-decoration-color var(--transition);
+}
+
+.site-footer__sister:hover {
+  color: var(--lapis);
+}
+
+.site-footer__sister:hover .site-footer__sister-host {
+  color: var(--lapis-ink);
+  text-decoration-color: currentcolor;
+}
+
 /* --- Draft badge ---------------------------------------------------------- */
 
 .draft-badge {

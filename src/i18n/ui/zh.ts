@@ -67,4 +67,6 @@ export const zh = {
   sourcesIntroHeading: '入门页面引用的资料',
   artworkHeading: '图像',
   artworkQuranNote: '古兰经标志由 Viiticus 绘制，取自维基共享资源，重绘为单色。',
+  otherSites: '我们的其他网站',
+  khairAtharTitle: 'Khair Athar',
 } satisfies typeof en;

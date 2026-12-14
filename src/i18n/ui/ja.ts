@@ -70,4 +70,6 @@ export const ja = {
   artworkHeading: '図像',
   artworkQuranNote:
     'クルアーンの図像は Viiticus による作品（ウィキメディア・コモンズ）をもとに、単色で描き直したものです。',
+  otherSites: '私たちのほかのサイト',
+  khairAtharTitle: 'Khair Athar',
 } satisfies typeof en;

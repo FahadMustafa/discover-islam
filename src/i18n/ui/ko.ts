@@ -70,4 +70,6 @@ export const ko = {
   artworkHeading: '이미지',
   artworkQuranNote:
     '꾸란 마크는 위키미디어 공용에 있는 Viiticus의 작품을 단색으로 다시 그린 것입니다.',
+  otherSites: '우리의 다른 사이트',
+  khairAtharTitle: 'Khair Athar',
 } satisfies typeof en;

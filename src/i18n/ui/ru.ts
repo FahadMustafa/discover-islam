@@ -69,4 +69,6 @@ export const ru = {
   sourcesIntroHeading: 'Цитируется на страницах введения',
   artworkHeading: 'Иллюстрации',
   artworkQuranNote: 'Знак Корана работы Viiticus с Викисклада, перерисован в один цвет.',
+  otherSites: 'Другие наши сайты',
+  khairAtharTitle: 'Khair Athar',
 } satisfies typeof en;

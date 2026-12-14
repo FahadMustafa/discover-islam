@@ -70,4 +70,6 @@ export const hi = {
   artworkHeading: 'चित्र',
   artworkQuranNote:
     'क़ुरआन चिह्न Viiticus द्वारा, विकिमीडिया कॉमन्स से, एक रंग में फिर से बनाया गया।',
+  otherSites: 'हमारी अन्य साइटें',
+  khairAtharTitle: 'Khair Athar',
 } satisfies typeof en;

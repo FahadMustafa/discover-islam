@@ -69,4 +69,6 @@ export const en = {
   artworkHeading: 'Artwork',
   artworkQuranNote:
     'Quran mark by Viiticus, from Wikimedia Commons, restyled as a single-colour drawing.',
+  otherSites: 'Our other sites',
+  khairAtharTitle: 'Khair Athar',
 };

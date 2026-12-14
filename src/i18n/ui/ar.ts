@@ -68,4 +68,6 @@ export const ar = {
   sourcesIntroHeading: 'مذكورة في صفحات المقدمة',
   artworkHeading: 'الأعمال الفنية',
   artworkQuranNote: 'رمز المصحف من تصميم Viiticus على ويكيميديا كومنز، أُعيد رسمه بلون واحد.',
+  otherSites: 'من مواقعنا الأخرى',
+  khairAtharTitle: 'خَيْرُ أَثَرْ',
 } satisfies typeof en;

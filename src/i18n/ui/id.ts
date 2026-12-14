@@ -71,4 +71,6 @@ export const id = {
   artworkHeading: 'Ilustrasi',
   artworkQuranNote:
     'Tanda Al-Qur’an oleh Viiticus, dari Wikimedia Commons, digambar ulang dalam satu warna.',
+  otherSites: 'Situs kami lainnya',
+  khairAtharTitle: 'Khair Athar',
 } satisfies typeof en;
