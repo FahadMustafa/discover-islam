@@ -4,9 +4,15 @@
 
 discover-islam.com: a static Astro site introducing Islam in twelve languages and
 linking to trusted Quran translations. Live at https://discover-islam.com,
-deployed from the private repo `FahadMustafa/discover-islam` to Cloudflare Pages
-by `.github/workflows/deploy.yml` on every push to `main`. README.md is the only
+deployed from the public repo `FahadMustafa/discover-islam` to Cloudflare Pages
+by `.github/workflows/ci.yml` on every push to `main`. README.md is the only
 documentation and holds the sources register, deployment and publishing flow.
+
+The repo is open source. Fahad pushes straight to `main`; outside contributors
+send pull requests, which must pass the required `ci / verify` check. Shared
+community files (CONTRIBUTING, Code of Conduct, issue and PR templates) live in
+`FahadMustafa/.github`, not here. Everything committed is public: no secrets,
+personal email addresses or private notes.
 
 ## Build & Test
 
@@ -74,8 +80,9 @@ visual changes with a real render (puppeteer-core against the cached Chrome at
   temp file, agents write files only (no git, no bd); re-verify their URLs
   and salutations yourself before committing.
 - Sub-agents run at most three or four in parallel; nine at once hit a 429.
-- Commits: Conventional Commits, author Fahad, no trailers, no emojis. Stage
-  files explicitly; the beads hook stages `.beads/issues.jsonl` on its own.
+- Commits: Conventional Commits, author Fahad (GitHub noreply address, never a
+  personal email), no trailers, no emojis. Stage files explicitly.
+  `.beads/issues.jsonl` is untracked because the export carries owner emails.
 - Artwork attribution: the Quran mark derives from Commons `Quran.svg`
   (Viiticus, CC BY-SA 4.0); keep the credit on the Sources page and README.
 

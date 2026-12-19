@@ -1,4 +1,29 @@
-# discover-islam.com
+# Discover Islam
+
+**[discover-islam.com](https://discover-islam.com)** is a short, plain introduction to Islam for anyone curious about it, in twelve languages: English, العربية, Español, Français, Português, Deutsch, Русский, 中文, हिन्दी, Bahasa Indonesia, 日本語 and 한국어.
+
+Seven pages answer the questions people ask first:
+
+- [What is Islam?](https://discover-islam.com/en/intro/what-is-islam/) What the word means, what Muslims believe and who the world's Muslims are
+- [God in Islam](https://discover-islam.com/en/intro/god-in-islam/) Who Muslims mean by Allah, and why oneness is the whole of the creed
+- [The Prophet Muhammad ﷺ](https://discover-islam.com/en/intro/the-prophet-muhammad/) From an orphaned childhood in Mecca to the migration to Medina
+- [The Quran](https://discover-islam.com/en/intro/the-quran/) How it was revealed, preserved and arranged
+- [Core beliefs](https://discover-islam.com/en/intro/core-beliefs/) and [The five pillars](https://discover-islam.com/en/intro/five-pillars/) The six articles of faith and the five practices of Muslim life
+- [Common questions](https://discover-islam.com/en/intro/common-questions/) Straight answers on Jesus, sharia, jihad, women and more
+
+Each language also links straight to trusted translations of the Quran's meanings in that language, from the Encyclopedia of the Noble Quran (QuranEnc), Quran.com and the King Fahd Glorious Quran Printing Complex, plus an index of every other language QuranEnc covers. No ads, no sign-up, no cookies.
+
+[**Start reading at discover-islam.com →**](https://discover-islam.com)
+
+## Contributing
+
+Found a mistake, a broken link or a clumsy translation? [Open an issue](https://github.com/FahadMustafa/discover-islam/issues/new/choose) with the page URL and a source, or send a pull request. Read [CONTRIBUTING](https://github.com/FahadMustafa/.github/blob/main/CONTRIBUTING.md) first; the content rules for this site are in [AGENTS.md](AGENTS.md) under Conventions, and the sources register below lists what may be linked or quoted.
+
+## Licence
+
+- Code: [MIT](LICENSE).
+- The written content in `src/content/intro/` and the interface text in `src/i18n/ui/`: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Credit discover-islam.com with a link.
+- Third-party material keeps its own terms: the Quran mark derives from Commons `Quran.svg` (Viiticus, CC BY-SA 4.0), the Amiri subset font is under the SIL Open Font License, and translation names and links belong to the publishers listed in the sources register.
 
 ## Sources register
 
@@ -86,16 +111,20 @@ the bundled stylesheet link.
 
 ## Deployment
 
-Cloudflare Pages project `discover-islam`, from the private GitHub repo
+Cloudflare Pages project `discover-islam`, from the public GitHub repo
 `FahadMustafa/discover-islam`. Live at [discover-islam.com](https://discover-islam.com)
 (and `www`), with [discover-islam-c7z.pages.dev](https://discover-islam-c7z.pages.dev)
 as the Pages origin.
 
-`.github/workflows/deploy.yml` is the deploy path: every push to `main` runs
-`npm ci`, `npm run check`, `npm test`, `npm run build`, then uploads `dist` with
-`wrangler pages deploy`. The Pages project is not git-connected, so this
-workflow is the only thing that ships — a green build that never reaches
-Cloudflare means the deploy step, not Astro.
+`.github/workflows/ci.yml` is the deploy path. On every pull request and push
+its `ci / verify` job runs the shared
+[node-ci workflow](https://github.com/FahadMustafa/.github/blob/main/.github/workflows/node-ci.yml)
+(`npm ci`, `npm run check`, `npm test`, `npm run build`) without secrets, so
+pull requests from forks are safe. On a push to `main` the `deploy` job then
+rebuilds with the beacon token and uploads `dist` with `wrangler pages deploy`.
+The Pages project is not git-connected, so this workflow is the only thing that
+ships — a green build that never reaches Cloudflare means the deploy step, not
+Astro.
 
 Three repository secrets feed it:
 

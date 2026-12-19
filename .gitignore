@@ -9,3 +9,4 @@ dist/
 .astro/
 .env
 .wrangler/
+*.gate.lock*
