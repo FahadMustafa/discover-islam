@@ -111,48 +111,12 @@ the bundled stylesheet link.
 
 ## Deployment
 
-Cloudflare Pages project `discover-islam`, from the public GitHub repo
-`FahadMustafa/discover-islam`. Live at [discover-islam.com](https://discover-islam.com)
-(and `www`), with [discover-islam-c7z.pages.dev](https://discover-islam-c7z.pages.dev)
-as the Pages origin.
-
-`.github/workflows/ci.yml` is the deploy path. On every pull request and push
-its `ci / verify` job runs the shared
-[node-ci workflow](https://github.com/FahadMustafa/.github/blob/main/.github/workflows/node-ci.yml)
-(`npm ci`, `npm run check`, `npm test`, `npm run build`) without secrets, so
-pull requests from forks are safe. On a push to `main` the `deploy` job then
-rebuilds with the beacon token and uploads `dist` with `wrangler pages deploy`.
-The Pages project is not git-connected, so this workflow is the only thing that
-ships — a green build that never reaches Cloudflare means the deploy step, not
-Astro.
-
-Three repository secrets feed it:
-
-| Secret                   | Value                                                       |
-| ------------------------ | ----------------------------------------------------------- |
-| `CLOUDFLARE_ACCOUNT_ID`  | `dfca004c03bb747007e31787d76bea11`                          |
-| `CLOUDFLARE_API_TOKEN`   | A **Cloudflare Pages: Edit** token, minted in the dashboard |
-| `PUBLIC_CF_BEACON_TOKEN` | The Web Analytics site token (public; ships in the HTML)    |
-
-The workflow also has a manual trigger in the Actions tab. `public/_headers`
-gives hashed assets and fonts a year-long immutable cache at the edge.
-
-CI installs Node from `.nvmrc`, so there is no second version to keep in step.
-
-### Analytics
-
-Cloudflare Web Analytics runs from a beacon rendered by `src/components/Analytics.astro`
-when `PUBLIC_CF_BEACON_TOKEN` is set at build time. The build runs in GitHub
-Actions, so the token lives as a repository secret; setting it on the Pages
-project does nothing. A production build without it ships no beacon and warns;
-a value that is not 32 hex characters fails the build, since a wrong token
-collects nothing while looking healthy. See `src/lib/analytics.ts`.
-
-### Custom domain
-
-`discover-islam.com` and `www.discover-islam.com` are attached to the Pages
-project as proxied CNAMEs to `discover-islam-c7z.pages.dev`; the zone is on
-Cloudflare in the same account.
+The site is static and hosted on Cloudflare Pages. Every pull request and push
+runs the `ci / verify` check (`npm ci`, `npm run check`, `npm test`,
+`npm run build`) through the shared
+[node-ci workflow](https://github.com/FahadMustafa/.github/blob/main/.github/workflows/node-ci.yml).
+A push to `main` then deploys. Contributors need nothing beyond the commands in
+Development; production-only analytics is left out of local builds.
 
 ## Publishing a page
 

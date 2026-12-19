@@ -88,9 +88,8 @@ visual changes with a real render (puppeteer-core against the cached Chrome at
 
 ## Deploy notes
 
-- Secrets on the repo: `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_API_TOKEN`,
-  `PUBLIC_CF_BEACON_TOKEN`. The beacon token must be a repo secret because the
-  build runs in Actions; Pages env vars never reach it.
+- Cloudflare account, secrets and domain setup live in the beads memory
+  `discover-islam-deploy` (`bd memories deploy`), never in tracked files.
 - `public/_headers` sets immutable caching on `/_astro/*` and `/fonts/*`.
 - Lighthouse on the live domain scores lower on performance than locally
   (simulated slow network); CLS should stay 0. Local scores are 100.
