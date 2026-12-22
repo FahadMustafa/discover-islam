@@ -27,7 +27,8 @@ npm run dev     # drafts visible with a badge
 
 All three must be green before a push; the workflow runs the same gate. Verify
 visual changes with a real render (puppeteer-core against the cached Chrome at
-`~/.cache/puppeteer/chrome/*/chrome-linux64/chrome`), not by reading CSS.
+`~/.cache/puppeteer/chrome/*/chrome-linux64/chrome`), not by reading CSS or
+trusting a sub-agent's report: check computed styles and that the fonts loaded.
 
 ## Architecture
 
@@ -70,26 +71,31 @@ visual changes with a real render (puppeteer-core against the cached Chrome at
   reintroduce cards-with-shadows, eyebrow labels or a display/body font pair.
   Verify design changes by rendering, and let the owner review by eye.
 - Every mention of the Prophet Muhammad by name carries the salutation: the
-  language's phrase on first mention, ﷺ after; Arabic always ﷺ. Exceptions:
+  language's phrase on first mention, ﷺ after. Arabic always uses the ligature ﷺ,
+  never spelled out, also after النبي and الرسول. Exceptions:
   the shahada wording, publishers' source titles, other people named Muhammad.
 - Content voice: plain, warm, factual, no polemics, no ranking other faiths.
   Own-words summaries with exact source URLs in frontmatter; never cite from
   memory, verify every URL by fetching (IslamHouse needs a browser User-Agent
-  and returns 200 with its home page for bad paths, so check the title too).
-  New-language content: one Opus subagent per 3-4 pages, shared brief in a
-  temp file, agents write files only (no git, no bd); re-verify their URLs
-  and salutations yourself before committing.
+  and returns 200 with its home page for bad paths, so check the title too;
+  its Korean material is only under `/ko/books/`).
+  New-language content: the lead session sets direction and reviews; one
+  sub-agent per 3-4 pages, shared brief in a temp file, agents write files only
+  (no git, no bd); re-verify their URLs and salutations yourself before
+  committing.
 - Sub-agents run at most three or four in parallel; nine at once hit a 429.
 - Commits: Conventional Commits, author Fahad (GitHub noreply address, never a
   personal email), no trailers, no emojis. Stage files explicitly.
   `.beads/issues.jsonl` is untracked because the export carries owner emails.
 - Artwork attribution: the Quran mark derives from Commons `Quran.svg`
   (Viiticus, CC BY-SA 4.0); keep the credit on the Sources page and README.
+  Do not use the mark below about 4rem; it is not legible.
 
 ## Deploy notes
 
 - Cloudflare account, secrets and domain setup live in the beads memory
-  `discover-islam-deploy` (`bd memories deploy`), never in tracked files.
+  `discover-islam-deploy` (`bd recall discover-islam-deploy`), never in tracked
+  files. Search and traffic data access: `bd memories traffic`, `bd memories gsc`.
 - `public/_headers` sets immutable caching on `/_astro/*` and `/fonts/*`.
 - Lighthouse on the live domain scores lower on performance than locally
   (simulated slow network); CLS should stay 0. Local scores are 100.
